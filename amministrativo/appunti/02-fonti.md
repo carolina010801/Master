@@ -687,20 +687,36 @@ Le direttive intersoggettive sono lo strumento con cui il ministro competente o 
 
 Le organizzazioni complesse, anche private, si dotano di regole interne volte a disciplinarne il funzionamento e i raccordi tra le varie unità operative: le grandi imprese, ad esempio, approvano regolamenti aziendali, manuali di procedura e altri atti organizzativi.
 
-Nell'ordinamento pubblico il tema delle **norme interne** si ricollega storicamente alla ricostruzione della p.a. come ordinamento giuridico speciale. In base alla teoria della **pluralità degli ordinamenti giuridici** [Santi Romano], ciò che avviene all'interno di ciascun ordinamento speciale non ha sempre rilevanza nell'ordinamento generale.
+Le **norme interne** sono gli atti con cui le pubbliche amministrazioni, creando ordinamenti giuridici particolari, disciplinano l'organizzazione e l'azione dei propri organi e uffici. Sono espressione del potere di auto-organizzazione della p.a. e dei principi di buon andamento e imparzialità (art. 97 Cost.).
 
-Le norme interne possono assumere la forma di regolamenti interni, istruzioni, ordini di servizio, direttive generali e simili; la forma più usuale è quella della circolare.
+Il tema si ricollega storicamente alla ricostruzione della p.a. come ordinamento giuridico speciale. In base alla teoria della **pluralità degli ordinamenti giuridici** [Santi Romano], ciò che avviene all'interno di ciascun ordinamento speciale non ha sempre rilevanza nell'ordinamento generale.
+
+A differenza delle fonti secondarie, le norme interne, prive di rilevanza esterna, non richiedono una copertura legislativa: il loro fondamento risiede nei principi appena richiamati. Non sono, quindi, fonti normative.
+
+Le norme interne si distinguono in:
+
+- **regolamenti interni**, che dettano disposizioni sul funzionamento degli uffici;
+- **ordini**, che contengono il comando di agire in un determinato modo;
+- **direttive**, che, a differenza degli ordini, fissano un obiettivo da perseguire da parte dell'autorità sottordinata (§ 16);
+- **istruzioni**, che contengono disposizioni di carattere tecnico impartite dagli uffici superiori a quelli sottordinati;
+- **circolari**, la forma più usuale, ma anche la categoria dai contorni dogmatici più incerti (§ 17.3).
 
 Un esempio è offerto dall'**ordinamento sportivo**, che prevede un'organizzazione pubblicistica facente capo a un ente pubblico, il CONI, e alle federazioni sportive.
 
 ### 17.2 La rilevanza esterna delle norme interne
 
-Le norme interne, e i comportamenti tenuti sulla base di esse, acquistano sempre più spesso rilevanza nell'ordinamento generale. L'illecito sportivo, ad esempio, può comportare l'applicazione non solo delle sanzioni previste dalle norme interne dell'ordinamento sportivo, ma anche di quelle previste dall'ordinamento generale.
+Le norme interne rilevano nell'ordinamento generale in via mediata e indiretta, sotto due profili:
+
+- i destinatari sono tenuti a darvi esecuzione quando adottano atti rilevanti all'esterno;
+- l'atto amministrativo esterno che contrasta con le prescrizioni interne è illegittimo per eccesso di potere, di cui la violazione della norma interna è figura sintomatica.
+
+La vincolatività delle norme interne non è però assoluta. Il dipendente che riceva dal superiore un ordine palesemente illegittimo deve farne rimostranza, indicandone le ragioni; se l'ordine è rinnovato per iscritto, deve eseguirlo, salvo che l'atto sia vietato dalla legge penale (art. 17 d.P.R. n. 3/1957).
+
+Le norme interne, e i comportamenti tenuti sulla base di esse, acquistano peraltro sempre più spesso rilevanza nell'ordinamento generale. L'illecito sportivo, ad esempio, può comportare l'applicazione non solo delle sanzioni previste dalle norme interne dell'ordinamento sportivo, ma anche di quelle previste dall'ordinamento generale.
 
 I rapporti tra ordinamento sportivo e ordinamento statale sono oggi disciplinati dal d.l. n. 220/2003, convertito dalla L. n. 280/2003, che riconosce l'autonomia dell'ordinamento sportivo, salvi i casi di rilevanza per l'ordinamento statale di situazioni giuridiche soggettive connesse con esso. Sul piano penale, la frode in competizioni sportive è punita dalla L. n. 401/1989.
 
-Contribuisce alla rilevanza esterna delle norme interne anche l'**obbligo di pubblicazione**, che le rende conoscibili al di là della cerchia, talvolta ristretta, dei titolari e degli addetti agli uffici. Se l'amministrazione emana un provvedimento in violazione di una norma interna, il giudice amministrativo può quindi censurarlo.
-
+Contribuisce alla rilevanza esterna delle norme interne anche l'**obbligo di pubblicazione**, che le rende conoscibili al di là della cerchia, talvolta ristretta, dei titolari e degli addetti agli uffici. 
 L'obbligo di pubblicazione di direttive, circolari, programmi e istruzioni è oggi previsto dall'art. 12 d.lgs. n. 33/2013 (decreto trasparenza).
 
 ### 17.3 Le circolari
