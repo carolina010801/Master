@@ -222,13 +222,18 @@ Nelle materie di potestà legislativa regionale, concorrente o residuale, lo Sta
 
 ### 9.5 Le tipologie (art. 17 L. n. 400/1988)
 
-L'art. 17, comma 1, L. 23 agosto 1988, n. 400 prevede che i regolamenti governativi siano emanati con decreto del Presidente della Repubblica, previa deliberazione del Consiglio dei ministri, sentito il parere del Consiglio di Stato. Le tipologie sono le seguenti.
+La L. 23 agosto 1988, n. 400 ha introdotto una nuova classificazione dei regolamenti dell'esecutivo, che ha sostituito quella della L. 31 gennaio 1926, n. 100. L'art. 17, comma 1, prevede che i regolamenti governativi siano emanati con decreto del Presidente della Repubblica, previa deliberazione del Consiglio dei ministri, sentito il parere del Consiglio di Stato. Le tipologie sono le seguenti.
 
-1. I **regolamenti esecutivi** pongono le norme di dettaglio necessarie per l'applicazione concreta di una legge: ulteriori specificazioni della fattispecie, modalità procedurali, termini e adempimenti. Possono essere emanati anche per dare esecuzione ai decreti legislativi e ai regolamenti europei.
-2. I **regolamenti di attuazione e integrazione** possono essere emanati quando la legge o il decreto legislativo si limita a porre norme di principio, e il regolamento ne completa la disciplina di dettaglio. Sono esclusi nelle materie riservate alla competenza regionale (art. 17, comma 1, lett. *b*) e, per principio costituzionale, nelle materie coperte da riserva assoluta di legge.
-3. I **regolamenti indipendenti** intervengono nelle materie non riservate alla legge, nelle quali manchi una disciplina di rango primario.
-4. I **regolamenti di organizzazione** disciplinano l'organizzazione e il funzionamento delle amministrazioni pubbliche secondo le disposizioni dettate dalla legge. Costituiscono in realtà una sottospecie dei regolamenti esecutivi e di attuazione: già l'art. 97 Cost. pone infatti una riserva di legge relativa in materia di organizzazione dei pubblici uffici e richiede quindi una disciplina di fonte primaria che ne delinei in termini generali l'assetto.
-5. I **regolamenti delegati** (o autorizzati), previsti dall'art. 17, comma 2, sono ammessi nelle materie non coperte da riserva assoluta di legge e realizzano la **delegificazione**: sostituiscono cioè la disciplina posta da una fonte primaria con una disciplina posta da una fonte secondaria. Sono emanati con d.P.R., previa deliberazione del Consiglio dei ministri, sentiti il Consiglio di Stato e le Commissioni parlamentari competenti. Occorre una legge che autorizzi il Governo a emanarli, determini le norme generali regolatrici della materia e disponga l'abrogazione delle norme vigenti, anche di rango primario, con effetto dall'entrata in vigore del regolamento. L'effetto abrogativo deriva dunque dalla legge di autorizzazione, ma si produce solo con l'entrata in vigore del regolamento.
+1. I **regolamenti esecutivi** di leggi, decreti legislativi e regolamenti europei (lett. *a*) sono necessari per curare l'esecuzione della fonte che presuppongono e alla quale si ricollegano: pongono le norme di dettaglio per la sua applicazione concreta (ulteriori specificazioni della fattispecie, modalità procedurali, termini e adempimenti). I regolamenti che danno esecuzione a regolamenti europei hanno carattere esecutivo; quelli che recepiscono direttive rientrano invece tra i regolamenti di attuazione e integrazione.
+2. I **regolamenti di attuazione e integrazione** di leggi e decreti legislativi recanti norme di principio (lett. *b*) completano la disciplina posta dalla fonte primaria e hanno forza innovativa: con essi la legge ha superato la discussa limitazione del potere regolamentare alla sola normazione di dettaglio. Sono esclusi nelle materie riservate alla competenza regionale e, per principio costituzionale, nelle materie coperte da riserva assoluta di legge.
+3. I **regolamenti indipendenti** (lett. *c*) intervengono nelle materie non disciplinate da leggi o atti aventi forza di legge, purché non riservate alla legge, né in via assoluta né in via relativa. La previsione costituisce un'autorizzazione generale al Governo, la cui compatibilità con il principio di legalità è discussa: ci si chiede se basti una mera attribuzione di potestà normativa nelle materie non legificate o se occorrano anche indicazioni sostanziali sull'oggetto e sul modo della disciplina. Una parte della dottrina, intendendo il principio di legalità in senso rigoroso, ha ritenuto che ogni manifestazione del potere normativo richieda un'autorizzazione legislativa espressa che ne definisca anche i contenuti. Si è inoltre osservato che la categoria avrebbe scarsa utilità pratica, essendo difficilmente configurabili materie non ancora regolate dalla legge.
+4. I **regolamenti di organizzazione** (lett. *d*) disciplinano l'organizzazione e il funzionamento delle amministrazioni pubbliche secondo le disposizioni dettate dalla legge. Prima della Costituzione erano annoverati tra i regolamenti indipendenti; poiché l'art. 97 Cost. ha posto una riserva di legge relativa in materia di organizzazione dei pubblici uffici, hanno assunto carattere esecutivo e di attuazione.
+5. I **regolamenti delegati** (o autorizzati, o di delegificazione), previsti dall'art. 17, comma 2, realizzano la **delegificazione**: sono atti normativi secondari ai quali la legge attribuisce il potere di disciplinare *ex novo* materie già regolate da fonti primarie. Ne sono condizioni:
+   - la materia non deve essere coperta da riserva assoluta di legge;
+   - la legge di autorizzazione deve determinare le norme generali regolatrici della materia, che devono preesistere all'esercizio del potere regolamentare;
+   - la stessa legge deve disporre l'abrogazione delle norme vigenti, con effetto dall'entrata in vigore del regolamento. L'effetto abrogativo è quindi riconducibile alla legge di autorizzazione, ma è sospensivamente condizionato all'entrata in vigore del regolamento.
+
+   Sono emanati con d.P.R., previa deliberazione del Consiglio dei ministri, sentiti il Consiglio di Stato e le Commissioni parlamentari competenti.
 
 I regolamenti ministeriali e interministeriali (art. 17, comma 3) costituiscono una categoria distinta da queste cinque tipologie.
 
@@ -280,7 +285,16 @@ A partire dagli anni Novanta del secolo scorso è stato avviato un **riordino de
 Lo strumento di riordino più tradizionale è costituito dai **testi unici**, che accorpano e razionalizzano in un unico corpo normativo le disposizioni vigenti relative a una determinata materia. Si distinguono di solito in:
 
 - **testi unici innovativi**, emanati sulla base di un'autorizzazione legislativa che stabilisce i criteri del riordino e che consente quindi di modificare la disciplina vigente;
-- **testi unici di mera compilazione**, rari nella prassi, emanati su iniziativa autonoma del Governo, che hanno soltanto la funzione pratica di riunire in un unico testo le disposizioni vigenti per renderne più semplice il reperimento, senza alcuna forza innovativa.
+- **testi unici compilativi**, che hanno la funzione di riunire in un unico testo le disposizioni vigenti, per renderne più semplice il reperimento, senza alcuna forza innovativa.
+
+I testi unici compilativi sono oggi disciplinati dall'art. 17-*bis* L. n. 400/1988, che li configura come strumento di semplificazione legislativa. Il Governo vi raccoglie le disposizioni aventi forza di legge relative a materie e settori omogenei, attenendosi ai seguenti criteri:
+
+- puntuale individuazione del testo vigente delle norme;
+- ricognizione delle norme abrogate, anche implicitamente, da disposizioni successive;
+- coordinamento formale del testo delle disposizioni vigenti, così da garantire la coerenza logica e sistematica della normativa;
+- ricognizione delle disposizioni non inserite nel testo unico che restano comunque in vigore.
+
+Lo schema di testo unico è deliberato dal Consiglio dei ministri, sentito il Consiglio di Stato, ed è emanato con d.P.R. previa ulteriore deliberazione del Consiglio dei ministri.
 
 ### 10.3 I codici
 
