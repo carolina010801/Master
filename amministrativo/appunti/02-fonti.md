@@ -387,9 +387,22 @@ Le fonti normative di Comuni, Province e Città metropolitane sono essenzialment
 
 ### 12.1 Gli statuti
 
-Gli **statuti** sono menzionati dall'art. 114, comma 2, Cost., secondo cui Comuni, Province, Città metropolitane e Regioni sono enti autonomi con propri statuti, poteri e funzioni secondo i principi fissati dalla Costituzione. Nella gerarchia delle fonti lo statuto ha rango **subprimario**: si colloca al di sotto delle leggi statali che ne fissano i principi (art. 6 TUEL), ma prevale sui regolamenti dell'ente.
+Lo **statuto** ha per oggetto l'organizzazione dell'ente e le linee fondamentali della sua attività. L'autonomia statutaria degli enti locali trova fondamento, a livello costituzionale, nel principio autonomistico (art. 5 Cost.) e nell'art. 114, comma 2, Cost., secondo cui Comuni, Province, Città metropolitane e Regioni sono enti autonomi con propri statuti, poteri e funzioni secondo i principi fissati dalla Costituzione; a livello di legge ordinaria, nell'art. 6 TUEL (e nell'art. 4 L. n. 131/2003).
+
+Sulla collocazione degli statuti nel sistema delle fonti si confrontano tre tesi:
+
+- secondo la tesi prevalente, sono **fonti secondarie**, pur dotate di un grado di autonomia maggiore rispetto alle altre fonti secondarie;
+- secondo altri autori, considerata l'ampiezza della sfera di autonomia statutaria e il suo preciso fondamento costituzionale, sono **fonti subprimarie**: si collocano al di sotto delle leggi statali che ne fissano i principi, ma prevalgono sui regolamenti dell'ente. Tra legge e statuto non vi sarebbe allora un rapporto di gerarchia, ma di riparto di competenze, sia pure verticale, analogo a quello tra legge statale di principio e legge regionale nelle materie concorrenti (art. 117, comma 3, Cost.);
+- secondo un'altra parte della dottrina, che valorizza il tenore letterale dell'art. 114, comma 2, Cost., il quale estende espressamente a tutti gli enti locali l'autonomia statutaria costituzionalmente garantita, gli statuti sono a tutti gli effetti **fonti primarie**.
+
+Quanto al contenuto, l'art. 6, comma 2, TUEL stabilisce che lo statuto, nell'ambito dei principi fissati dal testo unico, detta le norme fondamentali dell'organizzazione dell'ente e, in particolare, specifica le attribuzioni degli organi, le forme di garanzia e di partecipazione delle minoranze e i modi di esercizio della rappresentanza legale dell'ente; stabilisce inoltre i criteri generali in materia di organizzazione, le forme di collaborazione tra Comuni e Province, della partecipazione popolare, del decentramento e dell'accesso dei cittadini alle informazioni e ai procedimenti amministrativi, nonché lo stemma e il gonfalone. Due problemi si pongono al riguardo:
+
+- se l'elenco sia tassativo: dall'uso della locuzione «in particolare» se ne desume la natura esemplificativa;
+- se tutte le materie elencate debbano necessariamente essere disciplinate dallo statuto.
 
 Lo statuto è approvato dal Consiglio con il voto favorevole dei due terzi dei consiglieri assegnati; se tale maggioranza non è raggiunta, la votazione è ripetuta in successive sedute ed è sufficiente la maggioranza assoluta in due votazioni (art. 6, comma 4, TUEL).
+
+Quanto alla tutela giurisdizionale, lo statuto è per sua natura inidoneo a ledere in via diretta e immediata la sfera giuridica dei singoli. Chi intende contestarlo deve quindi ricorrere alla doppia impugnativa, impugnando insieme lo statuto e il provvedimento che ne fa applicazione (§ 9.10).
 
 ### 12.2 I regolamenti
 
