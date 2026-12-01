@@ -165,15 +165,27 @@ Restano tuttavia distinti:
 - la **riserva di legge relativa** attiene ai rapporti, per così dire, interni al sistema delle fonti: stabilisce condizioni e limiti del potere regolamentare del Governo ed esige che la legge disciplini almeno una parte della materia;
 - il **principio di legalità** riguarda l'azione amministrativa in generale e richiede all'amministrazione, il più delle volte, non una meccanica applicazione di una o più disposizioni espresse, ma una valutazione articolata delle norme e dei principi generali riferibili al caso concreto.
 
-## 9. I regolamenti governativi
+## 9. Le fonti secondarie e i regolamenti governativi
 
-### 9.1 Il riparto della potestà regolamentare tra Stato e Regioni
+### 9.1 Le fonti secondarie: nozione e caratteri
+
+Il sistema delle fonti è retto dal **principio gerarchico**. Le fonti primarie sono **tipiche**: costituiscono un *numerus clausus* definito dalla Costituzione. Le **fonti secondarie** sono invece **atipiche** e in continua trasformazione: si tratta di atti o fatti normativi subordinati alle fonti primarie e privi di forza di legge.
+
+Gli atti che rientrano tra le fonti secondarie hanno una **doppia natura**: sono formalmente (o soggettivamente) amministrativi, perché provengono da autorità amministrative, ma sono sostanzialmente normativi, perché hanno contenuto generale, astratto e innovativo. Ne è conferma l'art. 14 d.P.R. n. 1199/1971, che si riferisce ai regolamenti, fonti secondarie per eccellenza, come ad «atti amministrativi generali a contenuto normativo».
+
+Sul piano sostanziale, le fonti secondarie presentano quindi tre requisiti:
+
+- la **generalità**, cioè l'indeterminabilità dei destinatari;
+- l'**astrattezza**, cioè l'idoneità a regolare una serie indefinita di casi;
+- l'**innovatività**, cioè l'attitudine a innovare l'ordinamento giuridico.
+
+### 9.2 Il riparto della potestà regolamentare tra Stato e Regioni
 
 La L. cost. n. 3/2001 ha introdotto il principio del **parallelismo** tra competenza legislativa e competenza regolamentare. Ai sensi dell'art. 117, comma 6, Cost., lo Stato è titolare della potestà regolamentare esclusivamente nelle materie di sua legislazione esclusiva, salva la possibilità di delegarla alle Regioni; in ogni altra materia la potestà regolamentare spetta alle Regioni. Ne è derivata una significativa riduzione dell'ambito dei regolamenti governativi e ministeriali.
 
 Nelle materie di potestà legislativa regionale, concorrente o residuale, lo Stato non può dunque adottare regolamenti. Fa eccezione l'attuazione degli obblighi europei: in caso di inerzia delle Regioni, lo Stato può intervenire in via suppletiva, nelle more dell'approvazione delle norme regionali (art. 117, comma 5, Cost. e L. n. 234/2012). Tali norme statali hanno carattere **cedevole**: perdono efficacia con l'entrata in vigore della normativa adottata da ciascuna Regione.
 
-### 9.2 Le tipologie (art. 17 L. n. 400/1988)
+### 9.3 Le tipologie (art. 17 L. n. 400/1988)
 
 L'art. 17, comma 1, L. 23 agosto 1988, n. 400 prevede che i regolamenti governativi siano emanati con decreto del Presidente della Repubblica, previa deliberazione del Consiglio dei ministri, sentito il parere del Consiglio di Stato. Le tipologie sono le seguenti.
 
@@ -185,11 +197,11 @@ L'art. 17, comma 1, L. 23 agosto 1988, n. 400 prevede che i regolamenti governat
 
 I regolamenti ministeriali e interministeriali (art. 17, comma 3) costituiscono una categoria distinta da queste cinque tipologie.
 
-### 9.3 I regolamenti ministeriali e interministeriali
+### 9.4 I regolamenti ministeriali e interministeriali
 
 I **regolamenti ministeriali e interministeriali** sono previsti dall'art. 17, comma 3, L. n. 400/1988 nelle materie di competenza di uno o più ministri. Possono essere emanati solo quando la legge espressamente conferisca tale potere e sono gerarchicamente subordinati ai regolamenti governativi, con i quali non possono porsi in contrasto. Devono essere comunicati al Presidente del Consiglio dei ministri prima della loro emanazione.
 
-### 9.4 Il procedimento di adozione
+### 9.5 Il procedimento di adozione
 
 Sotto il profilo formale, ai sensi dell'art. 17, comma 4, L. n. 400/1988, sia i regolamenti governativi sia quelli ministeriali e interministeriali:
 
@@ -197,19 +209,19 @@ Sotto il profilo formale, ai sensi dell'art. 17, comma 4, L. n. 400/1988, sia i 
 - sono sottoposti al visto e alla registrazione della Corte dei conti;
 - sono pubblicati nella Gazzetta Ufficiale.
 
-### 9.5 Regolamenti previsti da leggi speciali
+### 9.6 Regolamenti previsti da leggi speciali
 
 L'art. 17 L. n. 400/1988 non esaurisce la tipologia dei regolamenti governativi: numerose leggi speciali prevedono fattispecie che derogano alla disciplina generale.
 
 Durante l'emergenza Covid-19 si è fatto ampio ricorso ai decreti del Presidente del Consiglio dei ministri (d.P.C.M.) previsti dai decreti-legge emergenziali, che la Corte costituzionale ha qualificato come atti amministrativi e non come regolamenti.
 
-### 9.6 Il regime giuridico dei regolamenti
+### 9.7 Il regime giuridico dei regolamenti
 
-I regolamenti sono atti **formalmente amministrativi** e **sostanzialmente normativi**. Il loro regime giuridico è quindi in parte quello dei provvedimenti amministrativi.
+Data la loro doppia natura (§ 9.1), i regolamenti sono soggetti in parte al regime dei provvedimenti amministrativi.
 
 In quanto atti formalmente amministrativi, i regolamenti che contengono disposizioni contrarie alla legge possono essere **impugnati** davanti al giudice amministrativo.
 
-di regola il regolamento, essendo generale e astratto, non è immediatamente lesivo e va impugnato insieme all'atto applicativo che ne fa concreta applicazione (c.d. doppia impugnativa); è impugnabile autonomamente solo quando contiene prescrizioni immediatamente lesive (c.d. regolamenti volizione-azione).
+Di regola il regolamento, essendo generale e astratto, non è immediatamente lesivo e va impugnato insieme all'atto applicativo che ne fa concreta applicazione (c.d. doppia impugnativa); è impugnabile autonomamente solo quando contiene prescrizioni immediatamente lesive (c.d. regolamenti volizione-azione).
 
 In base al principio di preferenza della legge, inoltre, i regolamenti illegittimi sono suscettibili di **disapplicazione** da parte del giudice ordinario.
 
@@ -310,7 +322,20 @@ Gli atti amministrativi generali sono soggetti a un regime che deroga in parte a
 - il procedimento per la loro adozione non prevede la partecipazione dei privati (art. 13 L. n. 241/1990);
 - l'attività dell'amministrazione diretta alla loro emanazione è esclusa dal diritto di accesso (art. 24, comma 1, lett. *c*, L. n. 241/1990).
 
-### 14.3 Bandi di concorso e bandi di gara
+### 14.3 La distinzione dai regolamenti
+
+Stabilire se un atto sia una fonte secondaria o un atto amministrativo generale è spesso problematico e non ammette soluzioni univoche. La questione non è meramente teorica, perché dalla qualificazione dipende la disciplina applicabile: se l'atto è espressione di potestà normativa, è fonte del diritto; se è un provvedimento, resta tale nonostante la generalità dei destinatari.
+
+Il criterio distintivo più utilizzato attiene ai **destinatari**. Il regolamento si rivolge a destinatari indeterminabili, sia *a priori* sia *a posteriori*; l'atto amministrativo generale si rivolge invece a una pluralità di soggetti non determinati *a priori*, ma determinabili *a posteriori*. L'atto generale, inoltre, non ha di regola carattere innovativo né, necessariamente, astratto.
+
+Le principali conseguenze della distinzione sono le seguenti:
+
+- alle fonti secondarie si applicano i principi *iura novit curia* e *ignorantia legis non excusat*, che non valgono per gli atti amministrativi generali;
+- l'atto applicativo contrario a un regolamento è illegittimo per **violazione di legge**, mentre l'inosservanza di un atto amministrativo generale costituisce una figura sintomatica di **eccesso di potere**;
+- l'amministrazione può discostarsi dalle prescrizioni di un atto generale che si è data solo con una motivazione completa e adeguata, in ossequio ai principi di ragionevolezza e di parità di trattamento;
+- il regolamento illegittimo può essere disapplicato dal giudice (§ 9.7), mentre l'atto amministrativo generale illegittimo deve essere impugnato nei termini.
+
+### 14.4 Bandi di concorso e bandi di gara
 
 I bandi di concorso e i bandi e avvisi di gara sono privi del carattere dell'astrattezza e hanno quindi natura non normativa: si tratta dei bandi di concorso per l'assunzione di dipendenti delle pubbliche amministrazioni e dei bandi e avvisi di gara relativi ai contratti pubblici.
 
@@ -320,13 +345,13 @@ Il **bando di gara** costituisce la *lex specialis* della singola procedura: vin
 
 proprio perché vincola la stazione appaltante, il bando non può essere da essa disapplicato. Di regola il bando va impugnato insieme all'atto applicativo che rende attuale la lesione (esclusione o aggiudicazione); va invece impugnato immediatamente quando contiene clausole che impediscono la partecipazione alla gara (c.d. clausole escludenti), secondo quanto ribadito dall'Adunanza plenaria del Consiglio di Stato nel 2018.
 
-### 14.4 Gli atti di pianificazione e programmazione
+### 14.5 Gli atti di pianificazione e programmazione
 
 L'attività di **pianificazione e programmazione** serve a creare raccordi tra i diversi livelli di governo (Stato, Regioni, Comuni) secondo il metodo della c.d. **pianificazione a cascata**, in modo coerente con una strategia complessiva. In materia sanitaria, ad esempio, la programmazione si articola nel piano sanitario nazionale, nei piani sanitari regionali e, infine, negli atti di programmazione delle aziende sanitarie locali (ASL).
 
 Dal punto di vista della teoria della regolazione amministrativa, gli atti di pianificazione introdotti con frequenza nella legislazione economica della seconda metà del secolo scorso sono considerati tra gli strumenti di intervento pubblico più intrusivi della libertà di iniziativa economica privata e, in taluni casi, distorsivi della concorrenza.
 
-### 14.5 Il Piano nazionale di ripresa e resilienza (PNRR)
+### 14.6 Il Piano nazionale di ripresa e resilienza (PNRR)
 
 Il **PNRR** costituisce un tipo a sé. È stato adottato nel 2021 nell'ambito del programma *Next Generation EU* ed è stato presentato dal Governo italiano alla Commissione europea alla fine di aprile 2021.
 
@@ -339,7 +364,7 @@ Il Piano ha due componenti:
 
 In attuazione del PNRR è stato introdotto il **Piano integrato di attività e organizzazione (PIAO)** (art. 6 d.l. n. 80/2021), che le amministrazioni con più di cinquanta dipendenti adottano entro il 31 gennaio di ogni anno. Il Piano ha durata triennale ed è aggiornato annualmente; indica gli obiettivi programmatici, le strategie di gestione del personale, gli strumenti per promuovere la trasparenza e la lotta alla corruzione e le misure di semplificazione da attuare, e assorbe i precedenti piani della performance, del fabbisogno di personale e di prevenzione della corruzione e della trasparenza.
 
-### 14.6 Il piano regolatore generale
+### 14.7 Il piano regolatore generale
 
 Il **piano regolatore generale (PRG)** suddivide anzitutto il territorio comunale in **zone omogenee**, indicando per ciascuna le attività insediabili; individua inoltre le aree destinate a edifici e infrastrutture pubbliche o di uso pubblico.
 
@@ -351,7 +376,7 @@ secondo l'orientamento consolidato della giurisprudenza, le osservazioni dei pri
 
 Poiché la procedura di approvazione richiede tempi lunghi, il piano produce effetti fin dalla sua adozione formale: preclude il rilascio di permessi di costruire in contrasto con le nuove prescrizioni (c.d. **misure di salvaguardia**, oggi previste dall'art. 12, comma 3, d.P.R. n. 380/2001).
 
-### 14.7 La natura giuridica del piano regolatore
+### 14.8 La natura giuridica del piano regolatore
 
 La natura giuridica del PRG è controversa: si discute se abbia natura normativa (regolamentare) o di atto amministrativo.
 
