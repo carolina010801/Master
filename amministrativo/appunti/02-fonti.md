@@ -453,23 +453,59 @@ La distinzione aveva rilievo anche in ambito penale. Il delitto di abuso d'uffic
 
 Sotto altri profili, invece, la L. n. 241/1990 ha uniformato il trattamento di atti normativi e atti generali: per entrambi valgono l'esonero dall'obbligo di motivazione, l'inapplicabilità delle norme sulla partecipazione e l'esclusione dell'accesso (§ 14.2).
 
-### 14.4 Bandi di concorso e bandi di gara
+### 14.4 Il bando di gara e il bando di concorso: nozione e contenuto
 
-I bandi di concorso e i bandi e avvisi di gara sono privi del carattere dell'astrattezza e hanno quindi natura non normativa: si tratta dei bandi di concorso per l'assunzione di dipendenti delle pubbliche amministrazioni e dei bandi e avvisi di gara relativi ai contratti pubblici.
+Il **bando di gara** è l'atto iniziale della procedura di scelta del contraente in senso stretto. Il **bando di concorso** è l'atto di avvio del procedimento di selezione del personale delle pubbliche amministrazioni; ha contenuto concreto, perché esaurisce i suoi effetti con il completamento della procedura, che avviene con l'approvazione della graduatoria finale.
 
-I **bandi di concorso** costituiscono l'atto di avvio del procedimento di selezione del personale delle pubbliche amministrazioni. Hanno contenuto concreto, perché esauriscono i loro effetti con il completamento della procedura, che avviene con l'approvazione della graduatoria finale.
+Il bando di gara è redatto in conformità ai **bandi-tipo** adottati dall'Autorità nazionale anticorruzione (ANAC), volti a migliorare la qualità dei documenti di gara e a diffondere le buone pratiche (artt. 83, comma 3, e 222, comma 2, d.lgs. n. 36/2023). Le stazioni appaltanti possono discostarsene, motivando espressamente le deroghe nella delibera a contrarre.
 
-Il **bando di gara** costituisce la *lex specialis* della singola procedura: vincola la stazione appaltante e condiziona la legittimità degli atti successivamente adottati.
+Il bando deve contenere tutte le informazioni necessarie, indicare il tipo di procedura scelta e il criterio di aggiudicazione: quello del prezzo più basso o quello dell'offerta economicamente più vantaggiosa, individuata sulla base del miglior rapporto qualità/prezzo (art. 108 d.lgs. n. 36/2023).
 
-Proprio perché vincola la stazione appaltante, il bando non può essere da essa disapplicato. Di regola il bando va impugnato insieme all'atto applicativo che rende attuale la lesione (esclusione o aggiudicazione); va invece impugnato immediatamente quando contiene clausole che impediscono la partecipazione alla gara (c.d. clausole escludenti), secondo quanto ribadito dall'Adunanza plenaria del Consiglio di Stato nel 2018.
+Nel definire con il bando l'oggetto del contratto, le regole della procedura e i criteri di valutazione l'amministrazione gode di ampia **discrezionalità**. Questa deve tuttavia essere esercitata secondo ragionevolezza e proporzionalità, così da garantire la *par condicio* tra i concorrenti e non restringere eccessivamente la concorrenza con requisiti irragionevolmente stringenti.
 
-### 14.5 Gli atti di pianificazione e programmazione
+Il bando richiede idonea pubblicità e contiene un **autovincolo**: con esso l'amministrazione pone la *lex specialis* della procedura, cioè le regole del gioco che si obbliga a rispettare, e che condizionano la legittimità degli atti successivi. Le regole non possono essere modificate o disapplicate dopo l'avvio della procedura: l'amministrazione che intenda discostarsene può solo annullare o revocare il bando e indire una nuova procedura. Per la giurisprudenza, i candidati privi dei requisiti previsti dal bando vanno necessariamente esclusi, senza spazio per disapplicazioni o deroghe *in bonam partem*, salvo che sia praticabile un'interpretazione estensiva secondo il principio del *favor participationis*.
+
+### 14.5 La natura del bando e il regime di impugnazione
+
+Secondo l'orientamento tradizionale, i bandi di gara e di concorso non sono atti normativi, ma **atti amministrativi generali** (§ 14.3): si rivolgono a soggetti non determinabili *ex ante*, ma determinabili *ex post*. Sono privi di contenuto normativo perché non innovano l'ordinamento: dettano regole riferite non a una serie indefinita di casi, ma a un singolo e concreto procedimento. Sono quindi soggetti al normale regime di impugnazione degli atti amministrativi.
+
+Si distinguono, in base al grado di lesività:
+
+- le **clausole immediatamente lesive**, da impugnare nel termine di decadenza di trenta giorni dalla pubblicazione del bando (art. 120, comma 5, c.p.a.): sono le clausole che fissano requisiti di partecipazione tali da precludere *ex ante* a determinati soggetti l'esito favorevole della procedura. Vi rientrano i c.d. **bandi-fotografia**, che richiedono requisiti posseduti solo da determinate imprese o persone e hanno quindi carattere immediatamente escludente nei confronti degli altri aspiranti;
+- le **clausole non immediatamente lesive**, come quelle relative alla composizione della commissione o al criterio di valutazione delle offerte (ad esempio quella che dà illegittimamente prevalenza al prezzo rispetto alla qualità tecnica);
+- le **clausole plurivoche**, caratterizzate da un'ambiguità interpretativa che rende incerto il loro grado di lesività.
+
+L'**Adunanza plenaria n. 1/2003** ha confermato l'impostazione tradizionale:
+
+- la disapplicazione, ammessa per gli atti normativi, non può essere estesa ai bandi;
+- vanno respinti sia gli orientamenti che posticipano sempre all'atto applicativo una lesione già prodotta dal bando, imponendo un'impugnazione sempre congiunta, sia quelli che impongono l'immediata impugnazione anche delle clausole non immediatamente lesive.
+
+Per la Plenaria, il criterio per stabilire quando decorre il termine di decadenza è l'**interesse processuale** a ricorrere, da tenere distinto dall'interesse sostanziale. Di regola, i bandi di gara e di concorso e le lettere di invito vanno impugnati insieme agli atti che ne fanno applicazione, perché sono questi a individuare in concreto il soggetto leso e a rendere attuale la lesione. Di fronte a una clausola illegittima, infatti, il partecipante non ha ancora un interesse attuale a ricorrere: non sa ancora se l'illegittimità, astratta e potenziale, si tradurrà in un esito negativo della procedura e quindi in una lesione effettiva della sua posizione.
+
+L'**Adunanza plenaria n. 4/2018** ha ribadito questi principi:
+
+- ha escluso la disapplicabilità delle clausole lesive non impugnate;
+- ha respinto la tendenza a dilatare la nozione di clausola lesiva fino a ricomprendervi tutte le prescrizioni illegittime, in quanto incidenti sul diritto a partecipare a una gara rispettosa delle regole a tutela della concorrenza;
+- ha affermato che l'onere di immediata impugnazione è circoscritto alle **clausole escludenti**, intese però nel senso ampio delineato dalla giurisprudenza successiva al 2003;
+- ha confermato che, anche nel quadro del codice dei contratti pubblici allora vigente, le clausole non escludenti vanno impugnate insieme al provvedimento che rende attuale la lesione, cioè l'aggiudicazione a terzi; il differimento della tutela a questo momento successivo ed eventuale non contrasta con i principi di effettività della tutela, come già affermato nel 2003.
+
+La Plenaria ha inoltre individuato un catalogo di **clausole immediatamente escludenti**:
+
+- clausole che impongono, ai fini della partecipazione, oneri manifestamente incomprensibili o del tutto sproporzionati;
+- regole che rendono la partecipazione incongruamente difficoltosa o addirittura impossibile;
+- disposizioni abnormi o irragionevoli che rendono impossibile il calcolo di convenienza tecnica ed economica ai fini della partecipazione;
+- condizioni negoziali che rendono il rapporto contrattuale eccessivamente oneroso e obiettivamente non conveniente;
+- clausole che impongono obblighi *contra ius*;
+- bandi con gravi carenze nell'indicazione di dati essenziali per la formulazione dell'offerta;
+- atti di gara del tutto privi della prescritta indicazione, nel bando, dei costi della sicurezza non soggetti a ribasso.
+
+### 14.6 Gli atti di pianificazione e programmazione
 
 L'attività di **pianificazione e programmazione** serve a creare raccordi tra i diversi livelli di governo (Stato, Regioni, Comuni) secondo il metodo della c.d. **pianificazione a cascata**, in modo coerente con una strategia complessiva. In materia sanitaria, ad esempio, la programmazione si articola nel piano sanitario nazionale, nei piani sanitari regionali e, infine, negli atti di programmazione delle aziende sanitarie locali (ASL).
 
 Dal punto di vista della teoria della regolazione amministrativa, gli atti di pianificazione introdotti con frequenza nella legislazione economica della seconda metà del secolo scorso sono considerati tra gli strumenti di intervento pubblico più intrusivi della libertà di iniziativa economica privata e, in taluni casi, distorsivi della concorrenza.
 
-### 14.6 Il Piano nazionale di ripresa e resilienza (PNRR)
+### 14.7 Il Piano nazionale di ripresa e resilienza (PNRR)
 
 Il **PNRR** costituisce un tipo a sé. È stato adottato nel 2021 nell'ambito del programma *Next Generation EU* ed è stato presentato dal Governo italiano alla Commissione europea alla fine di aprile 2021.
 
@@ -482,7 +518,7 @@ Il Piano ha due componenti:
 
 In attuazione del PNRR è stato introdotto il **Piano integrato di attività e organizzazione (PIAO)** (art. 6 d.l. n. 80/2021), che le amministrazioni con più di cinquanta dipendenti adottano entro il 31 gennaio di ogni anno. Il Piano ha durata triennale ed è aggiornato annualmente; indica gli obiettivi programmatici, le strategie di gestione del personale, gli strumenti per promuovere la trasparenza e la lotta alla corruzione e le misure di semplificazione da attuare, e assorbe i precedenti piani della performance, del fabbisogno di personale e di prevenzione della corruzione e della trasparenza.
 
-### 14.7 Il piano regolatore generale
+### 14.8 Il piano regolatore generale
 
 Il **piano regolatore generale (PRG)** suddivide anzitutto il territorio comunale in **zone omogenee**, indicando per ciascuna le attività insediabili; individua inoltre le aree destinate a edifici e infrastrutture pubbliche o di uso pubblico.
 
@@ -494,7 +530,7 @@ Secondo l'orientamento consolidato della giurisprudenza, le osservazioni dei pri
 
 Poiché la procedura di approvazione richiede tempi lunghi, il piano produce effetti fin dalla sua adozione formale: preclude il rilascio di permessi di costruire in contrasto con le nuove prescrizioni (c.d. **misure di salvaguardia**, oggi previste dall'art. 12, comma 3, d.P.R. n. 380/2001).
 
-### 14.8 La natura giuridica del piano regolatore
+### 14.9 La natura giuridica del piano regolatore
 
 La natura giuridica del PRG è controversa: si discute se abbia natura normativa (regolamentare) o di atto amministrativo.
 
