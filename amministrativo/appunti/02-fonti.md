@@ -187,20 +187,40 @@ Il fondamento della potestà regolamentare è mutato nel tempo. Nelle monarchie 
 
 Per qualificare un atto come regolamento occorre quindi verificare, secondo il criterio sostanziale, che esso sia abilitato dalla legge e presenti i requisiti di generalità, astrattezza e innovatività.
 
+La **copertura legislativa** ha un'intensità diversa a seconda del tipo di regolamento (§ 9.5):
+
+- per i regolamenti delegati, la legge deve fissare le norme generali regolatrici della materia, che fungono da criteri direttivi per l'esercizio del potere delegificante;
+- per i regolamenti esecutivi, la legge deve contenere una disciplina sostanziale cui dare esecuzione;
+- per i regolamenti indipendenti, la legge si limita ad ammetterne l'adozione, mentre la disciplina sostanziale della materia è rimessa al regolamento.
+
+Secondo il Consiglio di Stato, il potere regolamentare deve sempre trovare nella legge la propria legittimazione ed è soggetto a regole di stretta **tipicità**, derogabili solo per i regolamenti c.d. liberi (indipendenti). La dottrina maggioritaria pone invece il problema della tipicità in modo più incisivo anche per i regolamenti indipendenti.
+
 Sulle conseguenze della mancanza di una base legislativa del potere regolamentare si contrappongono due tesi:
 
 - secondo alcuni, il regolamento è **illegittimo**, per violazione di legge o per incompetenza, e deve quindi essere impugnato nei termini di decadenza;
 - secondo altri, il regolamento è **nullo** per carenza di potere (difetto assoluto di attribuzione, art. 21-*septies* L. n. 241/1990): si tratta di un vizio insanabile, rilevabile d'ufficio e senza necessità di impugnazione nei termini.
 
-La giurisprudenza si è interrogata, in particolare, sulle conseguenze in termini di invalidità del regolamento emanato dopo la scadenza del termine fissato dalla legge per l'esercizio della potestà regolamentare.
+La giurisprudenza si è interrogata, in particolare, sulle conseguenze del regolamento emanato dopo la scadenza del termine fissato dalla legge per l'esercizio della potestà regolamentare. Si esclude che il termine abbia natura perentoria e che la sua scadenza consumi il potere: poiché il legislatore ha ritenuto opportuno affidare alla normazione secondaria il completamento della disciplina, sarebbe contraddittorio che questa restasse lacunosa, e la legge di fatto inapplicata, solo perché l'autorità regolamentare non ha rispettato il termine assegnatole.
 
-### 9.3 Il riparto della potestà regolamentare tra Stato e Regioni
+### 9.3 I limiti della potestà regolamentare
+
+Come ogni fonte secondaria, i regolamenti incontrano i seguenti limiti:
+
+- non possono derogare né contrastare la Costituzione;
+- non possono derogare né contrastare le leggi ordinarie (art. 4, comma 1, preleggi), salvo che sia la legge stessa ad attribuire loro tale potere, come avviene per i regolamenti di delegificazione;
+- non possono disciplinare le materie coperte da riserva assoluta di legge, e neppure una legge ordinaria può attribuire loro tale potere;
+- non possono contrastare il diritto dell'Unione europea;
+- non possono derogare al principio di irretroattività (art. 11 preleggi), che per la legge ordinaria non ha rango costituzionale, salvo che in materia penale;
+- non possono introdurre sanzioni amministrative, che richiedono una base legislativa (art. 1 L. n. 689/1981), né prevedere fattispecie penali, stante la riserva di legge tendenzialmente assoluta in materia penale (art. 25, comma 2, Cost.);
+- i regolamenti emanati da autorità inferiori non possono contrastare quelli emanati dalle autorità gerarchicamente superiori: i regolamenti ministeriali, ad esempio, non possono dettare norme contrarie a quelli governativi (art. 4, comma 2, preleggi e art. 17, comma 3, L. n. 400/1988).
+
+### 9.4 Il riparto della potestà regolamentare tra Stato e Regioni
 
 La L. cost. n. 3/2001 ha introdotto il principio del **parallelismo** tra competenza legislativa e competenza regolamentare. Ai sensi dell'art. 117, comma 6, Cost., lo Stato è titolare della potestà regolamentare esclusivamente nelle materie di sua legislazione esclusiva, salva la possibilità di delegarla alle Regioni; in ogni altra materia la potestà regolamentare spetta alle Regioni. Ne è derivata una significativa riduzione dell'ambito dei regolamenti governativi e ministeriali.
 
 Nelle materie di potestà legislativa regionale, concorrente o residuale, lo Stato non può dunque adottare regolamenti. Fa eccezione l'attuazione degli obblighi europei: in caso di inerzia delle Regioni, lo Stato può intervenire in via suppletiva, nelle more dell'approvazione delle norme regionali (art. 117, comma 5, Cost. e L. n. 234/2012). Tali norme statali hanno carattere **cedevole**: perdono efficacia con l'entrata in vigore della normativa adottata da ciascuna Regione.
 
-### 9.4 Le tipologie (art. 17 L. n. 400/1988)
+### 9.5 Le tipologie (art. 17 L. n. 400/1988)
 
 L'art. 17, comma 1, L. 23 agosto 1988, n. 400 prevede che i regolamenti governativi siano emanati con decreto del Presidente della Repubblica, previa deliberazione del Consiglio dei ministri, sentito il parere del Consiglio di Stato. Le tipologie sono le seguenti.
 
@@ -212,11 +232,11 @@ L'art. 17, comma 1, L. 23 agosto 1988, n. 400 prevede che i regolamenti governat
 
 I regolamenti ministeriali e interministeriali (art. 17, comma 3) costituiscono una categoria distinta da queste cinque tipologie.
 
-### 9.5 I regolamenti ministeriali e interministeriali
+### 9.6 I regolamenti ministeriali e interministeriali
 
 I **regolamenti ministeriali e interministeriali** sono previsti dall'art. 17, comma 3, L. n. 400/1988 nelle materie di competenza di uno o più ministri. Possono essere emanati solo quando la legge espressamente conferisca tale potere e sono gerarchicamente subordinati ai regolamenti governativi, con i quali non possono porsi in contrasto. Devono essere comunicati al Presidente del Consiglio dei ministri prima della loro emanazione.
 
-### 9.6 Il procedimento di adozione
+### 9.7 Il procedimento di adozione
 
 Sotto il profilo formale, ai sensi dell'art. 17, comma 4, L. n. 400/1988, sia i regolamenti governativi sia quelli ministeriali e interministeriali:
 
@@ -224,13 +244,13 @@ Sotto il profilo formale, ai sensi dell'art. 17, comma 4, L. n. 400/1988, sia i 
 - sono sottoposti al visto e alla registrazione della Corte dei conti;
 - sono pubblicati nella Gazzetta Ufficiale.
 
-### 9.7 Regolamenti previsti da leggi speciali
+### 9.8 Regolamenti previsti da leggi speciali
 
 L'art. 17 L. n. 400/1988 non esaurisce la tipologia dei regolamenti governativi: numerose leggi speciali prevedono fattispecie che derogano alla disciplina generale.
 
 Durante l'emergenza Covid-19 si è fatto ampio ricorso ai decreti del Presidente del Consiglio dei ministri (d.P.C.M.) previsti dai decreti-legge emergenziali, che la Corte costituzionale ha qualificato come atti amministrativi e non come regolamenti.
 
-### 9.8 Il regime giuridico dei regolamenti
+### 9.9 Il regime giuridico dei regolamenti
 
 Data la loro doppia natura (§ 9.1), i regolamenti sono soggetti in parte al regime dei provvedimenti amministrativi.
 
@@ -362,8 +382,8 @@ Le principali conseguenze della distinzione sono le seguenti:
 - **interpretazione**: l'atto normativo si interpreta secondo i criteri dell'art. 12 delle disposizioni preliminari al codice civile; all'atto amministrativo generale si applicano invece, in via estensiva, le regole di interpretazione dei contratti (artt. 1362 ss. c.c.);
 - **vizi dell'atto applicativo**: l'atto contrario a un regolamento è illegittimo per **violazione di legge**, mentre l'inosservanza di un atto amministrativo generale costituisce una figura sintomatica di **eccesso di potere**. L'amministrazione può discostarsi dalle prescrizioni di un atto generale che si è data solo con una motivazione completa e adeguata, in ossequio ai principi di ragionevolezza e di parità di trattamento;
 - **ricorso per cassazione**: la violazione o falsa applicazione di un regolamento da parte del giudice è denunciabile in Cassazione come violazione di norme di diritto (art. 360, comma 1, n. 3, c.p.c.); non così l'erronea interpretazione di un atto generale;
-- **disapplicazione**: secondo la tesi maggioritaria, accolta dalla giurisprudenza più recente, il regolamento illegittimo può essere disapplicato dal giudice amministrativo (§ 9.8) e dalla stessa p.a., mentre l'atto amministrativo generale illegittimo può solo essere impugnato nei termini o annullato in autotutela;
-- **procedimento**: per i regolamenti governativi è previsto uno specifico procedimento di adozione (§ 9.6), la cui violazione ne determina l'illegittimità.
+- **disapplicazione**: secondo la tesi maggioritaria, accolta dalla giurisprudenza più recente, il regolamento illegittimo può essere disapplicato dal giudice amministrativo (§ 9.9) e dalla stessa p.a., mentre l'atto amministrativo generale illegittimo può solo essere impugnato nei termini o annullato in autotutela;
+- **procedimento**: per i regolamenti governativi è previsto uno specifico procedimento di adozione (§ 9.7), la cui violazione ne determina l'illegittimità.
 
 La distinzione aveva rilievo anche in ambito penale. Il delitto di abuso d'ufficio (art. 323 c.p.) richiedeva originariamente la violazione «di norme di legge o di regolamento»; il d.l. n. 76/2020 ha sostituito questo inciso con il riferimento a «specifiche regole di condotta espressamente previste dalla legge o da atti aventi forza di legge», escludendo così i regolamenti. Il reato è stato infine abrogato dalla L. 9 agosto 2024, n. 114.
 
