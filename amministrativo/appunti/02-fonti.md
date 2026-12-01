@@ -599,34 +599,58 @@ Nella giurisprudenza prevale la tesi intermedia della **natura mista**: i piani 
 
 ## 15. Le ordinanze contingibili e urgenti
 
-### 15.1 Funzione
+### 15.1 Nozione e funzione
 
-Ogni Stato deve disporre di strumenti per far fronte a emergenze imprevedibili. Le **ordinanze contingibili e urgenti** si pongono come una valvola di sfogo di cui ogni Stato di diritto deve necessariamente disporre: sono strumenti utili a fronteggiare emergenze che, per la loro imprevedibilità, non si prestano a essere classificate e disciplinate *ex ante* in modo puntuale dalle fonti primarie.
+Il termine **ordinanza** non ha una definizione precisa e indica atti di vario tipo, non necessariamente amministrativi. In ambito amministrativo designa gli atti che creano obblighi o divieti o impongono ordini.
+
+Ogni Stato deve disporre di strumenti per far fronte a emergenze imprevedibili. Le **ordinanze contingibili e urgenti** (o di necessità e urgenza) sono la valvola di sfogo di cui ogni Stato di diritto deve necessariamente disporre: servono a fronteggiare emergenze che, per la loro imprevedibilità, non si prestano a essere classificate e disciplinate *ex ante* in modo puntuale dalle fonti primarie.
+
+Si tratta di atti a contenuto atipico, adottabili nei soli casi espressamente previsti dalla legge, espressione di un potere amministrativo *extra ordinem* che attua una sorta di delega normativa «in bianco», per fronteggiare situazioni di urgente necessità quando gli strumenti ordinari previsti dal legislatore si rivelino inadeguati.
+
+Ne sono caratteristiche:
+
+- l'atipicità, l'indeterminatezza e l'elasticità del contenuto;
+- il potere di derogare alle disposizioni di legge, quando ciò sia necessario per fronteggiare la situazione di necessità e urgenza;
+- l'esistenza di una situazione eccezionale, imprevedibile e urgente;
+- la tutela di un interesse generale, che trascende la posizione del singolo soggetto nominativamente individuato;
+- un'adeguata motivazione, riferita alla fattispecie concreta, sui presupposti e sugli elementi costitutivi del provvedimento.
+
+Le ordinanze contingibili e urgenti, che derogano al principio di tipicità degli atti amministrativi, vanno distinte dagli **atti necessitati**: anche questi sono adottabili in situazioni di necessità e urgenza, ma sono atti tipici e nominati, il cui contenuto è integralmente predeterminato dal legislatore.
 
 ### 15.2 Le principali ipotesi
 
-A livello subcostituzionale numerose disposizioni di legge attribuiscono ad autorità amministrative il potere di emanare ordinanze contingibili e urgenti. Ad esempio:
+Il principio di legalità impone che il potere di ordinanza, specie quando può tradursi nella deroga a fonti primarie, sia espressamente previsto dalla legge. A livello subcostituzionale numerose disposizioni attribuiscono ad autorità amministrative questo potere. Ad esempio:
 
 - il **prefetto**, nel caso di urgenza o per grave necessità pubblica, ha facoltà di adottare i provvedimenti indispensabili per la tutela dell'ordine pubblico e della sicurezza pubblica (art. 2 TULPS, r.d. n. 773/1931);
-- in materia di **protezione civile**, quando si verificano calamità che richiedono interventi immediati con mezzi e poteri straordinari, il Consiglio dei ministri può deliberare lo **stato di emergenza**, fissandone la durata e l'estensione territoriale e disponendo in ordine all'esercizio del potere di ordinanza (artt. 24 e 25 d.lgs. n. 1/2018).
+- in materia di **protezione civile**, quando si verificano calamità che richiedono interventi immediati con mezzi e poteri straordinari, il Consiglio dei ministri può deliberare lo **stato di emergenza**, fissandone la durata e l'estensione territoriale e disponendo in ordine all'esercizio del potere di ordinanza (artt. 24 e 25 d.lgs. n. 1/2018). Le ordinanze di protezione civile sono adottate in deroga alle disposizioni vigenti, ma nel rispetto dei principi generali dell'ordinamento e delle norme dell'Unione europea;
+- il **sindaco** adotta ordinanze contingibili e urgenti quale rappresentante della comunità locale in caso di emergenze sanitarie o di igiene pubblica (art. 50, comma 5, TUEL) e quale ufficiale del Governo per prevenire ed eliminare gravi pericoli per l'incolumità pubblica e la sicurezza urbana (art. 54, comma 4, TUEL);
+- il **Ministro della salute** adotta ordinanze in materia di igiene e sanità pubblica (art. 32 L. n. 833/1978).
 
-Altre ipotesi rilevanti sono le ordinanze contingibili e urgenti del sindaco, quale rappresentante della comunità locale in caso di emergenze sanitarie o di igiene pubblica (art. 50, comma 5, TUEL) e quale ufficiale del Governo per prevenire ed eliminare gravi pericoli per l'incolumità pubblica e la sicurezza urbana (art. 54, comma 4, TUEL), e quelle del Ministro della salute in materia di igiene e sanità pubblica (art. 32 L. n. 833/1978). Le ordinanze di protezione civile sono adottate in deroga alle disposizioni vigenti, ma nel rispetto dei principi generali dell'ordinamento e delle norme dell'Unione europea.
+Il Consiglio di Stato, nel 2021, ha ad esempio ritenuto legittima l'ordinanza contingibile e urgente con cui il sindaco, nelle more della conclusione di una procedura di gara, aveva affidato in via transitoria il servizio di gestione dei rifiuti urbani a una nuova società, in sostituzione dell'affidataria.
 
 ### 15.3 Presupposti e limiti
 
-Le leggi che attribuiscono questi poteri si limitano di solito a individuare l'autorità competente, a descrivere in termini generali il presupposto che ne legittima l'esercizio e a specificare il fine pubblico da perseguire. L'autorità competente è quindi titolare di un'ampia discrezionalità.
+Le leggi che attribuiscono questi poteri si limitano di solito a individuare l'autorità competente, a descrivere in termini generali il presupposto che ne legittima l'esercizio e a specificare il fine pubblico da perseguire. L'autorità competente è quindi titolare di un'ampia discrezionalità, che incontra però limiti rigorosi, data la straordinarietà del potere.
 
-Questa discrezionalità incontra però alcuni limiti:
+Il principale limite sostanziale è il rispetto della Costituzione e, in particolare, del principio di **separazione dei poteri**: la p.a. non può esercitare poteri spettanti ad altri organi costituzionali, come quello legislativo, pur essendo consentita una deroga alla legge provvisoria e limitata nel tempo. La Corte costituzionale, già nel 1956 e nel 1961 con riferimento all'art. 2 TULPS, ha precisato che le ordinanze devono rispettare i principi generali dell'ordinamento giuridico, essere adeguatamente motivate e pubblicate, e non possono intervenire nelle materie coperte da riserva assoluta di legge.
 
-- la **proporzionalità**: il contenuto delle ordinanze deve essere calibrato in funzione della specifica emergenza;
-- la **temporaneità**: le ordinanze hanno efficacia limitata nel tempo;
-- la **residualità**: trattandosi di uno strumento *extra ordinem*, il potere di ordinanza può essere esercitato solo quando l'emergenza non possa essere fronteggiata con gli strumenti ordinari.
+Sono inoltre limiti al potere di ordinanza:
 
-La Corte costituzionale, già nel 1956 e nel 1961 con riferimento all'art. 2 TULPS, ha individuato ulteriori limiti: le ordinanze devono rispettare i principi generali dell'ordinamento giuridico, essere adeguatamente motivate e pubblicate, e non possono intervenire nelle materie coperte da riserva assoluta di legge.
+- l'**eccezionalità** e l'**imprevedibilità** della situazione;
+- la **temporaneità** degli effetti;
+- la **residualità**: trattandosi di uno strumento *extra ordinem*, il potere può essere esercitato solo quando l'emergenza non possa essere fronteggiata con gli strumenti ordinari;
+- la **proporzionalità**: secondo la giurisprudenza, l'amministrazione deve conformare il contenuto dell'ordinanza ai canoni di idoneità e congruità del mezzo prescelto rispetto allo scopo, di coerenza tra le circostanze di fatto e il contenuto dell'atto e del minor sacrificio possibile per i destinatari.
 
-### 15.4 Natura
+### 15.4 Natura e vizi
 
 Le ordinanze contingibili e urgenti hanno di regola **natura non normativa**. Tuttavia, quando la situazione di emergenza tende a protrarsi, esse finiscono inevitabilmente per acquistare il carattere dell'astrattezza e per perdere quello della temporaneità.
+
+Sulle conseguenze della mancanza dei presupposti di necessità e urgenza si confrontano due tesi:
+
+- secondo una prima tesi, si configura una **carenza di potere** in capo all'amministrazione, con conseguente **nullità** del provvedimento;
+- secondo un'altra tesi, si tratta di un cattivo uso del potere, cioè di uno sviamento dalla causa tipica, con conseguente mera **annullabilità** del provvedimento e giurisdizione del giudice amministrativo.
+
+In entrambi i casi, essendo ormai riconosciuta la risarcibilità degli interessi legittimi, il giudice può accordare la tutela risarcitoria per i danni causati dall'esercizio illegittimo del potere di ordinanza.
 
 ## 16. Le direttive e gli atti di indirizzo
 
