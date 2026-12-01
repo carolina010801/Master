@@ -261,22 +261,44 @@ L'art. 17 L. n. 400/1988 non esaurisce la tipologia dei regolamenti governativi:
 
 Durante l'emergenza Covid-19 si è fatto ampio ricorso ai decreti del Presidente del Consiglio dei ministri (d.P.C.M.) previsti dai decreti-legge emergenziali, che la Corte costituzionale ha qualificato come atti amministrativi e non come regolamenti.
 
-### 9.9 Il regime giuridico dei regolamenti
+### 9.9 Il regime giuridico e il sindacato della Corte costituzionale
 
 Data la loro doppia natura (§ 9.1), i regolamenti sono soggetti in parte al regime dei provvedimenti amministrativi.
 
-In quanto atti formalmente amministrativi, i regolamenti che contengono disposizioni contrarie alla legge possono essere **impugnati** davanti al giudice amministrativo.
+Secondo l'interpretazione letterale dell'art. 134 Cost., il sindacato di costituzionalità riguarda solo le fonti primarie, cioè le leggi e gli atti aventi forza di legge, con esclusione delle fonti secondarie. La stessa Corte costituzionale nega la propria competenza a giudicare della legittimità dei regolamenti, in quanto giudice delle leggi. I regolamenti restano quindi soggetti al regime degli atti amministrativi: se illegittimi, sono disapplicati dal giudice ordinario o annullati dal giudice amministrativo.
 
-Di regola il regolamento, essendo generale e astratto, non è immediatamente lesivo e va impugnato insieme all'atto applicativo che ne fa concreta applicazione (c.d. doppia impugnativa); è impugnabile autonomamente solo quando contiene prescrizioni immediatamente lesive (c.d. regolamenti volizione-azione).
+L'art. 134 Cost. non esclude, invece, che i regolamenti, come ogni atto amministrativo, siano sottoposti alla Corte costituzionale nell'ambito di un **conflitto di attribuzione**, in particolare tra Stato e Regioni.
 
-In base al principio di preferenza della legge, inoltre, i regolamenti illegittimi sono suscettibili di **disapplicazione** da parte del giudice ordinario.
+### 9.10 L'impugnazione davanti al giudice amministrativo
+
+L'azione di annullamento deve essere proposta dal titolare di una posizione giuridica qualificata, lesa dal regolamento, entro il termine di decadenza previsto dal codice del processo amministrativo (sessanta giorni, art. 29 c.p.a.).
+
+Il contenuto generale dei regolamenti rende però eccezionale la loro impugnazione diretta e immediata. Si distinguono, a questo fine:
+
+- i **regolamenti di volizione preliminare**, generali e astratti, che non incidono immediatamente sulla sfera giuridica dei destinatari: la lesione diviene attuale solo con il provvedimento applicativo;
+- i **regolamenti di volizione-azione**, regolamenti solo nominalmente, perché hanno contenuto puntuale, privo di generalità e astrattezza: non sono fonti normative e producono effetti immediatamente lesivi nella sfera dei destinatari.
+
+Per i regolamenti di volizione preliminare occorre distinguere:
+
+- se si fa valere un vizio proprio del provvedimento attuativo, non derivante dal regolamento, si impugna solo l'atto applicativo;
+- se il provvedimento applicativo mutua il vizio dal regolamento, il ricorrente deve impugnare congiuntamente l'atto applicativo e il regolamento presupposto, per evitare che questo continui a produrre effetti (c.d. **doppia impugnativa**).
+
+Il meccanismo della doppia impugnativa garantisce il rispetto dei principi del processo, tra cui la necessaria titolarità, in capo al ricorrente, di una posizione differenziata rispetto alla generalità dei consociati.
+
+I regolamenti di volizione-azione vanno invece impugnati immediatamente. La mancata impugnazione nel termine di decadenza preclude anche l'impugnazione degli atti applicativi per vizi derivanti dal regolamento; restano censurabili solo i loro vizi propri.
+
+Nei **regolamenti misti**, che contengono sia prescrizioni di carattere programmatico sia disposizioni immediatamente lesive, il regime di impugnazione varia a seconda della natura delle disposizioni contestate.
+
+### 9.11 La disapplicazione
+
+Davanti al giudice ordinario il regolamento illegittimo può essere **disapplicato** ai sensi dell'art. 5 della legge sul contenzioso amministrativo (§ 7.3).
 
 Anche il giudice amministrativo può disapplicare una norma regolamentare, in almeno due ipotesi:
 
 - quando il provvedimento impugnato viola un regolamento che, a sua volta, è difforme dalla legge: il regolamento illegittimo non può fungere da parametro di legittimità del provvedimento;
 - quando il provvedimento impugnato è conforme a un regolamento che però contrasta con la legge: il giudice disapplica il regolamento e valuta il provvedimento direttamente alla stregua della legge.
 
-I regolamenti, pur essendo fonti del diritto, non sono soggetti al sindacato della Corte costituzionale, che giudica solo delle leggi e degli atti aventi forza di legge (art. 134 Cost.). Il controllo sulla loro legittimità, come per gli atti generali, è quindi affidato al giudice comune nel caso concreto, con lo strumento aggiuntivo, per i regolamenti, della disapplicazione.
+Il controllo sulla legittimità dei regolamenti è quindi affidato al giudice comune nel caso concreto, come per gli atti generali, ma con lo strumento aggiuntivo della disapplicazione (§ 14.3).
 
 ## 10. Testi unici e codici
 
@@ -406,7 +428,7 @@ Le principali conseguenze della distinzione sono le seguenti:
 - **interpretazione**: l'atto normativo si interpreta secondo i criteri dell'art. 12 delle disposizioni preliminari al codice civile; all'atto amministrativo generale si applicano invece, in via estensiva, le regole di interpretazione dei contratti (artt. 1362 ss. c.c.);
 - **vizi dell'atto applicativo**: l'atto contrario a un regolamento è illegittimo per **violazione di legge**, mentre l'inosservanza di un atto amministrativo generale costituisce una figura sintomatica di **eccesso di potere**. L'amministrazione può discostarsi dalle prescrizioni di un atto generale che si è data solo con una motivazione completa e adeguata, in ossequio ai principi di ragionevolezza e di parità di trattamento;
 - **ricorso per cassazione**: la violazione o falsa applicazione di un regolamento da parte del giudice è denunciabile in Cassazione come violazione di norme di diritto (art. 360, comma 1, n. 3, c.p.c.); non così l'erronea interpretazione di un atto generale;
-- **disapplicazione**: secondo la tesi maggioritaria, accolta dalla giurisprudenza più recente, il regolamento illegittimo può essere disapplicato dal giudice amministrativo (§ 9.9) e dalla stessa p.a., mentre l'atto amministrativo generale illegittimo può solo essere impugnato nei termini o annullato in autotutela;
+- **disapplicazione**: secondo la tesi maggioritaria, accolta dalla giurisprudenza più recente, il regolamento illegittimo può essere disapplicato dal giudice amministrativo (§ 9.11) e dalla stessa p.a., mentre l'atto amministrativo generale illegittimo può solo essere impugnato nei termini o annullato in autotutela;
 - **procedimento**: per i regolamenti governativi è previsto uno specifico procedimento di adozione (§ 9.7), la cui violazione ne determina l'illegittimità.
 
 La distinzione aveva rilievo anche in ambito penale. Il delitto di abuso d'ufficio (art. 323 c.p.) richiedeva originariamente la violazione «di norme di legge o di regolamento»; il d.l. n. 76/2020 ha sostituito questo inciso con il riferimento a «specifiche regole di condotta espressamente previste dalla legge o da atti aventi forza di legge», escludendo così i regolamenti. Il reato è stato infine abrogato dalla L. 9 agosto 2024, n. 114.
