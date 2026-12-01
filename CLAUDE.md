@@ -50,6 +50,7 @@ L'ambiente serve anche a raccogliere appunti di diritto amministrativo dettati d
 ## Regole per la dettatura
 
 - Il dettato non si trascrive alla lettera: si **rielabora** in forma di appunto ordinato, mantenendone tutto il contenuto.
+- Stile **sintetico ma completo**: nessun concetto del dettato va perso, ma si eliminano ridondanze, giri di parole e ripetizioni, anche rispetto a quanto già scritto in altri paragrafi o file (in tal caso si integra il punto già esistente o si rinvia ad esso).
 - **Grammatica e sintassi** si correggono sempre dove opportuno (periodi spezzati, ripetizioni, costruzioni tipiche del parlato).
 - **Correzioni sostanziali**: se il dettato contiene un errore o un'imprecisione (es. articolo sbagliato, norma abrogata o modificata, nozione inesatta), si corregge direttamente nel testo, **senza segnalarlo** (niente riquadri «Correzione» né riferimenti al dettato), ma solo se si è certi della correzione. In caso di dubbio non si inserisce l'affermazione dubbia nel testo e lo si dice all'utente in chat.
 - Le aggiunte proprie (es. aggiornamenti normativi, esempi, estremi) si inseriscono direttamente nel testo, senza segnalarle, e solo se certe.
