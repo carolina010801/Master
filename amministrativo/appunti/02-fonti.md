@@ -230,6 +230,8 @@ Anche il giudice amministrativo può disapplicare una norma regolamentare, in al
 - quando il provvedimento impugnato viola un regolamento che, a sua volta, è difforme dalla legge: il regolamento illegittimo non può fungere da parametro di legittimità del provvedimento;
 - quando il provvedimento impugnato è conforme a un regolamento che però contrasta con la legge: il giudice disapplica il regolamento e valuta il provvedimento direttamente alla stregua della legge.
 
+I regolamenti, pur essendo fonti del diritto, non sono soggetti al sindacato della Corte costituzionale, che giudica solo delle leggi e degli atti aventi forza di legge (art. 134 Cost.). Il controllo sulla loro legittimità, come per gli atti generali, è quindi affidato al giudice comune nel caso concreto, con lo strumento aggiuntivo, per i regolamenti, della disapplicazione.
+
 ## 10. Testi unici e codici
 
 ### 10.1 L'inflazione legislativa e il riordino normativo
@@ -330,10 +332,16 @@ Il criterio distintivo più utilizzato attiene ai **destinatari**. Il regolament
 
 Le principali conseguenze della distinzione sono le seguenti:
 
-- alle fonti secondarie si applicano i principi *iura novit curia* e *ignorantia legis non excusat*, che non valgono per gli atti amministrativi generali;
-- l'atto applicativo contrario a un regolamento è illegittimo per **violazione di legge**, mentre l'inosservanza di un atto amministrativo generale costituisce una figura sintomatica di **eccesso di potere**;
-- l'amministrazione può discostarsi dalle prescrizioni di un atto generale che si è data solo con una motivazione completa e adeguata, in ossequio ai principi di ragionevolezza e di parità di trattamento;
-- il regolamento illegittimo può essere disapplicato dal giudice (§ 9.7), mentre l'atto amministrativo generale illegittimo deve essere impugnato nei termini.
+- **conoscenza**: alle fonti secondarie si applicano i principi *iura novit curia* e *ignorantia legis non excusat*, che non valgono per gli atti amministrativi generali;
+- **interpretazione**: l'atto normativo si interpreta secondo i criteri dell'art. 12 delle disposizioni preliminari al codice civile; all'atto amministrativo generale si applicano invece, in via estensiva, le regole di interpretazione dei contratti (artt. 1362 ss. c.c.);
+- **vizi dell'atto applicativo**: l'atto contrario a un regolamento è illegittimo per **violazione di legge**, mentre l'inosservanza di un atto amministrativo generale costituisce una figura sintomatica di **eccesso di potere**. L'amministrazione può discostarsi dalle prescrizioni di un atto generale che si è data solo con una motivazione completa e adeguata, in ossequio ai principi di ragionevolezza e di parità di trattamento;
+- **ricorso per cassazione**: la violazione o falsa applicazione di un regolamento da parte del giudice è denunciabile in Cassazione come violazione di norme di diritto (art. 360, comma 1, n. 3, c.p.c.); non così l'erronea interpretazione di un atto generale;
+- **disapplicazione**: secondo la tesi maggioritaria, accolta dalla giurisprudenza più recente, il regolamento illegittimo può essere disapplicato dal giudice amministrativo (§ 9.7) e dalla stessa p.a., mentre l'atto amministrativo generale illegittimo può solo essere impugnato nei termini o annullato in autotutela;
+- **procedimento**: per i regolamenti governativi è previsto uno specifico procedimento di adozione (§ 9.5), la cui violazione ne determina l'illegittimità.
+
+La distinzione aveva rilievo anche in ambito penale. Il delitto di abuso d'ufficio (art. 323 c.p.) richiedeva originariamente la violazione «di norme di legge o di regolamento»; il d.l. n. 76/2020 ha sostituito questo inciso con il riferimento a «specifiche regole di condotta espressamente previste dalla legge o da atti aventi forza di legge», escludendo così i regolamenti. Il reato è stato infine abrogato dalla L. 9 agosto 2024, n. 114.
+
+Sotto altri profili, invece, la L. n. 241/1990 ha uniformato il trattamento di atti normativi e atti generali: per entrambi valgono l'esonero dall'obbligo di motivazione, l'inapplicabilità delle norme sulla partecipazione e l'esclusione dell'accesso (§ 14.2).
 
 ### 14.4 Bandi di concorso e bandi di gara
 
