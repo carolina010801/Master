@@ -173,7 +173,7 @@ Il sistema delle fonti è retto dal **principio gerarchico**. Le fonti primarie 
 
 Gli atti che rientrano tra le fonti secondarie hanno una **doppia natura**: sono formalmente (o soggettivamente) amministrativi, perché provengono da autorità amministrative, ma sono sostanzialmente normativi, perché hanno contenuto generale, astratto e innovativo. Ne è conferma l'art. 14 d.P.R. n. 1199/1971, che si riferisce ai regolamenti, fonti secondarie per eccellenza, come ad «atti amministrativi generali a contenuto normativo».
 
-Sul piano sostanziale, le fonti secondarie presentano quindi tre requisiti:
+Sul piano sostanziale, le fonti secondarie presentano quindi tre requisiti, che servono anche a distinguerle dagli atti amministrativi generali (§ 14.3):
 
 - la **generalità**, cioè l'indeterminabilità dei destinatari;
 - l'**astrattezza**, cioè l'idoneità a regolare una serie indefinita di casi;
@@ -328,7 +328,18 @@ Gli atti amministrativi generali sono soggetti a un regime che deroga in parte a
 
 Stabilire se un atto sia una fonte secondaria o un atto amministrativo generale è spesso problematico e non ammette soluzioni univoche. La questione non è meramente teorica, perché dalla qualificazione dipende la disciplina applicabile: se l'atto è espressione di potestà normativa, è fonte del diritto; se è un provvedimento, resta tale nonostante la generalità dei destinatari.
 
-Il criterio distintivo più utilizzato attiene ai **destinatari**. Il regolamento si rivolge a destinatari indeterminabili, sia *a priori* sia *a posteriori*; l'atto amministrativo generale si rivolge invece a una pluralità di soggetti non determinati *a priori*, ma determinabili *a posteriori*. L'atto generale, inoltre, non ha di regola carattere innovativo né, necessariamente, astratto.
+Per risolvere il problema, dottrina e giurisprudenza hanno fatto ricorso a criteri diversi: talvolta allo spessore politico dell'atto, talaltra a un criterio formale o a un criterio sostanziale. La giurisprudenza ha da tempo affermato l'irrinunciabilità del **criterio sostanziale**, in base al quale la natura dell'atto si accerta guardando al suo contenuto, e cioè alla generalità, astrattezza e innovatività delle prescrizioni che esso contiene.
+
+La **generalità** è l'elemento comune alle fonti secondarie e agli atti amministrativi generali, che si rivolgono entrambi a una pluralità indistinta di destinatari. La differenza sta nella determinabilità di questi ultimi: i destinatari dell'atto normativo non sono determinabili neppure *a posteriori*; quelli dell'atto amministrativo generale, pur non determinati *a priori*, sono agevolmente individuabili in un momento successivo. È il caso del bando di gara o di concorso, i cui destinatari diventano determinati con la presentazione delle domande.
+
+L'**astrattezza** ricorre quando le disposizioni dell'atto sono suscettibili di applicazione indefinitamente ripetuta a fattispecie concrete. Gli atti non normativi, invece, non disciplinano in astratto tipi di rapporti giuridici, ma mirano alla cura concreta di un determinato interesse pubblico.
+
+Sull'**innovatività** si contendono il campo due posizioni. Secondo una prima tesi, avallata dalla giurisprudenza costituzionale, il requisito indica l'attitudine dell'atto a modificare in modo stabile l'ordinamento giuridico. Secondo una diversa ricostruzione, hanno carattere normativo anche gli atti che recano precetti temporanei, cioè che innovano l'ordinamento per un periodo circoscritto.
+
+In sintesi, secondo il Consiglio di Stato:
+
+- gli **atti amministrativi generali** sono espressione di una potestà amministrativa, funzionale alla cura concreta di interessi pubblici, e i loro destinatari, pur non necessariamente determinati nel provvedimento, sono comunque determinabili;
+- i **regolamenti** sono espressione della potestà normativa dell'amministrazione, secondaria rispetto a quella legislativa ma comunque innovativa dell'ordinamento, e recano precetti generali e astratti.
 
 Le principali conseguenze della distinzione sono le seguenti:
 
