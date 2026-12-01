@@ -57,7 +57,7 @@ Le **direttive** hanno come destinatari gli Stati membri e sono vincolanti quant
 
 Le direttive sono adottate di regola dal Parlamento europeo e dal Consiglio con la procedura legislativa ordinaria; possono essere adottate anche dal solo Consiglio o dalla Commissione nei casi previsti dai Trattati.
 
-le direttive sufficientemente chiare, precise e incondizionate (c.d. *self-executing*), non recepite nel termine, possono produrre effetti diretti nei rapporti verticali, cioè essere fatte valere dal privato nei confronti dello Stato e delle pubbliche amministrazioni, che sono tenute ad applicarle.
+Le direttive sufficientemente chiare, precise e incondizionate (c.d. *self-executing*), non recepite nel termine, possono produrre effetti diretti nei rapporti verticali, cioè essere fatte valere dal privato nei confronti dello Stato e delle pubbliche amministrazioni, che sono tenute ad applicarle.
 
 Le **decisioni** hanno contenuto puntuale: applicano a fattispecie concrete le norme generali e astratte previste dal diritto europeo. Sono obbligatorie in tutti i loro elementi e, se designano i destinatari, sono obbligatorie soltanto nei confronti di questi.
 
@@ -95,7 +95,7 @@ Le **leggi-provvedimento** sono leggi prive dei caratteri della generalità e de
 
 La legge-provvedimento elimina le garanzie che il regime dell'atto e del procedimento amministrativo offre al privato, come il diritto di partecipare al procedimento o l'obbligo di motivazione. Essa, inoltre, non è impugnabile davanti al giudice amministrativo: può essere censurata soltanto sotto il profilo della legittimità costituzionale, con le forme, i limiti e i tempi propri del giudizio davanti alla Corte costituzionale.
 
-secondo l'orientamento costante della Corte costituzionale, le leggi-provvedimento non sono di per sé incompatibili con la Costituzione, ma sono soggette a uno scrutinio stretto di legittimità costituzionale, in particolare sotto il profilo della non arbitrarietà e della ragionevolezza delle scelte del legislatore.
+Secondo l'orientamento costante della Corte costituzionale, le leggi-provvedimento non sono di per sé incompatibili con la Costituzione, ma sono soggette a uno scrutinio stretto di legittimità costituzionale, in particolare sotto il profilo della non arbitrarietà e della ragionevolezza delle scelte del legislatore.
 
 ## 6. La riserva di legge
 
@@ -118,7 +118,7 @@ La riserva di legge si distingue in:
 - **rinforzata**, che aggiunge al carattere dell'assolutezza il fatto che la Costituzione ponga direttamente alcuni principi materiali o procedurali relativi alla disciplina della materia, che vincolano il legislatore ordinario;
 - **relativa**, che richiede che la legge ponga le prescrizioni di principio e consente l'emanazione di regolamenti esecutivi contenenti le norme di dettaglio che completano la disciplina della materia.
 
-esempi tipici sono, per la riserva assoluta, l'art. 13 Cost. (libertà personale) e l'art. 25, comma 2, Cost. (materia penale); per la riserva rinforzata, l'art. 16 Cost. (limiti alla libertà di circolazione solo «per motivi di sanità o di sicurezza»); per la riserva relativa, l'art. 23 Cost. (prestazioni personali e patrimoniali) e l'art. 97, comma 2, Cost. (organizzazione dei pubblici uffici).
+Esempi tipici sono, per la riserva assoluta, l'art. 13 Cost. (libertà personale) e l'art. 25, comma 2, Cost. (materia penale); per la riserva rinforzata, l'art. 16 Cost. (limiti alla libertà di circolazione solo «per motivi di sanità o di sicurezza»); per la riserva relativa, l'art. 23 Cost. (prestazioni personali e patrimoniali) e l'art. 97, comma 2, Cost. (organizzazione dei pubblici uffici).
 
 ## 7. Il principio di legalità
 
@@ -154,7 +154,7 @@ In una seconda accezione il principio di legalità richiede che il potere ammini
 
 La Corte costituzionale ha valorizzato il principio di legalità in senso sostanziale. Secondo la Corte non è sufficiente che il potere sia finalizzato dalla legge alla tutela di un bene o di un valore: è indispensabile che il suo esercizio sia determinato nel contenuto e nelle modalità, così da mantenere costantemente una copertura legislativa dell'azione amministrativa.
 
-il caso più noto è la pronuncia della Corte costituzionale del 2011 sulle ordinanze sindacali in materia di sicurezza urbana (art. 54 TUEL), con cui è stato dichiarato illegittimo il potere del sindaco di adottare ordinanze non contingibili e urgenti prive di adeguata delimitazione legislativa.
+Il caso più noto è la pronuncia della Corte costituzionale del 2011 sulle ordinanze sindacali in materia di sicurezza urbana (art. 54 TUEL), con cui è stato dichiarato illegittimo il potere del sindaco di adottare ordinanze non contingibili e urgenti prive di adeguata delimitazione legislativa.
 
 ## 8. Riserva di legge relativa e principio di legalità
 
@@ -220,7 +220,11 @@ Prima della riforma del 2001 la Costituzione si occupava dei regolamenti solo in
 
 La L. cost. n. 3/2001 ha dato al potere regolamentare una salda copertura costituzionale e ne ha profondamente modificato l'assetto, ridimensionando quello statale a favore di quello regionale. Il nuovo art. 117, comma 6, Cost. ha introdotto il principio del **parallelismo** tra competenza legislativa e competenza regolamentare: lo Stato è titolare della potestà regolamentare esclusivamente nelle materie di sua legislazione esclusiva, salva la possibilità di delegarla alle Regioni; in ogni altra materia la potestà regolamentare spetta alle Regioni. Ne è derivata una significativa riduzione dell'ambito dei regolamenti governativi e ministeriali. La disposizione ha trovato attuazione, per la potestà normativa degli enti locali, nella L. 5 giugno 2003, n. 131 (c.d. legge La Loggia).
 
-Nelle materie di potestà legislativa regionale, concorrente o residuale, lo Stato non può dunque adottare regolamenti. Fa eccezione l'attuazione degli obblighi europei: in caso di inerzia delle Regioni, lo Stato può intervenire in via suppletiva, nelle more dell'approvazione delle norme regionali (art. 117, comma 5, Cost. e L. n. 234/2012). Tali norme statali hanno carattere **cedevole**: perdono efficacia con l'entrata in vigore della normativa adottata da ciascuna Regione.
+Nelle materie di potestà legislativa regionale lo Stato non può dunque adottare regolamenti. Nelle materie residuali non ha infatti alcun potere di intervento; in quelle concorrenti (art. 117, comma 3, Cost.) la sua azione è limitata alla determinazione dei principi fondamentali, che possono essere posti solo con legge e non con regolamento. La *ratio* è quella di adeguare i metodi della legislazione alle esigenze dell'autonomia e del decentramento.
+
+Fa eccezione l'attuazione degli obblighi europei. L'Adunanza generale del Consiglio di Stato, con un parere del 2002, ha ritenuto che il Governo possa emanare regolamenti anche nelle materie di competenza regionale per recepire direttive che le Regioni non abbiano tempestivamente trasposto, purché la norma statale contenga la c.d. **clausola di cedevolezza**. Il Consiglio di Stato ha fondato questa conclusione sull'art. 117, comma 5, Cost., che consente l'intervento sostitutivo dello Stato per rimediare al mancato esercizio, da parte delle Regioni, del potere-dovere di attuare il diritto europeo. La regola è oggi recepita dall'art. 41 L. n. 234/2012: le norme statali così adottate si applicano solo nelle Regioni che non hanno ancora provveduto e perdono efficacia con l'entrata in vigore della normativa regionale di attuazione.
+
+Il baricentro del potere normativo si è così spostato verso le Regioni e le Province autonome, titolari del monopolio della potestà regolamentare nelle materie di loro competenza (§ 11.3).
 
 ### 9.5 Le tipologie (art. 17 L. n. 400/1988)
 
@@ -312,7 +316,7 @@ La Costituzione prevede tre fonti normative regionali: gli statuti, le leggi e i
 
 Lo **statuto** della Regione ordinaria determina, in armonia con la Costituzione, la forma di governo e i principi fondamentali di organizzazione e funzionamento (art. 123 Cost.). È approvato con un procedimento aggravato: legge regionale approvata dal Consiglio regionale a maggioranza assoluta, con due deliberazioni successive adottate a intervallo non minore di due mesi.
 
-ai sensi dell'art. 123 Cost., il Governo può promuovere la questione di legittimità costituzionale dello statuto entro trenta giorni dalla pubblicazione; lo statuto è inoltre sottoposto a *referendum* popolare se, entro tre mesi dalla pubblicazione, ne fa richiesta un cinquantesimo degli elettori della Regione o un quinto dei componenti del Consiglio regionale.
+Ai sensi dell'art. 123 Cost., il Governo può promuovere la questione di legittimità costituzionale dello statuto entro trenta giorni dalla pubblicazione; lo statuto è inoltre sottoposto a *referendum* popolare se, entro tre mesi dalla pubblicazione, ne fa richiesta un cinquantesimo degli elettori della Regione o un quinto dei componenti del Consiglio regionale.
 
 Lo statuto delle Regioni a statuto speciale è invece adottato con legge costituzionale (art. 116 Cost.).
 
@@ -325,11 +329,15 @@ La giurisprudenza costituzionale ha peraltro ritenuto che, entro certi limiti, l
 - alcune materie di competenza legislativa esclusiva statale hanno natura **trasversale** e consentono quindi alla legge statale di introdurre disposizioni che le Regioni non possono derogare;
 - in base al principio di **sussidiarietà verticale**, quando una funzione amministrativa richiede di essere esercitata in modo unitario a livello statale, anche la relativa funzione legislativa viene, per così dire, **attratta** nella competenza statale (c.d. chiamata in sussidiarietà).
 
-sono tipicamente considerate materie trasversali la tutela della concorrenza, la determinazione dei livelli essenziali delle prestazioni concernenti i diritti civili e sociali e la tutela dell'ambiente (art. 117, comma 2, lett. *e*, *m* e *s*, Cost.). La chiamata in sussidiarietà è stata elaborata dalla Corte costituzionale nel 2003, che l'ha subordinata, tra l'altro, al rispetto del principio di leale collaborazione, in particolare attraverso il raggiungimento di un'intesa con le Regioni interessate.
+Sono tipicamente considerate materie trasversali la tutela della concorrenza, la determinazione dei livelli essenziali delle prestazioni concernenti i diritti civili e sociali e la tutela dell'ambiente (art. 117, comma 2, lett. *e*, *m* e *s*, Cost.). La chiamata in sussidiarietà è stata elaborata dalla Corte costituzionale nel 2003, che l'ha subordinata, tra l'altro, al rispetto del principio di leale collaborazione, in particolare attraverso il raggiungimento di un'intesa con le Regioni interessate.
 
 ### 11.3 I regolamenti regionali
 
 I **regolamenti regionali** possono essere emanati, secondo il principio del parallelismo tra funzione legislativa e funzione regolamentare, nelle materie di competenza legislativa concorrente e residuale delle Regioni, oltre che nelle materie di competenza esclusiva statale in caso di delega da parte dello Stato (art. 117, comma 6, Cost.).
+
+Nelle materie di competenza residuale le Regioni dispongono di spazi di normazione particolarmente ampi. Nelle materie di competenza concorrente, invece, dopo i principi fondamentali fissati dallo Stato, i tratti essenziali della disciplina devono essere dettati dal legislatore regionale: tra la legge statale di principio e il regolamento regionale deve sempre interporsi una normativa regionale di rango primario.
+
+Se lo Stato non ha ancora fissato i principi fondamentali, la Regione può comunque legiferare, ricavandoli dalla legislazione statale vigente. Ritenere il contrario significherebbe consentire che l'inerzia dello Stato paralizzi *sine die* la potestà legislativa regionale, in contrasto con l'equiordinazione tra Stato e Regioni e con un orientamento che la Corte costituzionale aveva già affermato prima della riforma del Titolo V.
 
 Dopo la L. cost. n. 1/1999, che ha modificato l'art. 121 Cost., la Costituzione non riserva più la potestà regolamentare al Consiglio regionale: l'organo competente è individuato dallo statuto di ciascuna Regione, che spesso la attribuisce alla Giunta.
 
@@ -341,7 +349,7 @@ Le fonti normative di Comuni, Province e Città metropolitane sono essenzialment
 
 Gli **statuti** sono menzionati dall'art. 114, comma 2, Cost., secondo cui Comuni, Province, Città metropolitane e Regioni sono enti autonomi con propri statuti, poteri e funzioni secondo i principi fissati dalla Costituzione. Nella gerarchia delle fonti lo statuto ha rango **subprimario**: si colloca al di sotto delle leggi statali che ne fissano i principi (art. 6 TUEL), ma prevale sui regolamenti dell'ente.
 
-lo statuto è approvato dal Consiglio con il voto favorevole dei due terzi dei consiglieri assegnati; se tale maggioranza non è raggiunta, la votazione è ripetuta in successive sedute ed è sufficiente la maggioranza assoluta in due votazioni (art. 6, comma 4, TUEL).
+Lo statuto è approvato dal Consiglio con il voto favorevole dei due terzi dei consiglieri assegnati; se tale maggioranza non è raggiunta, la votazione è ripetuta in successive sedute ed è sufficiente la maggioranza assoluta in due votazioni (art. 6, comma 4, TUEL).
 
 ### 12.2 I regolamenti
 
@@ -349,13 +357,13 @@ I **regolamenti** degli enti locali sono richiamati dall'art. 117, comma 6, Cost
 
 I regolamenti comunali, approvati di regola dal Consiglio comunale, sono una fonte di utilizzo assai frequente e intervengono in materie importanti come l'urbanistica, l'edilizia, il traffico e il commercio.
 
-fa eccezione il regolamento sull'ordinamento degli uffici e dei servizi, adottato dalla Giunta nel rispetto dei criteri generali stabiliti dal Consiglio (art. 48, comma 3, TUEL).
+Fa eccezione il regolamento sull'ordinamento degli uffici e dei servizi, adottato dalla Giunta nel rispetto dei criteri generali stabiliti dal Consiglio (art. 48, comma 3, TUEL).
 
 ## 13. Le autorità amministrative indipendenti
 
 Le **autorità amministrative indipendenti** svolgono un ruolo di vigilanza e regolazione di particolari settori economici e sono titolari di poteri di auto-organizzazione e normativi assai estesi.
 
-poiché le leggi istitutive attribuiscono spesso a queste autorità poteri normativi poco delimitati, la giurisprudenza amministrativa ritiene che il deficit di legalità sostanziale sia compensato da un rafforzamento della **legalità procedurale**, cioè da garanzie di partecipazione degli interessati (consultazioni) e da un obbligo di motivazione anche degli atti regolatori generali.
+Poiché le leggi istitutive attribuiscono spesso a queste autorità poteri normativi poco delimitati, la giurisprudenza amministrativa ritiene che il deficit di legalità sostanziale sia compensato da un rafforzamento della **legalità procedurale**, cioè da garanzie di partecipazione degli interessati (consultazioni) e da un obbligo di motivazione anche degli atti regolatori generali.
 
 ## 14. Gli atti amministrativi generali
 
@@ -413,7 +421,7 @@ I **bandi di concorso** costituiscono l'atto di avvio del procedimento di selezi
 
 Il **bando di gara** costituisce la *lex specialis* della singola procedura: vincola la stazione appaltante e condiziona la legittimità degli atti successivamente adottati.
 
-proprio perché vincola la stazione appaltante, il bando non può essere da essa disapplicato. Di regola il bando va impugnato insieme all'atto applicativo che rende attuale la lesione (esclusione o aggiudicazione); va invece impugnato immediatamente quando contiene clausole che impediscono la partecipazione alla gara (c.d. clausole escludenti), secondo quanto ribadito dall'Adunanza plenaria del Consiglio di Stato nel 2018.
+Proprio perché vincola la stazione appaltante, il bando non può essere da essa disapplicato. Di regola il bando va impugnato insieme all'atto applicativo che rende attuale la lesione (esclusione o aggiudicazione); va invece impugnato immediatamente quando contiene clausole che impediscono la partecipazione alla gara (c.d. clausole escludenti), secondo quanto ribadito dall'Adunanza plenaria del Consiglio di Stato nel 2018.
 
 ### 14.5 Gli atti di pianificazione e programmazione
 
@@ -442,7 +450,7 @@ Il PRG si inserisce in un sistema articolato di strumenti di pianificazione ed �
 
 Il PRG è approvato all'esito di un procedimento aperto alla partecipazione dei privati: il progetto di piano adottato dal Comune è depositato presso la segreteria comunale per trenta giorni consecutivi, durante i quali chiunque può prenderne visione, e nei trenta giorni successivi possono essere presentate osservazioni (art. 9 L. n. 1150/1942).
 
-secondo l'orientamento consolidato della giurisprudenza, le osservazioni dei privati costituiscono un mero apporto collaborativo: l'amministrazione non è tenuta a confutarle analiticamente, essendo sufficiente che le abbia esaminate e motivate in termini generali.
+Secondo l'orientamento consolidato della giurisprudenza, le osservazioni dei privati costituiscono un mero apporto collaborativo: l'amministrazione non è tenuta a confutarle analiticamente, essendo sufficiente che le abbia esaminate e motivate in termini generali.
 
 Poiché la procedura di approvazione richiede tempi lunghi, il piano produce effetti fin dalla sua adozione formale: preclude il rilascio di permessi di costruire in contrasto con le nuove prescrizioni (c.d. **misure di salvaguardia**, oggi previste dall'art. 12, comma 3, d.P.R. n. 380/2001).
 
@@ -465,7 +473,7 @@ A livello subcostituzionale numerose disposizioni di legge attribuiscono ad auto
 - il **prefetto**, nel caso di urgenza o per grave necessità pubblica, ha facoltà di adottare i provvedimenti indispensabili per la tutela dell'ordine pubblico e della sicurezza pubblica (art. 2 TULPS, r.d. n. 773/1931);
 - in materia di **protezione civile**, quando si verificano calamità che richiedono interventi immediati con mezzi e poteri straordinari, il Consiglio dei ministri può deliberare lo **stato di emergenza**, fissandone la durata e l'estensione territoriale e disponendo in ordine all'esercizio del potere di ordinanza (artt. 24 e 25 d.lgs. n. 1/2018).
 
-altre ipotesi rilevanti sono le ordinanze contingibili e urgenti del sindaco, quale rappresentante della comunità locale in caso di emergenze sanitarie o di igiene pubblica (art. 50, comma 5, TUEL) e quale ufficiale del Governo per prevenire ed eliminare gravi pericoli per l'incolumità pubblica e la sicurezza urbana (art. 54, comma 4, TUEL), e quelle del Ministro della salute in materia di igiene e sanità pubblica (art. 32 L. n. 833/1978). Le ordinanze di protezione civile sono adottate in deroga alle disposizioni vigenti, ma nel rispetto dei principi generali dell'ordinamento e delle norme dell'Unione europea.
+Altre ipotesi rilevanti sono le ordinanze contingibili e urgenti del sindaco, quale rappresentante della comunità locale in caso di emergenze sanitarie o di igiene pubblica (art. 50, comma 5, TUEL) e quale ufficiale del Governo per prevenire ed eliminare gravi pericoli per l'incolumità pubblica e la sicurezza urbana (art. 54, comma 4, TUEL), e quelle del Ministro della salute in materia di igiene e sanità pubblica (art. 32 L. n. 833/1978). Le ordinanze di protezione civile sono adottate in deroga alle disposizioni vigenti, ma nel rispetto dei principi generali dell'ordinamento e delle norme dell'Unione europea.
 
 ### 15.3 Presupposti e limiti
 
@@ -477,7 +485,7 @@ Questa discrezionalità incontra però alcuni limiti:
 - la **temporaneità**: le ordinanze hanno efficacia limitata nel tempo;
 - la **residualità**: trattandosi di uno strumento *extra ordinem*, il potere di ordinanza può essere esercitato solo quando l'emergenza non possa essere fronteggiata con gli strumenti ordinari.
 
-la Corte costituzionale, già nel 1956 e nel 1961 con riferimento all'art. 2 TULPS, ha individuato ulteriori limiti: le ordinanze devono rispettare i principi generali dell'ordinamento giuridico, essere adeguatamente motivate e pubblicate, e non possono intervenire nelle materie coperte da riserva assoluta di legge.
+La Corte costituzionale, già nel 1956 e nel 1961 con riferimento all'art. 2 TULPS, ha individuato ulteriori limiti: le ordinanze devono rispettare i principi generali dell'ordinamento giuridico, essere adeguatamente motivate e pubblicate, e non possono intervenire nelle materie coperte da riserva assoluta di legge.
 
 ### 15.4 Natura
 
@@ -506,7 +514,7 @@ Tra gli esempi più rilevanti vi è il rapporto tra ministro e dirigenti general
 - al ministro è preclusa ogni competenza gestionale e amministrativa diretta: egli può soltanto formulare direttive generali per l'attività amministrativa e per la gestione;
 - i dirigenti sono titolari dei poteri di gestione e di adozione degli atti e dei provvedimenti, curano l'attuazione delle direttive generali del ministro e, a loro volta, definiscono gli obiettivi che i dirigenti loro sottoposti devono perseguire.
 
-l'art. 14, comma 3, d.lgs. n. 165/2001 stabilisce espressamente che il ministro non può revocare, riformare, riservare o avocare a sé o altrimenti adottare provvedimenti o atti di competenza dei dirigenti.
+L'art. 14, comma 3, d.lgs. n. 165/2001 stabilisce espressamente che il ministro non può revocare, riformare, riservare o avocare a sé o altrimenti adottare provvedimenti o atti di competenza dei dirigenti.
 
 ### 16.3 Le direttive nei rapporti intersoggettivi
 
@@ -528,11 +536,11 @@ Un esempio è offerto dall'**ordinamento sportivo**, che prevede un'organizzazio
 
 Le norme interne, e i comportamenti tenuti sulla base di esse, acquistano sempre più spesso rilevanza nell'ordinamento generale. L'illecito sportivo, ad esempio, può comportare l'applicazione non solo delle sanzioni previste dalle norme interne dell'ordinamento sportivo, ma anche di quelle previste dall'ordinamento generale.
 
-i rapporti tra ordinamento sportivo e ordinamento statale sono oggi disciplinati dal d.l. n. 220/2003, convertito dalla L. n. 280/2003, che riconosce l'autonomia dell'ordinamento sportivo, salvi i casi di rilevanza per l'ordinamento statale di situazioni giuridiche soggettive connesse con esso. Sul piano penale, la frode in competizioni sportive è punita dalla L. n. 401/1989.
+I rapporti tra ordinamento sportivo e ordinamento statale sono oggi disciplinati dal d.l. n. 220/2003, convertito dalla L. n. 280/2003, che riconosce l'autonomia dell'ordinamento sportivo, salvi i casi di rilevanza per l'ordinamento statale di situazioni giuridiche soggettive connesse con esso. Sul piano penale, la frode in competizioni sportive è punita dalla L. n. 401/1989.
 
 Contribuisce alla rilevanza esterna delle norme interne anche l'**obbligo di pubblicazione**, che le rende conoscibili al di là della cerchia, talvolta ristretta, dei titolari e degli addetti agli uffici. Se l'amministrazione emana un provvedimento in violazione di una norma interna, il giudice amministrativo può quindi censurarlo.
 
-l'obbligo di pubblicazione di direttive, circolari, programmi e istruzioni è oggi previsto dall'art. 12 d.lgs. n. 33/2013 (decreto trasparenza).
+L'obbligo di pubblicazione di direttive, circolari, programmi e istruzioni è oggi previsto dall'art. 12 d.lgs. n. 33/2013 (decreto trasparenza).
 
 ### 17.3 Le circolari
 
@@ -544,7 +552,7 @@ Il contenuto delle circolari è vario: possono contenere ordini, direttive o int
 - Le **circolari normative** hanno la funzione di orientare l'esercizio del potere discrezionale degli organi titolari del potere amministrativo. Non hanno per oggetto l'interpretazione delle norme da applicare, bensì gli spazi di valutazione discrezionale che la legge rimette all'autorità amministrativa.
 - Le **circolari informative** sono emanate per diffondere all'interno dell'organizzazione notizie, informazioni e messaggi di varia natura.
 
-secondo l'orientamento consolidato della giurisprudenza, le circolari interpretative non sono vincolanti né per i privati né per il giudice, e non sono autonomamente impugnabili, salvo che contengano prescrizioni immediatamente lesive.
+Secondo l'orientamento consolidato della giurisprudenza, le circolari interpretative non sono vincolanti né per i privati né per il giudice, e non sono autonomamente impugnabili, salvo che contengano prescrizioni immediatamente lesive.
 
 ## 18. La *soft law*
 
@@ -566,7 +574,7 @@ Molti Stati si sono dotati di strumenti volti a promuovere la qualità della reg
 
 L'**analisi di impatto della regolazione (AIR)** obbliga le pubbliche amministrazioni, prima di approvare un atto di regolazione, a individuare e confrontare le soluzioni alternative possibili, compresa quella di non intervenire, valutandone gli effetti sui destinatari.
 
-l'AIR è disciplinata in via generale dall'art. 14 L. n. 246/2005, che prevede anche la verifica dell'impatto della regolazione (VIR), cioè la valutazione *ex post* degli effetti prodotti dagli atti normativi adottati.
+L'AIR è disciplinata in via generale dall'art. 14 L. n. 246/2005, che prevede anche la verifica dell'impatto della regolazione (VIR), cioè la valutazione *ex post* degli effetti prodotti dagli atti normativi adottati.
 
 ### 19.3 Il *nudge*
 
@@ -574,4 +582,4 @@ In epoca recente sono stati sperimentati in vari Paesi modelli innovativi di reg
 
 Lo Stato, anziché obbligare i privati a tenere determinati comportamenti, eventualmente con la minaccia di sanzioni, individua l'opzione che ritiene preferibile nell'interesse reale degli stessi privati, senza però eliminarne la libertà di scelta. L'opzione proposta dai pubblici poteri si applica, per così dire, **per *default***, cioè in mancanza di una diversa ed esplicita manifestazione di volontà dell'interessato. Lo Stato potrebbe, ad esempio, prevedere come regola generale una trattenuta sui salari per finanziare prestazioni previdenziali o sanitarie future, lasciando al lavoratore la facoltà di rinunciarvi.
 
-un esempio nell'ordinamento italiano è il meccanismo del silenzio-assenso per il conferimento del trattamento di fine rapporto ai fondi pensione, previsto dal d.lgs. n. 252/2005.
+Un esempio nell'ordinamento italiano è il meccanismo del silenzio-assenso per il conferimento del trattamento di fine rapporto ai fondi pensione, previsto dal d.lgs. n. 252/2005.
