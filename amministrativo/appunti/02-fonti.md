@@ -744,3 +744,39 @@ In epoca recente sono stati sperimentati in vari Paesi modelli innovativi di reg
 Lo Stato, anziché obbligare i privati a tenere determinati comportamenti, eventualmente con la minaccia di sanzioni, individua l'opzione che ritiene preferibile nell'interesse reale degli stessi privati, senza però eliminarne la libertà di scelta. L'opzione proposta dai pubblici poteri si applica, per così dire, **per *default***, cioè in mancanza di una diversa ed esplicita manifestazione di volontà dell'interessato. Lo Stato potrebbe, ad esempio, prevedere come regola generale una trattenuta sui salari per finanziare prestazioni previdenziali o sanitarie future, lasciando al lavoratore la facoltà di rinunciarvi.
 
 Un esempio nell'ordinamento italiano è il meccanismo del silenzio-assenso per il conferimento del trattamento di fine rapporto ai fondi pensione, previsto dal d.lgs. n. 252/2005.
+
+## 20. Ipotesi di confine tra fonti secondarie e atti amministrativi
+
+Esistono alcune categorie di atti la cui collocazione tra le fonti secondarie o tra gli atti amministrativi generali è incerta; per ciascuna vale il criterio sostanziale illustrato al § 14.3.
+
+### 20.1 I capitolati generali
+
+I **capitolati generali** contengono le condizioni generali applicabili a una serie indefinita di contratti stipulati dall'amministrazione; vanno distinti dai **capitolati speciali**, che disciplinano il singolo contratto e hanno natura negoziale o provvedimentale. Il caso classico è il capitolato generale per gli appalti di opere pubbliche dello Stato. Secondo l'orientamento tradizionale, questi capitolati hanno valore normativo per i contratti dello Stato, mentre per gli altri enti valgono solo come clausole negoziali, se espressamente richiamati nel contratto. Nel sistema attuale, la funzione di uniformazione è svolta in larga parte dai capitolati-tipo dell'ANAC (art. 222, comma 2, d.lgs. n. 36/2023; § 13.3).
+
+### 20.2 I provvedimenti prezzi e tariffari
+
+I **provvedimenti prezzi e tariffari** fissano in via autoritativa i prezzi di determinati beni o le tariffe di determinati servizi (c.d. prezzi amministrati). Storicamente erano adottati soprattutto dal Comitato interministeriale prezzi (CIP), poi soppresso; oggi le tariffe dei servizi di pubblica utilità sono in larga parte determinate dalle autorità indipendenti di regolazione.
+
+La loro natura è discussa: sono stati qualificati come atti amministrativi generali, come atti normativi o come atti plurimi. Quando sono imposti dalla legge, i prezzi così fissati si inseriscono di diritto nei contratti, anche in sostituzione delle clausole difformi pattuite dalle parti (art. 1339 c.c.).
+
+### 20.3 I bandi militari
+
+I **bandi militari** sono atti emanati in tempo di guerra dalle autorità militari, nei territori interessati dalle operazioni belliche, per disciplinare situazioni eccezionali, anche in deroga alla legislazione ordinaria. Costituiscono una fonte eccezionale, legata allo stato di guerra deliberato dalle Camere, che conferiscono al Governo i poteri necessari (art. 78 Cost.), e sono storicamente collocati tra le ipotesi limite del sistema delle fonti.
+
+### 20.4 Le carte dei servizi pubblici
+
+Le **carte dei servizi pubblici** sono atti con cui i soggetti erogatori di servizi pubblici fissano gli standard di qualità delle prestazioni, le modalità di accesso e di reclamo e le forme di ristoro per gli utenti in caso di disservizio. Sono state introdotte dalla direttiva del Presidente del Consiglio dei ministri del 27 gennaio 1994 sui principi per l'erogazione dei servizi pubblici e sono oggi previste, in via generale, dall'art. 11 d.lgs. n. 286/1999.
+
+Le carte costituiscono una forma di autovincolo del gestore e integrano il rapporto con l'utente. La loro violazione è rilevante anche sul piano processuale: la mancata osservanza degli obblighi contenuti nelle carte dei servizi è uno dei presupposti dell'azione per l'efficienza delle amministrazioni e dei concessionari di servizi pubblici (c.d. *class action* pubblica, art. 1 d.lgs. n. 198/2009).
+
+### 20.5 Le misure di contenimento dell'emergenza Covid-19 (d.l. n. 6/2020 e d.l. n. 19/2020)
+
+Il **d.l. 23 febbraio 2020, n. 6** prevedeva, all'art. 1, un elenco di misure di contenimento adottabili dalle autorità competenti nei Comuni e nelle aree interessati dal contagio e, all'art. 2, la possibilità di adottare «ulteriori misure di contenimento e gestione dell'emergenza» anche fuori da tali casi. Quest'ultima clausola, priva di una tipizzazione delle misure, è stata criticata per la sua compatibilità con il principio di legalità e con le riserve di legge poste a tutela delle libertà costituzionali.
+
+Il **d.l. 25 marzo 2020, n. 19** ha abrogato quasi interamente il d.l. n. 6/2020 e ha rimediato a queste criticità:
+
+- ha **tipizzato** le misure adottabili, in un elenco tassativo (art. 1, comma 2);
+- ne ha previsto l'adozione per periodi predeterminati, secondo principi di adeguatezza e proporzionalità al rischio effettivamente presente (art. 1);
+- ha individuato nel **d.P.C.M.** lo strumento di attuazione, adottato su proposta del Ministro della salute, sentiti gli altri ministri competenti e i presidenti delle Regioni interessate (art. 2).
+
+Come già osservato (§ 9.8), la Corte costituzionale ha qualificato i d.P.C.M. emergenziali come atti amministrativi e non come fonti normative: il fondamento del potere e la sua delimitazione si trovano nel decreto-legge, che ne ha tipizzato i contenuti.
