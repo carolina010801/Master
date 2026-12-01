@@ -399,11 +399,55 @@ I regolamenti comunali, approvati di regola dal Consiglio comunale, sono una fon
 
 Fa eccezione il regolamento sull'ordinamento degli uffici e dei servizi, adottato dalla Giunta nel rispetto dei criteri generali stabiliti dal Consiglio (art. 48, comma 3, TUEL).
 
-## 13. Le autorità amministrative indipendenti
+## 13. Le autorità amministrative indipendenti e le linee guida ANAC
+
+### 13.1 I poteri normativi delle autorità indipendenti
 
 Le **autorità amministrative indipendenti** svolgono un ruolo di vigilanza e regolazione di particolari settori economici e sono titolari di poteri di auto-organizzazione e normativi assai estesi.
 
-Poiché le leggi istitutive attribuiscono spesso a queste autorità poteri normativi poco delimitati, la giurisprudenza amministrativa ritiene che il deficit di legalità sostanziale sia compensato da un rafforzamento della **legalità procedurale**, cioè da garanzie di partecipazione degli interessati (consultazioni) e da un obbligo di motivazione anche degli atti regolatori generali.
+Poiché le leggi istitutive attribuiscono spesso a queste autorità poteri normativi poco delimitati, la giurisprudenza amministrativa ritiene che il deficit di legalità sostanziale sia compensato da un rafforzamento della **legalità procedurale**. Gli atti di regolazione delle autorità indipendenti, organismi di natura tecnica e non politica, sono quindi soggetti a precise garanzie:
+
+- l'obbligo di sottoporre le delibere di regolazione a una preventiva **consultazione** degli interessati, forma necessaria, strutturale e trasparente di partecipazione al processo decisionale;
+- l'obbligo di motivazione, anche per gli atti regolatori generali;
+- l'utilizzo degli strumenti di qualità della regolazione, come l'AIR e la VIR (§ 19.2);
+- adeguate forme di pubblicità.
+
+### 13.2 Le linee guida nel codice dei contratti pubblici del 2016
+
+Il codice dei contratti pubblici del 2016 (d.lgs. n. 50/2016) aveva ridisegnato il sistema delle fonti del settore, abbandonando la tradizionale dicotomia legge-regolamento e prevedendo una pluralità eterogenea di atti attuativi, denominati **linee guida**. L'obiettivo era un testo normativo unico, tendenzialmente completo, la cui attuazione di dettaglio fosse affidata a strumenti più elastici e flessibili del precedente regolamento di esecuzione (d.P.R. n. 207/2010), ritenuto inadatto alle esigenze di rapido adeguamento proprie del settore. La legge delega (art. 1, comma 1, lett. *t*, L. n. 11/2016) e il codice (art. 213, comma 2) attribuivano all'ANAC l'adozione di linee guida, bandi-tipo, contratti-tipo e altri strumenti di regolazione flessibile, anche vincolanti.
+
+Si distinguevano tre tipologie di atti attuativi:
+
+- le linee guida adottate con decreto del Ministro delle infrastrutture e dei trasporti, su proposta dell'ANAC;
+- le linee guida adottate con delibera dell'ANAC, vincolanti *erga omnes*;
+- le linee guida adottate con delibera dell'ANAC, non vincolanti.
+
+Poiché la legge taceva sulla loro natura giuridica, il Consiglio di Stato, in sede consultiva, ne ha ricostruito la collocazione nel sistema delle fonti.
+
+Le **linee guida ministeriali** hanno efficacia innovativa dell'ordinamento e contengono disposizioni generali e astratte. Indipendentemente dal *nomen iuris*, sono quindi **regolamenti ministeriali** ai sensi dell'art. 17, comma 3, L. n. 400/1988, con le relative conseguenze in ordine:
+
+- alla forza e al valore dell'atto;
+- alla forma e al procedimento di adozione previsti dai commi 3 e 4 dell'art. 17 (§ 9.6 e § 9.7);
+- ai limiti derivanti dalla potestà regolamentare costituzionalmente riconosciuta alle Regioni (§ 9.4);
+- al rafforzamento del procedimento disposto dalla legge delega.
+
+Le **linee guida vincolanti dell'ANAC** rientrano invece tra gli atti di regolazione delle autorità indipendenti: non sono regolamenti in senso proprio, ma atti amministrativi generali di regolazione. Questa qualificazione:
+
+- ne consente l'impugnazione davanti al giudice amministrativo;
+- non pregiudica, ma conferma, la loro efficacia vincolante *erga omnes* prevista dalla delega;
+- assicura anche a questi atti le garanzie di legalità procedurale proprie delle autorità indipendenti (§ 13.1); il Consiglio di Stato ha inoltre raccomandato di far confluire le linee guida relative alla stessa materia in testi unici integrati.
+
+La dottrina ha criticato questa ricostruzione, sostenendo che anche le linee guida vincolanti dell'ANAC avrebbero natura regolamentare, per le seguenti ragioni:
+
+- il criterio nominalistico, cioè la denominazione non regolamentare dell'atto, è irrilevante;
+- deve ritenersi superata la concezione «governativa» dei regolamenti: regolamenti di autorità diverse dal Governo sono ammissibili se sorretti da un'adeguata base legale;
+- la Costituzione prevede un sistema aperto delle fonti regolamentari, che lascia al legislatore la scelta di denominazione, procedure e autorità competenti;
+- il carattere flessibile delle linee guida non ne esclude la vincolatività quando, anziché limitarsi a fissare obiettivi, dettano precetti cogenti;
+- le linee guida vincolanti presentano i caratteri della generalità, dell'astrattezza e dell'innovatività.
+
+### 13.3 Il superamento del modello
+
+Il sistema delle linee guida è stato superato. Già nel 2019 il legislatore aveva previsto il ritorno a un regolamento unico di esecuzione (art. 216, comma 27-*octies*, d.lgs. n. 50/2016). Il nuovo codice dei contratti pubblici (d.lgs. n. 36/2023) ha poi abbandonato il modello, adottando un codice c.d. autoesecutivo, la cui disciplina di dettaglio è contenuta in allegati al codice stesso; all'ANAC resta il potere di adottare bandi-tipo, capitolati-tipo, contratti-tipo e altri atti amministrativi generali (art. 222, comma 2, d.lgs. n. 36/2023; § 14.4).
 
 ## 14. Gli atti amministrativi generali
 
