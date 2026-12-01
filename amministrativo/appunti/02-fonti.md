@@ -289,7 +289,25 @@ I regolamenti di volizione-azione vanno invece impugnati immediatamente. La manc
 
 Nei **regolamenti misti**, che contengono sia prescrizioni di carattere programmatico sia disposizioni immediatamente lesive, il regime di impugnazione varia a seconda della natura delle disposizioni contestate.
 
-### 9.11 La disapplicazione
+L'impugnazione dei regolamenti pone un problema in ordine ai **controinteressati**. La giurisprudenza amministrativa ne ha elaborato una nozione in senso stretto, fondata su due requisiti:
+
+- uno **sostanziale**: la titolarità di una posizione giuridica di vantaggio derivante dall'atto impugnato;
+- uno **formale**: l'indicazione nominativa del soggetto nell'atto impugnato o, comunque, la sua agevole individuabilità sulla base dello stesso.
+
+La giurisprudenza maggioritaria, muovendo dalla mancanza del requisito sostanziale, ritiene di regola non configurabili controinteressati nell'impugnazione di un regolamento: data la natura normativa dell'atto, mancano soggetti che ne traggano un beneficio diretto. Ciò non esclude, tuttavia, la presenza di controinteressati quando la loro individuazione sia agevole ed esigibile secondo l'ordinaria diligenza.
+
+### 9.11 Il giudicato di annullamento e la sorte degli atti applicativi
+
+Il Consiglio di Stato ha più volte affermato che la sentenza di annullamento di un regolamento produce effetti *erga omnes* ed *ex tunc*, in deroga al principio generale secondo cui il giudicato fa stato solo tra le parti, i loro eredi e aventi causa (art. 2909 c.c.).
+
+Il superamento dei limiti soggettivi del giudicato si giustifica con esigenze di certezza del diritto: la natura unitaria del regolamento impedisce che esso continui a trovare applicazione nei confronti di alcuni dopo essere stato dichiarato illegittimo. L'efficacia *erga omnes* si fonda inoltre sull'indeterminabilità dei destinatari e sull'indivisibilità del contenuto del regolamento, che non può essere frazionato in relazione ai singoli destinatari.
+
+Quanto alla sorte dei **provvedimenti attuativi**:
+
+- in caso di doppia impugnativa, l'annullamento del regolamento travolge anche l'atto applicativo impugnato insieme a esso. Si parla di **invalidità derivata**: l'annullamento dell'atto presupposto si ripercuote sull'atto successivo che ne mutua il vizio;
+- è invece controversa la sorte degli atti applicativi adottati *medio tempore* e non impugnati tempestivamente. Secondo un primo orientamento, l'annullamento del regolamento ha **effetto caducante** e travolge automaticamente anche questi atti. Secondo l'orientamento prevalente, l'annullamento ha efficacia meramente **viziante**: gli atti applicativi non impugnati restano efficaci, così come la dichiarazione di illegittimità costituzionale, pur operando *ex tunc*, non tocca i rapporti esauriti.
+
+### 9.12 La disapplicazione
 
 Davanti al giudice ordinario il regolamento illegittimo può essere **disapplicato** ai sensi dell'art. 5 della legge sul contenzioso amministrativo (§ 7.3).
 
@@ -428,7 +446,7 @@ Le principali conseguenze della distinzione sono le seguenti:
 - **interpretazione**: l'atto normativo si interpreta secondo i criteri dell'art. 12 delle disposizioni preliminari al codice civile; all'atto amministrativo generale si applicano invece, in via estensiva, le regole di interpretazione dei contratti (artt. 1362 ss. c.c.);
 - **vizi dell'atto applicativo**: l'atto contrario a un regolamento è illegittimo per **violazione di legge**, mentre l'inosservanza di un atto amministrativo generale costituisce una figura sintomatica di **eccesso di potere**. L'amministrazione può discostarsi dalle prescrizioni di un atto generale che si è data solo con una motivazione completa e adeguata, in ossequio ai principi di ragionevolezza e di parità di trattamento;
 - **ricorso per cassazione**: la violazione o falsa applicazione di un regolamento da parte del giudice è denunciabile in Cassazione come violazione di norme di diritto (art. 360, comma 1, n. 3, c.p.c.); non così l'erronea interpretazione di un atto generale;
-- **disapplicazione**: secondo la tesi maggioritaria, accolta dalla giurisprudenza più recente, il regolamento illegittimo può essere disapplicato dal giudice amministrativo (§ 9.11) e dalla stessa p.a., mentre l'atto amministrativo generale illegittimo può solo essere impugnato nei termini o annullato in autotutela;
+- **disapplicazione**: secondo la tesi maggioritaria, accolta dalla giurisprudenza più recente, il regolamento illegittimo può essere disapplicato dal giudice amministrativo (§ 9.12) e dalla stessa p.a., mentre l'atto amministrativo generale illegittimo può solo essere impugnato nei termini o annullato in autotutela;
 - **procedimento**: per i regolamenti governativi è previsto uno specifico procedimento di adozione (§ 9.7), la cui violazione ne determina l'illegittimità.
 
 La distinzione aveva rilievo anche in ambito penale. Il delitto di abuso d'ufficio (art. 323 c.p.) richiedeva originariamente la violazione «di norme di legge o di regolamento»; il d.l. n. 76/2020 ha sostituito questo inciso con il riferimento a «specifiche regole di condotta espressamente previste dalla legge o da atti aventi forza di legge», escludendo così i regolamenti. Il reato è stato infine abrogato dalla L. 9 agosto 2024, n. 114.
