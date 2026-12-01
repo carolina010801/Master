@@ -275,8 +275,8 @@ L'azione di annullamento deve essere proposta dal titolare di una posizione giur
 
 Il contenuto generale dei regolamenti rende però eccezionale la loro impugnazione diretta e immediata. Si distinguono, a questo fine:
 
-- i **regolamenti di volizione preliminare**, generali e astratti, che non incidono immediatamente sulla sfera giuridica dei destinatari: la lesione diviene attuale solo con il provvedimento applicativo;
-- i **regolamenti di volizione-azione**, regolamenti solo nominalmente, perché hanno contenuto puntuale, privo di generalità e astrattezza: non sono fonti normative e producono effetti immediatamente lesivi nella sfera dei destinatari.
+- i **regolamenti di volizione preliminare**, generali e astratti, che non incidono immediatamente sulla sfera giuridica dei destinatari: il pregiudizio deriva solo dal provvedimento applicativo che traduce in concreto la previsione normativa, e il regolamento va quindi impugnato congiuntamente a esso;
+- i **regolamenti di volizione-azione**, regolamenti solo nominalmente, perché hanno contenuto puntuale, privo di generalità e astrattezza: non sono fonti normative e producono effetti immediatamente lesivi nella sfera dei destinatari, e vanno quindi impugnati immediatamente.
 
 Per i regolamenti di volizione preliminare occorre distinguere:
 
