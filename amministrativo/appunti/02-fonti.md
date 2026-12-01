@@ -719,17 +719,42 @@ I rapporti tra ordinamento sportivo e ordinamento statale sono oggi disciplinati
 Contribuisce alla rilevanza esterna delle norme interne anche l'**obbligo di pubblicazione**, che le rende conoscibili al di là della cerchia, talvolta ristretta, dei titolari e degli addetti agli uffici. 
 L'obbligo di pubblicazione di direttive, circolari, programmi e istruzioni è oggi previsto dall'art. 12 d.lgs. n. 33/2013 (decreto trasparenza).
 
-### 17.3 Le circolari
+### 17.3 Le circolari: nozione e natura
 
-Le **circolari** sono il mezzo principale di comunicazione delle norme interne. Nella vita quotidiana degli uffici sono uno strumento di orientamento e di guida che ha di fatto, per essi, un grado di cogenza talora superiore a quello delle norme giuridiche, anche di rango primario.
+Le **circolari** sono il mezzo principale di comunicazione delle norme interne e la figura più discussa tra esse. Nella vita quotidiana degli uffici sono uno strumento di orientamento e di guida che ha di fatto, per essi, un grado di cogenza talora superiore a quello delle norme giuridiche, anche di rango primario.
 
-Il contenuto delle circolari è vario: possono contenere ordini, direttive o interpretazioni di leggi o di altri atti normativi. Nella prassi se ne distinguono tre tipi.
+Sulla loro natura si confrontano diverse posizioni:
 
-- Le **circolari interpretative** mirano a rendere omogenea l'applicazione delle nuove normative da parte delle pubbliche amministrazioni. Hanno un grado di vincolatività maggiore quando sono emanate nell'ambito di apparati strutturati in modo gerarchico.
-- Le **circolari normative** hanno la funzione di orientare l'esercizio del potere discrezionale degli organi titolari del potere amministrativo. Non hanno per oggetto l'interpretazione delle norme da applicare, bensì gli spazi di valutazione discrezionale che la legge rimette all'autorità amministrativa.
-- Le **circolari informative** sono emanate per diffondere all'interno dell'organizzazione notizie, informazioni e messaggi di varia natura.
+- secondo una tesi [Sandulli], sono un istituto giuridico autonomo: norme interne espressione del potere di auto-organizzazione o di supremazia speciale, fondate sulla pluralità degli ordinamenti;
+- secondo un'altra tesi [Giannini], sono semplici strumenti di comunicazione e non un tipo autonomo di atto;
+- la dottrina oggi prevalente le considera un mezzo attraverso il quale si comunicano contenuti diversi, non necessariamente norme interne: ordini, direttive, interpretazioni di leggi o di altri atti normativi;
+- la giurisprudenza le qualifica come direttive interne, prive di valore provvedimentale e di forza di legge. Non vincolano quindi né i privati né il giudice, che può disapplicarle se contrastano con le fonti primarie.
 
-Secondo l'orientamento consolidato della giurisprudenza, le circolari interpretative non sono vincolanti né per i privati né per il giudice, e non sono autonomamente impugnabili, salvo che contengano prescrizioni immediatamente lesive.
+### 17.4 I tipi di circolari
+
+In base al contenuto si distinguono:
+
+- le **circolari organizzative**, relative al funzionamento degli uffici;
+- le **circolari interpretative**, che mirano a rendere omogenea l'applicazione delle normative da parte delle pubbliche amministrazioni, ma non hanno effetti esterni. Hanno un grado di vincolatività maggiore quando sono emanate nell'ambito di apparati strutturati in modo gerarchico;
+- le **circolari normative**, che orientano l'esercizio del potere discrezionale: non hanno per oggetto l'interpretazione delle norme, ma gli spazi di valutazione che la legge rimette all'autorità amministrativa. Vincolano gli uffici sottordinati, salvo un discostamento motivato, rilevano solo nell'attività discrezionale e non sono comunque fonti del diritto;
+- le **circolari informative** e **di cortesia**, che diffondono notizie, informazioni e messaggi di varia natura e non hanno rilevanza giuridica.
+
+Un caso a parte sono le **circolari-regolamento** (o «false circolari»), che hanno la forma della circolare ma la sostanza del regolamento. Se non rispettano i requisiti della L. n. 400/1988 (§ 9.7), vanno trattate come regolamenti nulli o illegittimi.
+
+In base ai destinatari, le circolari sono di regola **interorganiche**, cioè rivolte a uffici dello stesso apparato. Per quelle **intersoggettive**, rivolte a soggetti esterni, la tesi prevalente ne esclude la vincolatività, mentre una tesi più elastica valuta caso per caso il rapporto tra l'autorità emanante e i destinatari.
+
+### 17.5 L'efficacia esterna e la tutela giurisdizionale
+
+Le circolari hanno un'efficacia esterna solo mediata: raggiungono i privati attraverso l'atto che le applica. L'atto conforme alla circolare fa presumere il corretto esercizio del potere; l'atto difforme è invece indice di eccesso di potere. In entrambi i casi la presunzione può essere superata dalla prova contraria.
+
+Quanto alla tutela giurisdizionale:
+
+- se sono in gioco **diritti soggettivi**, decide il giudice ordinario, che conosce della circolare in via incidentale;
+- se sono in gioco **interessi legittimi**, la circolare non è autonomamente impugnabile, perché fino all'adozione dell'atto applicativo manca un interesse attuale a ricorrere.
+
+Adottato l'atto applicativo, secondo una tesi va impugnato solo quest'ultimo, lasciando al TAR competente per territorio il compito di disapplicare la circolare. La tesi prevalente in giurisprudenza ammette invece l'impugnazione congiunta dell'atto applicativo e della circolare, sul modello della doppia impugnativa dei regolamenti (§ 9.10). In tal caso la competenza resta determinata dall'atto generale presupposto (art. 13, comma 4-*bis*, c.p.a.) e spetta quindi al TAR Lazio per le circolari ministeriali di portata nazionale.
+
+Per le circolari-regolamento valgono le regole dei regolamenti: quelle immediatamente lesive vanno impugnate subito; quelle di volizione preliminare vanno impugnate insieme all'atto applicativo, oppure si impugna solo l'atto chiedendo la disapplicazione della circolare. In generale, la circolare è direttamente impugnabile quando detta prescrizioni immediatamente lesive per i privati.
 
 ## 18. La *soft law*
 
@@ -796,3 +821,15 @@ Il **d.l. 25 marzo 2020, n. 19** ha abrogato quasi interamente il d.l. n. 6/2020
 - ha individuato nel **d.P.C.M.** lo strumento di attuazione, adottato su proposta del Ministro della salute, sentiti gli altri ministri competenti e i presidenti delle Regioni interessate (art. 2).
 
 Come già osservato (§ 9.8), la Corte costituzionale ha qualificato i d.P.C.M. emergenziali come atti amministrativi e non come fonti normative: il fondamento del potere e la sua delimitazione si trovano nel decreto-legge, che ne ha tipizzato i contenuti.
+
+## 21. La consuetudine e la prassi amministrativa
+
+La **consuetudine** è la fonte non scritta per eccellenza. Richiede due elementi:
+
+- la ripetizione costante e generalizzata di un comportamento (*diuturnitas*);
+- la convinzione della sua obbligatorietà giuridica (*opinio iuris ac necessitatis*).
+
+La consuetudine è ammessa *praeter legem*, nelle materie non regolate dalla legge, e *secundum legem*, nelle materie regolate dalla legge e dai regolamenti solo in quanto da essi richiamata (art. 8 preleggi). Non è invece ammessa la consuetudine *contra legem*, perché le leggi possono essere abrogate solo da leggi posteriori (art. 15 preleggi); per la stessa ragione non ha efficacia abrogativa la desuetudine.
+
+Dalla consuetudine si distingue la **prassi amministrativa**, che non è fonte del diritto perché le manca l'*opinio iuris ac necessitatis*. Essa costituisce soltanto un parametro di riferimento per le scelte discrezionali: discostarsene senza motivazione integra un eccesso di potere, per violazione dei principi di coerenza e di tutela dell'affidamento.
+
