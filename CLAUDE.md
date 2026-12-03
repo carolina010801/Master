@@ -23,3 +23,24 @@ Questo ambiente serve esclusivamente alla redazione dei temi assegnati settimana
 
 - Un file Markdown per tema, in una cartella per materia: `civile/`, `penale/`, `amministrativo/`.
 - Nome file: `AAAA-MM-GG-titolo-breve.md`, con la traccia riportata in testa.
+
+---
+
+# Esercitazioni di inglese
+
+Questo ambiente si usa anche per esercitarsi con l'inglese. Tutto il materiale sta nella cartella `inglese/`.
+
+## Funzionamento
+
+- Quando l'utente scrive "vai" (o simili), proporre un **nuovo quiz**: un testo con domande di comprensione, esercizi di grammatica, lessico, correzione di errori e una breve produzione scritta facoltativa.
+- Il quiz si mostra in chat **senza soluzioni**; l'utente risponde in chat.
+- Alle risposte dell'utente si mandano le **correzioni** con breve spiegazione (in italiano) di ogni errore, il punteggio, e si aggiorna `inglese/progressi.md`.
+- Nel quiz successivo si **ripropongono le domande sbagliate** (riformulate o identiche) nella sezione "Ripasso", per verificare i miglioramenti. Un errore si toglie dalla lista "Da ripassare" solo dopo una risposta corretta al ripasso.
+- **Livello**: si parte da B1 e si aumenta gradualmente (B1 → B1+ → B2 → B2+ → C1) quando i punteggi sono stabilmente sopra l'80%; se scendono sotto il 60% si consolida il livello attuale.
+- I testi possono essere scritti ex novo o ispirati a materiale trovato online; non copiare testi protetti per intero.
+
+## File
+
+- `inglese/quiz/AAAA-MM-GG-quiz-NN-livello.md`: testo del quiz (senza soluzioni).
+- `inglese/soluzioni/AAAA-MM-GG-quiz-NN-livello.md`: soluzioni, e dopo la correzione le risposte date dall'utente.
+- `inglese/progressi.md`: storico dei punteggi, livello attuale ed errori da ripassare. Leggerlo **sempre** prima di preparare un nuovo quiz.
