@@ -84,18 +84,50 @@ La Costituzione individua come fonti primarie:
 
 Il limite posto dall'art. 76 Cost. alla delega è anche temporale: essa può essere conferita solo «per tempo limitato e per oggetti definiti».
 
-### 5.2 Le leggi-provvedimento
+### 5.2 Le leggi-provvedimento: nozione
 
-Le **leggi-provvedimento** sono leggi prive dei caratteri della generalità e dell'astrattezza: regolano situazioni concrete, talora un'unica fattispecie. Sono tali, ad esempio, le leggi che:
+Le **leggi-provvedimento** sono atti formalmente legislativi e sostanzialmente amministrativi: pur avendo la forma di legge, sono prive dei caratteri della generalità e dell'astrattezza e regolano in concreto casi specifici, alla pari dei comuni provvedimenti amministrativi, sostituendosi a una determinazione amministrativa o a un provvedimento precedente. Sono tali, ad esempio, le leggi che:
 
 - rilasciano, prorogano o revocano concessioni amministrative riferite a determinate imprese;
 - costituiscono o disciplinano singole società per azioni;
 - erogano finanziamenti a una o più imprese;
 - approvano un atto di pianificazione o sottopongono a vincolo un bene specifico.
 
-La legge-provvedimento elimina le garanzie che il regime dell'atto e del procedimento amministrativo offre al privato, come il diritto di partecipare al procedimento o l'obbligo di motivazione. Essa, inoltre, non è impugnabile davanti al giudice amministrativo: può essere censurata soltanto sotto il profilo della legittimità costituzionale, con le forme, i limiti e i tempi propri del giudizio davanti alla Corte costituzionale.
+Una categoria particolarmente problematica è quella delle **leggi di approvazione**, nelle quali la volontà legislativa e quella amministrativa si fondono: all'involucro della legge formale corrisponde un contenuto sostanziale costituito da un provvedimento amministrativo, che dalla legge resta assorbito.
 
-Secondo l'orientamento costante della Corte costituzionale, le leggi-provvedimento non sono di per sé incompatibili con la Costituzione, ma sono soggette a uno scrutinio stretto di legittimità costituzionale, in particolare sotto il profilo della non arbitrarietà e della ragionevolezza delle scelte del legislatore.
+### 5.3 L'ammissibilità costituzionale
+
+La questione preliminare è se il legislatore possa disciplinare fattispecie concrete e particolari servendosi di uno strumento tradizionalmente riservato alle determinazioni degli organi amministrativi. A prima vista sembrerebbe violato il principio di legalità, che presuppone la distinzione tra la legge, che pone la regola, e l'amministrazione, che la applica.
+
+La Corte costituzionale ha tuttavia sempre affermato la compatibilità delle leggi-provvedimento con la Costituzione, sulla base di due considerazioni:
+
+- la Costituzione non contiene una **riserva di amministrazione**, cioè non attribuisce in via esclusiva alle autorità amministrative la disciplina dei rapporti tra p.a. e privati;
+- l'unico vincolo imposto al legislatore ordinario riguarda il procedimento di formazione della legge (artt. 70 ss. Cost.), mentre manca qualsiasi indicazione sul contenuto e sul tipo di fattispecie che la legge può disciplinare.
+
+Ne deriva che la natura di legge di un atto dipende esclusivamente dalla sua forma e dal rispetto del procedimento legislativo, essendo irrilevante il carattere generale e astratto del contenuto.
+
+Le leggi-provvedimento sono però soggette a uno **scrutinio stretto di costituzionalità**, il cui parametro è il principio di **ragionevolezza**: la legge è incostituzionale quando la disciplina che contiene appare manifestamente arbitraria o iniqua, oppure incoerente rispetto all'interesse pubblico perseguito. Il potere del legislatore di svolgere un'attività a contenuto amministrativo non può infatti tradursi in un espediente per aggirare i principi di buon andamento e imparzialità (art. 97 Cost.), che del principio di ragionevolezza sono proiezioni indefettibili.
+
+### 5.4 La tutela del privato
+
+La legge-provvedimento elimina le garanzie che il regime dell'atto e del procedimento amministrativo offre al privato, come la partecipazione al procedimento e l'obbligo di motivazione. Soprattutto, pur avendo contenuto sostanzialmente amministrativo, non è impugnabile con i rimedi esperibili contro gli atti amministrativi: può essere censurata solo sotto il profilo della legittimità costituzionale, con le forme, i limiti e i tempi del giudizio davanti alla Corte costituzionale. Si rischia così un vuoto di tutela, che l'interprete cerca di colmare.
+
+Nel giudizio in via incidentale il giudice *a quo* rimette la questione alla Corte solo se è rilevante per la decisione della controversia e non manifestamente infondata (art. 23 L. n. 87/1953). Secondo la giurisprudenza, in materia di leggi-provvedimento la verifica della non manifesta infondatezza resta ineludibile, mentre risulta decisamente depotenziata la valutazione sulla rilevanza: poiché lo scrutinio della disposizione legislativa avente sostanza di atto amministrativo spetta in via esclusiva alla Corte costituzionale, la questione è di regola rilevante, perché è la legge stessa a produrre la lesione lamentata.
+
+Il vuoto di tutela permane comunque sul piano cautelare: il giudizio incidentale non conosce una fase cautelare (la sospensione dell'atto impugnato è prevista solo nel giudizio in via principale, art. 35 L. n. 87/1953), sicché la legge-provvedimento continua a produrre effetti, anche irreversibili, per tutta la durata del giudizio costituzionale.
+
+### 5.5 La legge-provvedimento sopravvenuta in pendenza di giudizio
+
+Particolarmente controversa è la tutela del privato quando, in pendenza del giudizio contro un atto amministrativo, interviene una legge-provvedimento che ne recepisce il contenuto. Si scontrano due principi costituzionali: la tutela giurisdizionale contro gli atti amministrativi (artt. 24 e 113 Cost.) e l'autonomia della funzione legislativa.
+
+In astratto sono prospettabili due soluzioni:
+
+- la mera pendenza del ricorso contro il provvedimento impedirebbe l'adozione della legge di approvazione;
+- solo il giudicato formatosi nel giudizio contro il provvedimento impedirebbe l'adozione di una legge in contrasto con quanto deciso.
+
+La prima soluzione non è stata accolta dalla giurisprudenza, perché introdurrebbe un limite alla funzione legislativa non previsto dalla Costituzione. È invece condivisa la seconda, che individua nel **giudicato** l'unico limite invalicabile per il legislatore.
+
+Ricostruendo il rapporto tra sindacato del giudice amministrativo e competenza del giudice delle leggi, la Corte costituzionale ha affermato nel 2018, decidendo un conflitto di attribuzione, che non spetta al giudice amministrativo annullare gli atti del procedimento una volta entrata in vigore la legge regionale di variazione circoscrizionale che lo conclude. Nello stesso solco, la giurisprudenza ha ritenuto inammissibile per difetto assoluto di giurisdizione il ricorso con cui si impugna direttamente davanti al giudice amministrativo un atto avente forza di legge, chiedendone l'annullamento previa rimessione della questione alla Corte costituzionale, sul presupposto che si tratti di una legge-provvedimento.
 
 ## 6. La riserva di legge
 
