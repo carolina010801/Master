@@ -1,6 +1,6 @@
 # Temi per il concorso in magistratura
 
-Questo ambiente serve esclusivamente alla redazione dei temi assegnati settimanalmente dal corso di preparazione al concorso in magistratura.
+Questo ambiente serve alla redazione dei temi assegnati settimanalmente dal corso di preparazione al concorso in magistratura e, in aggiunta, alle esercitazioni di spagnolo (vedi sezione in fondo).
 
 ## Regola fondamentale sulle fonti
 
@@ -23,3 +23,14 @@ Questo ambiente serve esclusivamente alla redazione dei temi assegnati settimana
 
 - Un file Markdown per tema, in una cartella per materia: `civile/`, `penale/`, `amministrativo/`.
 - Nome file: `AAAA-MM-GG-titolo-breve.md`, con la traccia riportata in testa.
+
+## Esercitazioni di spagnolo
+
+Quando l'utente scrive "vai" (o chiede un quiz di spagnolo):
+
+1. Leggere `spagnolo/PROGRESSI.md` e l'ultimo quiz in `spagnolo/`.
+2. Proporre un nuovo quiz (file `spagnolo/AAAA-MM-GG-quiz-NN.md`): testo B2/C1 originale o tratto da fonti indicate, con comprensione del testo, grammatica, lessico, riformulazione e breve produzione scritta.
+3. Aumentare gradualmente la difficoltà rispetto al quiz precedente.
+4. Inserire una sezione **"Ripasso"** con le domande (o varianti) su cui l'utente ha sbagliato, prese da "Errori da riproporre".
+5. Quando l'utente risponde: correggere punto per punto con spiegazione in italiano, dare un punteggio, aggiungere le soluzioni in fondo al file del quiz e aggiornare `PROGRESSI.md` (storico ed errori).
+6. Fare commit e push dopo ogni quiz e ogni correzione, così i progressi restano salvati tra una sessione e l'altra.
