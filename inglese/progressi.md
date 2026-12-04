@@ -7,29 +7,29 @@
 | Quiz | Data | Livello | Punteggio | Note |
 |---|---|---|---|---|
 | 01 | 2026-12-03 | B1 | 20/31 (65%) | Comprensione ottima (9/10); deboli lessico (2/6) e tempi verbali |
+| 02 | 2026-12-04 | B1 | R 10/15; resto in attesa | Lessico del ripasso tutto corretto |
 
 ## Da ripassare
 
-Da riproporre nella sezione "Ripasso" del prossimo quiz (anche riformulate).
+Da riproporre nella sezione "Ripasso" del prossimo quiz (anche riformulate). La colonna "Errori" conta quante volte è stato sbagliato.
 
-| Da quiz | Domanda | Risposta data | Corretta | Punto |
+| Da quiz | Punto | Esempio corretto | Errori | Ultimo tentativo |
 |---|---|---|---|---|
-| 01 | A9 — True/False/**Not Given** | T | Not Given | distinguere False da Not Given |
-| 01 | B1 — Giulia ___ (live) in Edinburgh for three years | lived | has lived / has been living | present perfect + for/since |
-| 01 | D1 — I am living here since 2023 | I live here | I have lived / have been living here since 2023 | present perfect + for/since |
-| 01 | B6 — good ___ cooking | in | at | preposizioni dopo aggettivi |
-| 01 | B10 — the train ___ (already/leave) | has already leaved | had already left | past perfect; *leave* irregolare |
-| 01 | D5 — Did you went…? | do | Did you go | *did* + forma base |
-| 01 | D4 — looking forward to see you | (vuota) | to seeing | *look forward to* + -ing |
-| 01 | C1 — abroad | (vuota) | abroad | lessico |
-| 01 | C2 — retired | walking in the hills | retired | lessico |
-| 01 | C3 — promoted | promotion | promoted | sostantivo vs participio |
-| 01 | C4 — realise | (vuota) | realise | lessico |
-| 01 | Writing | "At the beginning was very difficult" | it was | soggetto obbligatorio (*it*) |
-| 01 | Writing | "overall" | above all | falso amico (*overall* = nel complesso) |
-| 01 | Writing | "my roommate helps me" | helped | coerenza dei tempi al passato |
-| 01 | Writing | "the lessons could be not hard" | wouldn't be | futuro nel passato (*would*) |
+| 01 | Present perfect con *for/since* (verbi di stato: *know, be, have*) | We **have known** each other for ten years. | 2 | Q02 R2: *for → since* |
+| 01 | *good **at*** (preposizioni dopo aggettivi) | I'm not very good **at** maths. | 2 | Q02 R3: *in* |
+| 01 | Past perfect = *had* + **participio** | the film **had already started** | 2 | Q02 R4: *had already start* |
+| 01 | Soggetto obbligatorio *it* | **It** is very important to sleep well. | 2 | Q02 R12: *sleeping* |
+| 01 | Futuro nel passato: *will → would* | I thought the exam **would** be easy. | 2 | Q02 R15: *has been very hard* |
+| 01 | True / False / **Not Given** | — | 1 | da verificare in Q02 A10 |
 
 ## Punti consolidati
 
-_(errori ripassati con successo)_
+| Punto | Errore in | Corretto in |
+|---|---|---|
+| Present perfect + *since* (verbi d'azione: *has worked*) | Q01 B1 | Q02 R1 |
+| *leave – left – left* | Q01 B10 | Q02 R5 |
+| *did* + forma base | Q01 D5 | Q02 R6 |
+| *look forward to* + -ing | Q01 D4 | Q02 R7 |
+| abroad, retired, promoted, realise | Q01 C1–C4 | Q02 R8–R11 |
+| *above all* vs *overall* | Q01 writing | Q02 R13 |
+| Coerenza dei tempi al passato | Q01 writing | Q02 R14 |
