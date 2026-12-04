@@ -29,6 +29,8 @@ Da riproporre nella sezione "Ripasso" del prossimo quiz (anche riformulate). La 
 | 01 | Sostantivo vs participio nelle definizioni (*given…* → participio) | promoted (non *promotion*), **donated** (non *donation*) | 2 | Q02 C3: *donation* |
 | 02 | Lessico: *waste* (rifiuti, spreco) | producing less **waste** | 1 | Q02 C4: *drill* |
 | 02 | Lessico: *drill* (trapano) | a **drill** makes holes | 1 | Q02 C6: *sewing machines* |
+| 02 | *fewer* (numerabili) vs *less* (non numerabili); *people* è plurale | There are **fewer** people. | 1 | Q02 D2: *there is* |
+| 02 | Comparativo: *-er* **oppure** *more*, mai entrambi; agg. corti → *-er* | My brother is **taller** than me. | 1 | Q02 D3: *more tall* |
 | 01 | True / False / **Not Given** (False = il testo dice il contrario; NG = il testo non ne parla) | Q02 A10: *Tom and Priya used to work as engineers* → NG | 2 | Q02 A10: *F* |
 
 ## Punti consolidati
