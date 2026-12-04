@@ -7,7 +7,7 @@
 | Quiz | Data | Livello | Punteggio | Note |
 |---|---|---|---|---|
 | 01 | 2026-12-03 | B1 | 20/31 (65%) | Comprensione ottima (9/10); deboli lessico (2/6) e tempi verbali |
-| 02 | 2026-12-04 | B1 | R 10/15; resto in attesa | Lessico del ripasso tutto corretto |
+| 02 | 2026-12-04 | B1 | R 10/15 · A 8/10; resto in attesa | Lessico del ripasso tutto corretto |
 
 ## Da ripassare
 
@@ -20,7 +20,7 @@ Da riproporre nella sezione "Ripasso" del prossimo quiz (anche riformulate). La 
 | 01 | Past perfect = *had* + **participio** | the film **had already started** | 2 | Q02 R4: *had already start* |
 | 01 | Soggetto obbligatorio *it* | **It** is very important to sleep well. | 2 | Q02 R12: *sleeping* |
 | 01 | Futuro nel passato: *will → would* | I thought the exam **would** be easy. | 2 | Q02 R15: *has been very hard* |
-| 01 | True / False / **Not Given** | — | 1 | da verificare in Q02 A10 |
+| 01 | True / False / **Not Given** (False = il testo dice il contrario; NG = il testo non ne parla) | Q02 A10: *Tom and Priya used to work as engineers* → NG | 2 | Q02 A10: *F* |
 
 ## Punti consolidati
 
