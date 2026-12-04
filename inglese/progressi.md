@@ -7,7 +7,7 @@
 | Quiz | Data | Livello | Punteggio | Note |
 |---|---|---|---|---|
 | 01 | 2026-12-03 | B1 | 20/31 (65%) | Comprensione ottima (9/10); deboli lessico (2/6) e tempi verbali |
-| 02 | 2026-12-04 | B1 | R 10/15 · A 8/10; resto in attesa | Lessico del ripasso tutto corretto |
+| 02 | 2026-12-04 | B1 | R 10/15 · A 8/10 · B 4/10; resto in attesa | Lessico del ripasso tutto corretto |
 
 ## Da ripassare
 
@@ -20,7 +20,12 @@ Da riproporre nella sezione "Ripasso" del prossimo quiz (anche riformulate). La 
 | 01 | Past perfect = *had* + **participio** | the film **had already started** | 2 | Q02 R4: *had already start* |
 | 01 | Soggetto obbligatorio *it* | **It** is very important to sleep well. | 2 | Q02 R12: *sleeping* |
 | 01 | Futuro nel passato: *will → would* | I thought the exam **would** be easy. | 2 | Q02 R15: *has been very hard* |
-| 02 | Past simple con tempo concluso (*in 2021, yesterday, last week, ago*): niente present perfect | The library **opened** in 2021. | 1 | Q02 B1: *has opened* |
+| 02 | Past simple con tempo concluso (*in 2021, yesterday, last week, ago*): niente present perfect né past perfect | The library **opened** in 2021. They **met** many years ago. | 2 | Q02 B1 *has opened*, B5 *had meet* |
+| 02 | Verbi irregolari: *meet – met – met* | They **met** at university. | 1 | Q02 B5: *meet* |
+| 02 | *be used to* + -ing (= essere abituato a) | I'm not used to **repairing** things. | 1 | Q02 B6: *repair* |
+| 02 | Pronomi relativi *who* (persone) / *which* (cose) / *that* | the woman **who** started the library | 1 | Q02 B8: *only* |
+| 02 | Past continuous (*was/were* + -ing) interrotto dal past simple | While I **was fixing** my bike, my phone rang. | 1 | Q02 B9: *am fixing* |
+| 02 | *How long **have you been**…?* (non "how long time are you") | How long have you been a member? | 1 | Q02 B10: *time are* |
 | 01 | True / False / **Not Given** (False = il testo dice il contrario; NG = il testo non ne parla) | Q02 A10: *Tom and Priya used to work as engineers* → NG | 2 | Q02 A10: *F* |
 
 ## Punti consolidati
