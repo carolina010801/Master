@@ -1,13 +1,13 @@
 # Progressi — Inglese
 
-**Livello attuale:** B1 (consolidare: 65% al quiz 01)
+**Livello attuale:** B1 (consolidare: 65% al quiz 01, 59% al quiz 02)
 
 ## Storico
 
 | Quiz | Data | Livello | Punteggio | Note |
 |---|---|---|---|---|
 | 01 | 2026-12-03 | B1 | 20/31 (65%) | Comprensione ottima (9/10); deboli lessico (2/6) e tempi verbali |
-| 02 | 2026-12-04 | B1 | R 10/15 · A 8/10 · B 4/10 · C 3/6; resto in attesa | Lessico del ripasso tutto corretto |
+| 02 | 2026-12-04 | B1 | 27/46 (59%) | R 10/15 · A 8/10 · B 4/10 · C 3/6 · D 2/5. Lessico del ripasso tutto corretto; punto debole: scelta dei tempi verbali |
 
 ## Da ripassare
 
@@ -31,6 +31,7 @@ Da riproporre nella sezione "Ripasso" del prossimo quiz (anche riformulate). La 
 | 02 | Lessico: *drill* (trapano) | a **drill** makes holes | 1 | Q02 C6: *sewing machines* |
 | 02 | *fewer* (numerabili) vs *less* (non numerabili); *people* è plurale | There are **fewer** people. | 1 | Q02 D2: *there is* |
 | 02 | Comparativo: *-er* **oppure** *more*, mai entrambi; agg. corti → *-er* | My brother is **taller** than me. | 1 | Q02 D3: *more tall* |
+| 02 | *suggest* + -ing / *suggest that* + soggetto (mai *suggest somebody to do*) | She suggested **joining** / suggested **that I join** the library. | 1 | Q02 D5: *to join to* |
 | 01 | True / False / **Not Given** (False = il testo dice il contrario; NG = il testo non ne parla) | Q02 A10: *Tom and Priya used to work as engineers* → NG | 2 | Q02 A10: *F* |
 
 ## Punti consolidati
