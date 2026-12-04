@@ -7,7 +7,7 @@
 | Quiz | Data | Livello | Punteggio | Note |
 |---|---|---|---|---|
 | 01 | 2026-12-03 | B1 | 20/31 (65%) | Comprensione ottima (9/10); deboli lessico (2/6) e tempi verbali |
-| 02 | 2026-12-04 | B1 | R 10/15 · A 8/10 · B 4/10; resto in attesa | Lessico del ripasso tutto corretto |
+| 02 | 2026-12-04 | B1 | R 10/15 · A 8/10 · B 4/10 · C 3/6; resto in attesa | Lessico del ripasso tutto corretto |
 
 ## Da ripassare
 
@@ -26,6 +26,9 @@ Da riproporre nella sezione "Ripasso" del prossimo quiz (anche riformulate). La 
 | 02 | Pronomi relativi *who* (persone) / *which* (cose) / *that* | the woman **who** started the library | 1 | Q02 B8: *only* |
 | 02 | Past continuous (*was/were* + -ing) interrotto dal past simple | While I **was fixing** my bike, my phone rang. | 1 | Q02 B9: *am fixing* |
 | 02 | *How long **have you been**…?* (non "how long time are you") | How long have you been a member? | 1 | Q02 B10: *time are* |
+| 01 | Sostantivo vs participio nelle definizioni (*given…* → participio) | promoted (non *promotion*), **donated** (non *donation*) | 2 | Q02 C3: *donation* |
+| 02 | Lessico: *waste* (rifiuti, spreco) | producing less **waste** | 1 | Q02 C4: *drill* |
+| 02 | Lessico: *drill* (trapano) | a **drill** makes holes | 1 | Q02 C6: *sewing machines* |
 | 01 | True / False / **Not Given** (False = il testo dice il contrario; NG = il testo non ne parla) | Q02 A10: *Tom and Priya used to work as engineers* → NG | 2 | Q02 A10: *F* |
 
 ## Punti consolidati
