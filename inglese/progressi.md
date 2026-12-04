@@ -20,6 +20,7 @@ Da riproporre nella sezione "Ripasso" del prossimo quiz (anche riformulate). La 
 | 01 | Past perfect = *had* + **participio** | the film **had already started** | 2 | Q02 R4: *had already start* |
 | 01 | Soggetto obbligatorio *it* | **It** is very important to sleep well. | 2 | Q02 R12: *sleeping* |
 | 01 | Futuro nel passato: *will → would* | I thought the exam **would** be easy. | 2 | Q02 R15: *has been very hard* |
+| 02 | Past simple con tempo concluso (*in 2021, yesterday, last week, ago*): niente present perfect | The library **opened** in 2021. | 1 | Q02 B1: *has opened* |
 | 01 | True / False / **Not Given** (False = il testo dice il contrario; NG = il testo non ne parla) | Q02 A10: *Tom and Priya used to work as engineers* → NG | 2 | Q02 A10: *F* |
 
 ## Punti consolidati
