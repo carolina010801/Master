@@ -359,3 +359,18 @@ Il **terzo criterio**, elaborato dalla Corte di cassazione ai fini del riparto d
 - se il privato lamenta il **cattivo esercizio del potere**, senza contestarne l'esistenza, la situazione fatta valere ha la consistenza di interesse legittimo ed è tutelata dal giudice amministrativo.
 
 Nell'ambito di questo criterio la giurisprudenza ha individuato alcuni **diritti soggettivi a tutela costituzionale rafforzata**, come il diritto alla salute, ritenuti non degradabili dall'esercizio del potere: di fronte ad essi l'amministrazione sarebbe priva del potere di incidervi e la tutela spetterebbe sempre al giudice ordinario. Questa impostazione è stata ridimensionata: la Corte costituzionale nel 2007 ha affermato che anche i diritti costituzionalmente tutelati possono essere conosciuti dal giudice amministrativo nelle materie di giurisdizione esclusiva, quando vengono in rilievo in un rapporto in cui la p.a. esercita un potere.
+
+### 11.7 Interesse legittimo e tecniche di tutela
+
+La natura sostanziale dell'interesse legittimo si riflette sulle tecniche di tutela. L'esigenza di una sua piena tutela ha trovato conferma nella legge delega per la riforma del processo amministrativo, che ha imposto di prevedere «le pronunce dichiarative, costitutive e di condanna idonee a soddisfare la pretesa della parte vittoriosa» (art. 44, comma 2, lett. b, n. 4, L. n. 69/2009), principio attuato dal codice del processo amministrativo.
+
+La distinzione tra diritti e interessi resta al centro del riparto della giurisdizione: ai sensi dell'art. 103 Cost., al di fuori delle materie di giurisdizione esclusiva, il criterio generale di riparto si fonda sulla consistenza della situazione soggettiva fatta valere (diritto soggettivo: giudice ordinario; interesse legittimo: giudice amministrativo) (§ 11.1).
+
+### 11.8 Interesse legittimo e diritto europeo
+
+Per valutare l'incidenza del diritto europeo sull'interesse legittimo occorre considerare due aspetti:
+
+- la distinzione tra interesse legittimo e diritto soggettivo è estranea all'ordinamento dell'Unione;
+- i principi del **primato** e dell'**effettività** del diritto europeo impongono che le situazioni soggettive create e protette dalle fonti sovranazionali, una volta introdotte nell'ordinamento interno e qualificate secondo le sue categorie, non subiscano vuoti o diminuzioni di tutela al di sotto dello standard di effettività preteso dall'Unione.
+
+Non può tuttavia condividersi la tesi dell'incompatibilità con il diritto europeo dell'interesse legittimo e del criterio di riparto che ne deriva. La Corte di giustizia, in coerenza con il principio di **autonomia procedurale** degli Stati membri, ha escluso che il diritto dell'Unione incida sulle scelte nazionali relative alla qualificazione delle situazioni soggettive e alla conseguente individuazione del giudice competente, purché sia assicurata una tutela effettiva ed equivalente a quella prevista per le situazioni di diritto interno.
