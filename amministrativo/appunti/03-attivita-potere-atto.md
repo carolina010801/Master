@@ -313,3 +313,21 @@ Le due dinamiche si riflettono sulla struttura del procedimento:
 - nel caso di interessi pretensivi, il procedimento si avvia su istanza di parte, che fa sorgere in capo all'amministrazione l'obbligo di procedere e di provvedere (art. 2, comma 1, L. n. 241/1990).
 
 Si riflettono anche sul processo, perché diverso è il bisogno di tutela: negli interessi oppositivi è legato alla **conservazione** del bene della vita, e l'annullamento del provvedimento lesivo è di regola sufficiente a soddisfarlo; negli interessi pretensivi è legato all'**acquisizione** del bene della vita, che l'annullamento del diniego da solo non assicura, sicché assumono rilievo l'azione avverso il silenzio e l'azione di adempimento (§ 11.3).
+
+### 11.6 I criteri di distinzione tra diritti soggettivi e interessi legittimi
+
+Per distinguere il diritto soggettivo dall'interesse legittimo sono stati elaborati tre criteri.
+
+Il **primo criterio** si incentra sulla struttura della norma attributiva del potere e ricorre ancora in giurisprudenza: alla **norma di relazione**, che regola il rapporto tra p.a. e cittadino delimitandone le rispettive sfere giuridiche, corrisponde il diritto soggettivo; alla **norma di azione**, che disciplina l'attività dell'amministrazione ai fini della tutela dell'interesse pubblico, corrisponde l'interesse legittimo (§ 6).
+
+Il **secondo criterio** si fonda sulla distinzione tra potere discrezionale e potere vincolato:
+
+- di fronte a un **potere discrezionale**, la situazione del privato è sempre ed esclusivamente di interesse legittimo: il privato non può prevedere con certezza se, all'esito del procedimento, la sua pretesa sarà soddisfatta;
+- di fronte a un **potere vincolato**, il privato, valutando autonomamente la propria situazione concreta, può prevedere con certezza se l'amministrazione, agendo in conformità alle norme, gli riconoscerà o meno il bene della vita: il c.d. **giudizio di spettanza** ha carattere univoco.
+
+Il **terzo criterio**, elaborato dalla Corte di cassazione ai fini del riparto della giurisdizione, guarda alla natura del vizio dedotto dal privato contro l'atto (c.d. *causa petendi*):
+
+- se il privato contesta la **carenza di potere**, cioè l'assenza di una norma che attribuisca all'amministrazione il potere esercitato, l'atto è solo una parvenza di provvedimento, inidonea a produrre l'effetto tipico nella sfera giuridica del destinatario. Il potere non c'è e non può quindi "degradare" il diritto, che resta tale ed è tutelato dal giudice ordinario. Oggi l'ipotesi è riconducibile alla nullità per **difetto assoluto di attribuzione** (art. 21-*septies*, comma 1, L. n. 241/1990);
+- se il privato lamenta il **cattivo esercizio del potere**, senza contestarne l'esistenza, la situazione fatta valere ha la consistenza di interesse legittimo ed è tutelata dal giudice amministrativo.
+
+Nell'ambito di questo criterio la giurisprudenza ha individuato alcuni **diritti soggettivi a tutela costituzionale rafforzata**, come il diritto alla salute, ritenuti non degradabili dall'esercizio del potere: di fronte ad essi l'amministrazione sarebbe priva del potere di incidervi e la tutela spetterebbe sempre al giudice ordinario. Questa impostazione è stata ridimensionata: la Corte costituzionale nel 2007 ha affermato che anche i diritti costituzionalmente tutelati possono essere conosciuti dal giudice amministrativo nelle materie di giurisdizione esclusiva, quando vengono in rilievo in un rapporto in cui la p.a. esercita un potere.
