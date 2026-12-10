@@ -252,6 +252,8 @@ La distinzione tra legittimità e merito rileva in più contesti:
 
 L'**interesse legittimo** trova riconoscimento costituzionale nelle disposizioni dedicate alla tutela giurisdizionale: l'art. 24 Cost. (tutti possono agire in giudizio per la tutela dei propri diritti e interessi legittimi), l'art. 103 Cost. (giurisdizione del Consiglio di Stato e degli altri organi di giustizia amministrativa per la tutela degli interessi legittimi e, in particolari materie indicate dalla legge, anche dei diritti soggettivi) e l'art. 113 Cost.
 
+Le situazioni soggettive attive di persone fisiche ed enti nei confronti della p.a. ruotano attorno a questa dicotomia. Si ha **diritto soggettivo** quando la tutela della situazione non richiede l'intermediazione della p.a., perché è garantita direttamente dalla norma in modo pieno e immediato; si ha **interesse legittimo** quando l'acquisizione o la conservazione del bene della vita passa attraverso l'esercizio del potere amministrativo, senza alcuna garanzia del risultato.
+
 La distinzione tra diritto soggettivo e interesse legittimo ha assunto tradizionalmente rilievo sotto due profili:
 
 - è stata assunta a **criterio di riparto della giurisdizione**: al giudice ordinario spetta la giurisdizione sui diritti soggettivi, al giudice amministrativo quella sugli interessi legittimi;
@@ -259,7 +261,7 @@ La distinzione tra diritto soggettivo e interesse legittimo ha assunto tradizion
 
 La Corte costituzionale (n. 204/2004) ha ribadito che la giurisdizione amministrativa ha per oggetto gli interessi legittimi e, nelle materie di giurisdizione esclusiva, i diritti soggettivi solo quando sono connessi e intrecciati con interessi legittimi in un rapporto nel quale l'amministrazione agisce in veste di autorità.
 
-### 11.2 Le ricostruzioni tradizionali
+### 11.2 Le teorie sull'interesse legittimo
 
 Dell'interesse legittimo sono state proposte varie ricostruzioni, oggi superate:
 
@@ -267,9 +269,28 @@ Dell'interesse legittimo sono state proposte varie ricostruzioni, oggi superate:
 - l'interesse legittimo come interesse di mero fatto;
 - l'interesse legittimo come **diritto affievolito**, cioè come diritto soggettivo che degrada per effetto dell'esercizio del potere.
 
-Altre ricostruzioni tradizionali sottolineano la posizione subalterna e ancillare dell'interesse privato rispetto a quello pubblico: solo in presenza di un diritto soggettivo l'interesse del privato a un bene della vita riceve una tutela diretta e immediata dall'ordinamento. Su questa impostazione si fonda la fortunata definizione dell'interesse legittimo come **interesse occasionalmente protetto** da una norma volta a tutelare in modo diretto e immediato l'interesse pubblico.
+Le principali teorie elaborate in materia sono quattro.
 
-In questa prospettiva l'interesse legittimo si distingue dal diritto soggettivo perché l'acquisizione o la conservazione del bene della vita non è assicurata immediatamente dalla norma, che tutela direttamente solo l'interesse pubblico, ma passa attraverso l'esercizio del potere amministrativo, senza alcuna garanzia del risultato.
+**a) La teoria dell'interesse occasionalmente protetto.** Le teorie sull'interesse legittimo nascono con questa elaborazione dottrinale, che sottolinea la posizione subalterna e ancillare dell'interesse privato rispetto a quello pubblico. L'interesse legittimo sarebbe un interesse strumentale al perseguimento e alla massimizzazione dell'interesse pubblico, protetto solo in via indiretta e **occasionale** da una norma volta a tutelare direttamente l'interesse pubblico: l'interesse del privato non sarebbe tutelato in sé, ma solo nella misura in cui coincide con quello pubblico e ne rafforza la tutela. Le critiche sono due:
+
+- la teoria nega autonomia all'interesse legittimo, ridotto a mero riflesso dell'interesse pubblico, tutelato solo in occasione o per il tramite della protezione di quest'ultimo;
+- soprattutto, non è vero che interesse legittimo e interesse pubblico vadano sempre di pari passo: vi sono casi in cui l'atto è illegittimo pur essendo pienamente satisfattivo dell'interesse pubblico.
+
+**b) La teoria processualistica.** L'interesse legittimo non avrebbe carattere sostanziale, ma si risolverebbe nel potere di reazione processuale del destinatario contro il provvedimento lesivo della sua sfera giuridica, volto a ottenerne l'annullamento; sorgerebbe quindi solo in presenza di un provvedimento lesivo. Le critiche sono due:
+
+- la teoria non coglie la distinzione tra **interesse a ricorrere** e interesse sostanziale sottostante. L'interesse a ricorrere è una condizione dell'azione (art. 100 c.p.c.), che sussiste quando la pronuncia richiesta può risultare in astratto utile al ricorrente, il quale deve dimostrare un interesse personale, attuale e concreto. La distinzione tra interesse a ricorrere e interesse legittimo è pacifica;
+- l'interesse legittimo non nasce solo con il provvedimento lesivo e non è un mero fatto legittimante alla proposizione del ricorso, ma una posizione soggettiva fatta di prerogative volte a influire già nel procedimento, per garantire la correttezza dell'azione amministrativa.
+
+**c) La teoria dell'interesse alla legittimità dell'azione amministrativa.** L'interesse legittimo sarebbe un interesse strumentale alla legittimità dell'azione amministrativa: trova la sua fonte nel principio di legalità e consiste nella pretesa del privato al legittimo esercizio del potere. Le critiche sono due:
+
+- la teoria introdurrebbe nel giudizio amministrativo una sorta di **azione popolare**, attribuendo a ciascuno la pretesa generale a che la p.a. osservi il dovere, anch'esso generale, di agire correttamente. La critica è stata superata individuando posizioni legittimanti in presenza delle quali la pretesa alla legittimità si concretizza in capo al singolo come interesse **differenziato e qualificato**;
+- resta invece senza risposta la seconda obiezione: l'interesse legittimo non può avere ad oggetto la mera legittimità dell'azione amministrativa, ma il **bene della vita** che il privato vuole conseguire o conservare.
+
+**d) La teoria normativa.** È la teoria più diffusa in dottrina [Nigro] e costituisce il punto di approdo degli studi critici. Essa rivede la premessa comune alle altre teorie, secondo cui la norma attributiva del potere sarebbe funzionale al solo soddisfacimento dell'interesse pubblico. Quando attribuisce un potere alla p.a., invece, la norma prende in considerazione sia l'interesse pubblico da soddisfare, sia gli interessi privati coinvolti nell'esercizio del potere: compie una valutazione complessiva degli interessi pubblici primari e secondari e degli interessi privati rilevanti nella fattispecie. La norma attributiva regola e soppesa quindi anche gli interessi privati, che ne ricevono una tutela diretta.
+
+Se le tesi tradizionali hanno ritenuto che l'interesse privato non fosse contemplato dalla norma attributiva, ciò dipende dal fatto che la considerazione degli interessi privati avviene per lo più implicitamente: la norma, di regola, non indica quali siano gli interessi privati rilevanti (§ 7.6).
+
+La concezione sostanziale dell'interesse legittimo, correlato al bene della vita, è stata accolta anche dall'Adunanza plenaria del Consiglio di Stato nel 2011.
 
 ### 11.3 La crisi dell'impostazione tradizionale
 
