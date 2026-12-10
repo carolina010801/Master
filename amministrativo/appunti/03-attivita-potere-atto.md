@@ -288,6 +288,13 @@ Le principali teorie elaborate in materia sono quattro.
 
 **d) La teoria normativa.** È la teoria più diffusa in dottrina [Nigro] e costituisce il punto di approdo degli studi critici. Essa rivede la premessa comune alle altre teorie, secondo cui la norma attributiva del potere sarebbe funzionale al solo soddisfacimento dell'interesse pubblico. Quando attribuisce un potere alla p.a., invece, la norma prende in considerazione sia l'interesse pubblico da soddisfare, sia gli interessi privati coinvolti nell'esercizio del potere: compie una valutazione complessiva degli interessi pubblici primari e secondari e degli interessi privati rilevanti nella fattispecie. La norma attributiva regola e soppesa quindi anche gli interessi privati, che ne ricevono una tutela diretta.
 
+Dalla teoria normativa discendono quattro corollari:
+
+- l'interesse del privato, lungi dall'essere ignorato dalla norma attributiva, è da essa **qualificato** e **differenziato** rispetto all'interesse della generalità dei consociati;
+- l'interesse del privato ha ad oggetto un **bene della vita** e non la mera legittimità dell'azione amministrativa (contro la teoria sub c);
+- l'interesse legittimo ha natura **sostanziale** e non processuale (contro la teoria sub b);
+- l'interesse legittimo non si attualizza con l'emanazione del provvedimento, ma diviene concretamente operante già con l'attivazione del **procedimento**, nel quale il titolare esercita le proprie prerogative partecipative.
+
 Se le tesi tradizionali hanno ritenuto che l'interesse privato non fosse contemplato dalla norma attributiva, ciò dipende dal fatto che la considerazione degli interessi privati avviene per lo più implicitamente: la norma, di regola, non indica quali siano gli interessi privati rilevanti (§ 7.6).
 
 La concezione sostanziale dell'interesse legittimo, correlato al bene della vita, è stata accolta anche dall'Adunanza plenaria del Consiglio di Stato nel 2011.
