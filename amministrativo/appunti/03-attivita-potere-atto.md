@@ -418,3 +418,23 @@ Occorre distinguere:
 - l'**interesse collettivo**, che fa capo a un gruppo organizzato. Esso non coincide con la somma degli interessi individuali degli associati, ma ne è la sintesi, qualitativamente diversa dagli interessi dei singoli. Quando il gruppo si organizza in un **ente esponenziale**, è l'ente a divenire centro di imputazione dell'interesse superindividuale: l'interesse diffuso si "soggettivizza" e diviene collettivo.
 
 La L. n. 241/1990 riconosce rilievo a questi interessi già nel procedimento: l'art. 9 consente l'intervento ai portatori di interessi diffusi costituiti in associazioni o comitati, cui possa derivare un pregiudizio dal provvedimento.
+
+### 11.12 Le azioni collettive
+
+**a) L'azione per l'efficienza delle amministrazioni (c.d. *class action* pubblica).** La L. n. 15/2009 ha delegato il Governo a prevedere mezzi di tutela giurisdizionale degli interessati nei confronti delle amministrazioni e dei concessionari di servizi pubblici che si discostano dagli standard qualitativi ed economici fissati o violano le norme preposte al loro operato (art. 4, comma 2, lett. l). La delega è stata attuata con il d.lgs. n. 198/2009.
+
+Ai sensi dell'art. 1 d.lgs. n. 198/2009, al fine di ripristinare il corretto svolgimento della funzione o la corretta erogazione di un servizio, i titolari di interessi giuridicamente rilevanti e omogenei per una pluralità di utenti e consumatori possono agire in giudizio nei confronti delle amministrazioni pubbliche e dei concessionari di servizi pubblici, se dalle condotte indicate dalla norma deriva una lesione diretta, concreta e attuale dei propri interessi. Le condotte rilevanti sono:
+
+- la violazione di termini o la mancata emanazione di atti amministrativi generali obbligatori e non aventi contenuto normativo;
+- la violazione degli obblighi contenuti nelle carte dei servizi (cap. 02, § 20.4);
+- la violazione di standard qualitativi ed economici.
+
+Lo scopo è duplice: soddisfare la pretesa di uno o più cittadini e promuovere un controllo esterno, di tipo giudiziale, sull'efficienza delle pubbliche amministrazioni, assicurando la massima pubblicità al giudizio e la responsabilizzazione degli operatori pubblici. Il ricorso è devoluto alla giurisdizione esclusiva del giudice amministrativo e non consente di ottenere il risarcimento del danno, per il quale restano fermi i rimedi ordinari (art. 1, commi 6 e 7, d.lgs. n. 198/2009).
+
+**b) L'azione di classe ordinaria.** La *class action* pubblica si distingue dall'**azione di classe** di diritto comune, volta alla tutela di diritti individuali omogenei. Essa è stata introdotta nel 2007 nel codice del consumo (art. 140-*bis* d.lgs. n. 206/2005), che la riservava ai consumatori e agli utenti per l'accertamento della responsabilità e la condanna al risarcimento del danno e alle restituzioni nei confronti di una stessa impresa, a tutela:
+
+- dei diritti contrattuali di una pluralità di consumatori e utenti che versano in situazioni omogenee nei confronti della stessa impresa;
+- dei diritti omogenei spettanti ai consumatori finali di un prodotto nei confronti del produttore;
+- dei diritti omogenei al ristoro del pregiudizio derivante agli stessi consumatori da pratiche commerciali scorrette o da comportamenti anticoncorrenziali.
+
+Ciascun componente della classe poteva agire anche mediante associazioni cui dava mandato o comitati cui partecipava. L'art. 140-*bis* è stato abrogato dalla L. n. 31/2019, che ha trasferito l'azione di classe nel codice di procedura civile (artt. 840-*bis* ss. c.p.c.), estendendola a tutti i titolari di diritti individuali omogenei, anche non consumatori, nei confronti di imprese e di enti gestori di servizi pubblici o di pubblica utilità, per atti e comportamenti posti in essere nello svolgimento delle rispettive attività.
