@@ -157,3 +157,9 @@ Può disciplinare inoltre l'elemento temporale, fissando un termine per l'avvio 
 Infine, la norma individua in astratto gli effetti giuridici prodotti dal provvedimento emanato all'esito del procedimento. In generale, i provvedimenti possono costituire, modificare o estinguere situazioni giuridiche di cui sono titolari i destinatari.
 
 Di rado, invece, la norma attributiva menziona tutti gli interessi privati qualificabili come interessi legittimi: ne deriva talora l'incertezza della distinzione tra interessi legittimi e **interessi di fatto**.
+
+## 8. La discrezionalità amministrativa
+
+### 8.1 Nozione
+
+La **discrezionalità** costituisce la nozione più caratteristica del diritto amministrativo e connota l'essenza stessa dell'amministrare.
