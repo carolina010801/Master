@@ -162,4 +162,29 @@ Di rado, invece, la norma attributiva menziona tutti gli interessi privati quali
 
 ### 8.1 Nozione
 
-La **discrezionalità** costituisce la nozione più caratteristica del diritto amministrativo e connota l'essenza stessa dell'amministrare.
+La **discrezionalità** costituisce la nozione più caratteristica del diritto amministrativo e connota l'essenza stessa dell'amministrare, cioè della cura in concreto degli interessi pubblici. Tale attività presuppone che l'apparato titolare del potere possa scegliere la soluzione migliore nel caso concreto.
+
+### 8.2 Discrezionalità e principio di legalità
+
+Emerge così una tensione quasi insanabile con il principio di legalità in senso sostanziale, che nella sua accezione più estrema porterebbe ad attribuire all'amministrazione soltanto poteri vincolati. Una simile soluzione, tuttavia, sarebbe:
+
+- impossibile, per ragioni logiche;
+- inopportuna, perché le situazioni concrete nelle quali l'amministrazione deve intervenire presentano un grado ineliminabile di contingenza e di imprevedibilità, che richiede al decisore un margine di adattamento nella scelta della misura da adottare.
+
+Inoltre, se il potere è vincolato, cambia la funzione stessa dell'atto amministrativo. Secondo una parte della dottrina, in tal caso l'effetto giuridico si produce automaticamente, senza bisogno di un atto che accerti la sussumibilità della fattispecie concreta in quella normativa astratta e determini il prodursi dell'effetto.
+
+Occorre dunque conciliare due esigenze: attribuire all'amministrazione quel tanto di discrezionalità che consente la flessibilità necessaria per gestire i problemi della collettività ed evitare che la discrezionalità si traduca in arbitrio.
+
+Ad esempio, in materia di contratti pubblici, l'ANAC ha chiarito che la stazione appaltante può fissare requisiti di capacità tecnica e professionale anche molto rigorosi e superiori a quelli previsti dalla legge, purché non siano discriminatori né abnormi rispetto alle regole proprie del settore.
+
+### 8.3 Discrezionalità amministrativa e autonomia privata
+
+Sotto questo profilo emerge la differenza rispetto al diritto privato. L'**autonomia negoziale** è espressione della libertà dei privati di curare i propri interessi: purché si mantengano nei limiti del lecito, le loro scelte non sono sottoposte a regole e principi particolari. Che la scelta sia ragionevole, arbitraria o persino contraria ai veri interessi del privato non inficia di per sé il negozio.
+
+L'amministrazione titolare di un potere, invece, deve scegliere tra una pluralità di soluzioni rispettando non solo i **limiti esterni** posti dalla norma attributiva del potere e dai principi generali dell'azione amministrativa, ma anche un **vincolo interno**: il dovere di perseguire il fine pubblico.
+
+### 8.4 La ponderazione comparativa degli interessi
+
+La scelta discrezionale avviene all'esito di una **valutazione comparativa** degli interessi pubblici e privati rilevanti nella fattispecie, acquisiti nel corso dell'istruttoria procedimentale [Giannini].
+
+Tra essi vi è anzitutto l'**interesse pubblico primario**, corrispondente al fine pubblico individuato dalla norma attributiva e affidato alla cura dell'amministrazione titolare del potere (§ 7.2). Poiché gli interessi non vivono isolati, l'interesse primario deve essere confrontato con gli **interessi secondari** rilevanti, pubblici e privati, e valutato alla loro luce.
