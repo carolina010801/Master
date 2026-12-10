@@ -403,3 +403,18 @@ Sulla natura dell'interesse procedimentale la dottrina ha elaborato quattro rico
 - *tertium genus* tra diritto soggettivo e interesse legittimo.
 
 L'adesione all'una o all'altra tesi ha conseguenze rilevanti in tema di riparto della giurisdizione.
+
+### 11.11 Gli interessi diffusi e collettivi
+
+Un discorso a parte meritano gli **interessi superindividuali**. L'espressione comprende l'ampia gamma di interessi che, senza appuntarsi in capo a soggetti determinati, sono comuni a una collettività complessivamente intesa e hanno per oggetto beni non suscettibili di appropriazione e di godimento esclusivo (si pensi all'ambiente, al paesaggio, alla salute pubblica).
+
+Questi interessi pongono un problema di effettività dell'ordinamento: la protezione dei beni cui si riferiscono è difficilmente realizzabile con i meccanismi tradizionali della tutela individuale, rimessa all'iniziativa del singolo titolare.
+
+La prima anomalia è di tipo soggettivo e riguarda i titolari: i portatori dell'interesse sono indeterminati *a priori*, salva la possibilità di identificarli *ex post*.
+
+Occorre distinguere:
+
+- l'**interesse diffuso**, che fa capo indistintamente a una collettività non organizzata ed è, in quanto tale, privo di un titolare determinato (c.d. interesse adespota);
+- l'**interesse collettivo**, che fa capo a un gruppo organizzato. Esso non coincide con la somma degli interessi individuali degli associati, ma ne è la sintesi, qualitativamente diversa dagli interessi dei singoli. Quando il gruppo si organizza in un **ente esponenziale**, è l'ente a divenire centro di imputazione dell'interesse superindividuale: l'interesse diffuso si "soggettivizza" e diviene collettivo.
+
+La L. n. 241/1990 riconosce rilievo a questi interessi già nel procedimento: l'art. 9 consente l'intervento ai portatori di interessi diffusi costituiti in associazioni o comitati, cui possa derivare un pregiudizio dal provvedimento.
