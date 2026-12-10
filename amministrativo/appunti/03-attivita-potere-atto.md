@@ -208,15 +208,37 @@ L'autovincolo costituisce, in definitiva, un tentativo di recuperare in parte le
 
 In dottrina si è discusso se l'esercizio della discrezionalità consista in un'attività meramente intellettiva e di giudizio oppure, al contrario, in un'attività volitiva e creativa.
 
-## 9. Il merito amministrativo
+## 9. Le valutazioni tecniche
 
 ### 9.1 Nozione
 
+La discrezionalità amministrativa va distinta dalle **valutazioni tecniche**. Queste ricorrono quando la norma attributiva, utilizzando concetti giuridici indeterminati di tipo empirico (§ 7.4), rinvia a nozioni tecniche o scientifiche che, nell'applicazione alla fattispecie concreta, presentano margini di opinabilità.
+
+Spesso le valutazioni tecniche sono espresse da organi appositi, chiamati a rendere il proprio giudizio nell'ambito del procedimento (art. 17 L. n. 241/1990). Vi rientrano, ad esempio, i giudizi medici sull'idoneità all'arruolamento nelle forze dell'ordine o sulla dipendenza di una malattia da causa di servizio.
+
+### 9.2 Discrezionalità tecnica e discrezionalità mista
+
+L'espressione **discrezionalità tecnica** è impropria, perché nelle valutazioni tecniche manca l'elemento volitivo che connota la discrezionalità amministrativa, cioè la ponderazione comparativa degli interessi (§ 8.4). È più corretto parlare di valutazioni che richiedono particolari competenze tecniche.
+
+Si parla talvolta di **discrezionalità mista**: valutazioni tecniche ed esercizio della discrezionalità amministrativa riguardano momenti logici diversi e possono quindi coesistere nella stessa fattispecie.
+
+### 9.3 Attendibilità e condivisibilità
+
+Nel sindacare una valutazione tecnica, l'**attendibilità** non coincide necessariamente con la **condivisibilità**: il giudice può ritenere attendibile una valutazione tecnica, perché fondata su argomentazioni logiche e tecniche ben strutturate, e dunque legittima, pur non condividendola personalmente.
+
+### 9.4 Valutazioni tecniche e accertamenti tecnici
+
+Le valutazioni tecniche vanno distinte dai **meri accertamenti tecnici**, che riguardano fatti la cui esistenza o inesistenza è verificabile in modo univoco, sia pure con l'impiego di strumenti tecnici.
+
+## 10. Il merito amministrativo
+
+### 10.1 Nozione
+
 Speculare rispetto alla discrezionalità è il **merito amministrativo**, che ha una dimensione essenzialmente negativa e residuale: si riferisce all'eventuale ambito di valutazione e di scelta spettante all'amministrazione che si colloca al di là dei limiti coperti dall'area della legalità. Se il potere è integralmente vincolato, lo spazio del merito è nullo.
 
-Nell'area del merito l'attività dell'amministrazione è essenzialmente libera: la scelta tra una pluralità di soluzioni, tutte legittime, può essere apprezzata solo in termini di opportunità o inopportunità. Vi rientra di regola, ad esempio, la valutazione espressa da una commissione di concorso su un candidato.
+Nell'area del merito l'attività dell'amministrazione è essenzialmente libera: la scelta tra una pluralità di soluzioni, tutte legittime, può essere apprezzata solo in termini di opportunità o inopportunità. Vi rientra di regola, ad esempio, la valutazione espressa da una commissione di concorso su un candidato, nella parte in cui non si risolve in una valutazione tecnica (§ 9).
 
-### 9.2 La rilevanza della distinzione tra legittimità e merito
+### 10.2 La rilevanza della distinzione tra legittimità e merito
 
 La distinzione tra legittimità e merito rileva in più contesti:
 
