@@ -364,6 +364,12 @@ Nell'ambito di questo criterio la giurisprudenza ha individuato alcuni **diritti
 
 La natura sostanziale dell'interesse legittimo si riflette sulle tecniche di tutela. L'esigenza di una sua piena tutela ha trovato conferma nella legge delega per la riforma del processo amministrativo, che ha imposto di prevedere «le pronunce dichiarative, costitutive e di condanna idonee a soddisfare la pretesa della parte vittoriosa» (art. 44, comma 2, lett. b, n. 4, L. n. 69/2009), principio attuato dal codice del processo amministrativo.
 
+L'interesse legittimo gode ormai delle stesse tutele previste per il diritto soggettivo e si presenta come un concetto metastorico: una categoria generale immanente al potere e alle sue regole, che supera le contingenze e le formule variabili delle leggi.
+
+Il potere amministrativo resta però il *proprium* dell'interesse legittimo, la cui tutela deve necessariamente passare attraverso l'esercizio del potere. Alla stregua dell'art. 103 Cost. e, prima ancora, del principio di separazione dei poteri, il giudice amministrativo non è un'amministrazione deputata a esercitare il potere, ma un organo chiamato a verificare la correttezza del suo esercizio. Il sindacato giurisdizionale non può quindi tradursi nell'attribuzione immediata del bene della vita mediante l'esercizio diretto e sostitutivo del potere amministrativo, ma ha sempre ad oggetto l'esercizio del potere pubblico. Ne sono espressione il divieto per il giudice di pronunciare con riferimento a poteri amministrativi non ancora esercitati (art. 34, comma 2, c.p.a.) e il limite dell'azione di adempimento, ammessa solo quando si tratta di attività vincolata o non residuano ulteriori margini di discrezionalità (art. 31, comma 3, c.p.a.).
+
+In questa prospettiva va letta la giurisprudenza costituzionale, secondo cui la tutela dell'interesse legittimo deve avere la stessa intensità di quella del diritto soggettivo, ma può conoscere modalità diverse, correlate alla sua specificità.
+
 La distinzione tra diritti e interessi resta al centro del riparto della giurisdizione: ai sensi dell'art. 103 Cost., al di fuori delle materie di giurisdizione esclusiva, il criterio generale di riparto si fonda sulla consistenza della situazione soggettiva fatta valere (diritto soggettivo: giudice ordinario; interesse legittimo: giudice amministrativo) (§ 11.1).
 
 ### 11.8 Interesse legittimo e diritto europeo
