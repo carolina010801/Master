@@ -73,9 +73,9 @@ Testo in prosa, paragrafi brevi.
 ```
 
 - Titoli: `#` per l'argomento, `##` per i paragrafi numerati (1, 2, 3…), `###` per i sottoparagrafi (1.1, 1.2…). Non oltre il terzo livello.
-- **Struttura da manuale, con pochi paragrafi**: ogni capitolo ha pochi paragrafi ampi (indicativamente 4-6) e pochi sottoparagrafi per paragrafo; i nuovi dettati si inseriscono nei paragrafi esistenti invece di aprirne di nuovi, salvo che l'argomento sia davvero autonomo.
+- **Stile discorsivo da manuale, non schematico**: ogni capitolo ha pochi paragrafi ampi (indicativamente 4-6), di regola **senza sottoparagrafi**; il testo è in prosa continua, con passaggi logici tra un concetto e l'altro. Elenchi puntati, lettere (a, b, c) e titoletti in grassetto si evitano: classificazioni e tesi si espongono in prosa. I nuovi dettati si inseriscono nei paragrafi esistenti invece di aprirne di nuovi, salvo che l'argomento sia davvero autonomo.
 - Ordine logico di ogni argomento: nozione, fondamento normativo, disciplina, questioni controverse, giurisprudenza.
-- Prosa continua, in paragrafi brevi; elenchi puntati solo per enumerazioni vere (requisiti, elementi, tipologie, presupposti).
+- Prosa continua; elenchi puntati solo in via eccezionale, per enumerazioni lunghe di requisiti tassativi.
 - **Grassetto** solo alla prima comparsa delle nozioni chiave e degli istituti; *corsivo* per le espressioni latine e straniere.
 - Articoli citati sempre nella stessa forma: "art. 21-*octies*, comma 2, L. n. 241/1990"; "art. 34 c.p.a."; "art. 97 Cost.".
 - Linguaggio tecnico-giuridico, registro uniforme e impersonale, terminologia costante (stesso istituto, stesso nome in tutti i file; sigle sciolte alla prima occorrenza: "pubblica amministrazione (p.a.)").
