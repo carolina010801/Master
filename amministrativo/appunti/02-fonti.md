@@ -2,866 +2,150 @@
 
 ---
 
-## 1. La funzione regolatrice della p.a.
+## 1. La funzione regolatrice, la Costituzione e le fonti europee
 
-La **funzione regolatrice** della pubblica amministrazione ha assunto negli ultimi decenni un ruolo crescente. Essa comprende tutti gli strumenti, formali e informali, di cui la p.a. dispone per orientare e condizionare l'attività dei privati. In molti ambiti la p.a. ha sia il potere di porre le regole, sia quello di applicarle.
+La **funzione regolatrice** della pubblica amministrazione ha assunto negli ultimi decenni un ruolo crescente. Essa comprende tutti gli strumenti, formali e informali, con cui la p.a. orienta e condiziona l'attività dei privati, e in molti ambiti l'amministrazione dispone sia del potere di porre le regole, sia di quello di applicarle. Per cogliere il suo ruolo nel sistema delle fonti è utile distinguere le fonti sull'amministrazione dalle fonti dell'amministrazione. Le **fonti sull'amministrazione** hanno come destinatarie le pubbliche amministrazioni, ne disciplinano l'organizzazione, le funzioni e i poteri e fungono da parametro per sindacare la legittimità dei provvedimenti: sono, in questo senso, **norme di azione**, poste in attuazione della riserva di legge relativa dell'art. 97, comma 2, Cost., secondo cui i pubblici uffici sono organizzati secondo disposizioni di legge. Le **fonti dell'amministrazione** sono invece strumenti a disposizione della p.a., sia per regolare i comportamenti dei privati, sia per disciplinare i propri apparati e il loro funzionamento.
 
-## 2. Fonti sull'amministrazione e fonti dell'amministrazione
+La **Costituzione** è la fonte di rango più elevato: definisce i diritti di libertà, delinea l'assetto generale dello Stato-ordinamento e individua i compiti di cui lo Stato deve farsi carico nell'interesse della collettività. Non disciplina in modo diffuso l'assetto della p.a., limitandosi a enunciare i principi essenziali in tema di organizzazione, di raccordo tra politica e amministrazione e di giustizia amministrativa; lo stesso **principio di legalità** è dato per presupposto e non è esplicitato in una specifica disposizione. Contiene invece una disciplina compiuta delle fonti, soprattutto primarie. La L. cost. 18 ottobre 2001, n. 3 ha ridefinito i rapporti tra fonti statali e regionali sulla base dell'**equiordinazione** tra le competenze legislative dello Stato e delle Regioni e del comune rispetto della Costituzione, dei vincoli derivanti dall'ordinamento comunitario e degli obblighi internazionali (art. 117, comma 1, Cost.).
 
-Per cogliere il ruolo della p.a. nel sistema delle fonti è utile distinguere tra fonti sull'amministrazione e fonti dell'amministrazione.
+Nello studio delle fonti conviene muovere da quelle dell'Unione europea, che condizionano l'attività normativa dello Stato. In base all'art. 117, comma 1, Cost. e, prima ancora, all'art. 11 Cost., esse si collocano a un livello più elevato delle fonti primarie interne, e le norme nazionali con esse contrastanti devono essere **disapplicate**: l'obbligo grava sui giudici e sulle pubbliche amministrazioni quando esercitano un potere ed emanano un provvedimento. Diversa è la posizione della p.a. di fronte alle leggi contrarie alla Costituzione, che essa non può disapplicare né, a differenza dei giudici, sottoporre in via incidentale alla Corte costituzionale: la legge incostituzionale vincola l'amministrazione finché non sia dichiarata illegittima. Il primato del diritto europeo si spinge fino a vietare all'amministrazione di dare esecuzione a un provvedimento la cui legittimità sia stata affermata con sentenza passata in giudicato, quando esso sia stato ritenuto contrario al diritto europeo dalla Corte di giustizia.
 
-Le **fonti sull'amministrazione** hanno come destinatarie le pubbliche amministrazioni: ne disciplinano l'organizzazione, le funzioni e i poteri e fungono da parametro per sindacare la legittimità dei provvedimenti. Si tratta, in questo senso, di **norme di azione**. Esse sono poste in attuazione della riserva di legge relativa prevista dall'art. 97, comma 2, Cost., secondo cui i pubblici uffici sono organizzati secondo disposizioni di legge.
+Le fonti europee sono costituite anzitutto dai **Trattati**, più volte modificati e integrati, che in base all'art. 11 Cost., il quale consente limitazioni di sovranità a favore di organizzazioni internazionali, hanno trasferito competenze alle istituzioni europee; le loro disposizioni chiare, precise e incondizionate sono direttamente applicabili negli ordinamenti nazionali. Accanto ai Trattati si colloca la **Carta dei diritti fondamentali dell'Unione europea**, che ha lo stesso valore giuridico (art. 6, par. 1, TUE). Distinta dalle fonti dell'Unione è la **Convenzione europea per la salvaguardia dei diritti dell'uomo (CEDU)**, adottata nell'ambito del Consiglio d'Europa: i diritti che garantisce fanno parte del diritto dell'Unione in quanto principi generali (art. 6, par. 3, TUE), mentre nell'ordinamento interno essa rileva come obbligo internazionale ai sensi dell'art. 117, comma 1, Cost.
 
-Le **fonti dell'amministrazione** sono invece strumenti a disposizione della p.a., sia per regolare i comportamenti dei privati, sia per disciplinare i propri apparati e il loro funzionamento.
+Gli atti tipici dell'Unione sono disciplinati dall'art. 288 TFUE. I **regolamenti** hanno portata generale, sono obbligatori in tutti i loro elementi e direttamente applicabili in ciascuno degli Stati membri, senza bisogno di recepimento e senza possibilità di deroga; a differenza degli atti normativi nazionali, devono essere motivati (art. 296 TFUE). Le **direttive** hanno come destinatari gli Stati membri e li vincolano quanto al risultato da raggiungere, lasciando loro la scelta della forma e dei mezzi; sono adottate di regola dal Parlamento europeo e dal Consiglio con la procedura legislativa ordinaria, ma anche dal solo Consiglio o dalla Commissione nei casi previsti dai Trattati. Le direttive sufficientemente chiare, precise e incondizionate (c.d. *self-executing*) non recepite nel termine possono produrre effetti diretti nei rapporti verticali, cioè essere fatte valere dal privato nei confronti dello Stato e delle pubbliche amministrazioni, tenute ad applicarle. Le **decisioni** hanno invece contenuto puntuale, applicando a fattispecie concrete le norme generali del diritto europeo; sono obbligatorie in tutti i loro elementi e, se designano i destinatari, soltanto nei confronti di questi, che possono essere Stati o privati: la decisione rivolta a un privato lo vincola direttamente, e anche quella rivolta a uno Stato può produrre effetti diretti.
 
-## 3. La Costituzione
+Il recepimento del diritto europeo è oggi disciplinato dalla L. 24 dicembre 2012, n. 234, che ha abrogato e sostituito la L. 4 febbraio 2005, n. 11, sdoppiando la precedente legge comunitaria annuale in due leggi annuali di iniziativa governativa: la **legge europea**, che modifica o abroga le disposizioni statali in contrasto con il diritto europeo, e la **legge di delegazione europea**, che conferisce al Governo le deleghe legislative per il recepimento delle direttive.
 
-La **Costituzione** è la fonte di rango più elevato. Essa definisce i diritti di libertà dei cittadini, delinea l'assetto generale dello Stato-ordinamento e individua una serie di compiti di cui lo Stato deve farsi carico nell'interesse della collettività.
+## 2. Le fonti primarie e le leggi-provvedimento
 
-La Costituzione non disciplina in modo diffuso l'assetto della p.a.: si limita a enunciare i principi essenziali in tema di organizzazione, di raccordo tra politica e amministrazione e di giustizia amministrativa. Lo stesso **principio di legalità** è dato per presupposto e non è esplicitato in una specifica disposizione.
+La Costituzione individua come fonti primarie la **legge**, approvata dalle due Camere e promulgata dal Presidente della Repubblica (artt. 70-74 Cost.); il **decreto-legge**, che il Governo può adottare in casi straordinari di necessità e urgenza e che perde efficacia sin dall'inizio se non è convertito in legge entro sessanta giorni dalla pubblicazione (art. 77 Cost.); e il **decreto legislativo**, emanato sulla base di una legge di delega che ne definisce l'oggetto, ne determina i principi e criteri direttivi e fissa il termine per l'esercizio della delega, che può essere conferita solo «per tempo limitato e per oggetti definiti» (art. 76 Cost.).
 
-Contiene invece una disciplina compiuta delle fonti del diritto, soprattutto di rango primario.
+Le **leggi-provvedimento** sono atti formalmente legislativi e sostanzialmente amministrativi: pur avendo la forma di legge, sono prive dei caratteri della generalità e dell'astrattezza e regolano in concreto casi specifici, alla pari dei comuni provvedimenti, sostituendosi a una determinazione amministrativa o a un provvedimento precedente. Sono tali, ad esempio, le leggi che rilasciano, prorogano o revocano concessioni riferite a determinate imprese, che costituiscono o disciplinano singole società per azioni, che erogano finanziamenti a una o più imprese, che approvano un atto di pianificazione o sottopongono a vincolo un bene specifico. Particolarmente problematiche sono le **leggi di approvazione**, nelle quali volontà legislativa e volontà amministrativa si fondono: all'involucro della legge formale corrisponde un contenuto costituito da un provvedimento amministrativo, che dalla legge resta assorbito.
 
-La L. cost. 18 ottobre 2001, n. 3 ha ridefinito i rapporti tra fonti statali e regionali sulla base dei seguenti principi:
+La questione preliminare è se il legislatore possa disciplinare fattispecie concrete servendosi di uno strumento tradizionalmente riservato all'amministrazione, il che sembrerebbe violare il principio di legalità, fondato sulla distinzione tra la legge che pone la regola e l'amministrazione che la applica. La Corte costituzionale ha però sempre affermato la compatibilità delle leggi-provvedimento con la Costituzione, osservando che questa non contiene una **riserva di amministrazione**, cioè non attribuisce in via esclusiva alle autorità amministrative la disciplina dei rapporti con i privati, e che l'unico vincolo imposto al legislatore riguarda il procedimento di formazione della legge (artt. 70 ss. Cost.), senza alcuna indicazione sul contenuto e sul tipo di fattispecie disciplinabili. La natura di legge dipende quindi solo dalla forma e dal rispetto del procedimento legislativo, essendo irrilevante il carattere generale e astratto del contenuto. Le leggi-provvedimento sono tuttavia soggette a uno **scrutinio stretto di costituzionalità**, il cui parametro è la **ragionevolezza**: sono incostituzionali quando la disciplina appare manifestamente arbitraria o iniqua, oppure incoerente rispetto all'interesse pubblico perseguito, perché il potere del legislatore di svolgere attività amministrativa non può diventare un espediente per aggirare i principi di buon andamento e imparzialità (art. 97 Cost.), che della ragionevolezza sono proiezioni indefettibili.
 
-- l'**equiordinazione** tra le competenze legislative statali e regionali;
-- il rispetto, da parte di entrambe, della Costituzione, dei vincoli derivanti dall'ordinamento comunitario e degli obblighi internazionali (art. 117, comma 1, Cost.).
+La legge-provvedimento elimina le garanzie che il regime del procedimento offre al privato, come la partecipazione e l'obbligo di motivazione, e soprattutto non è impugnabile con i rimedi esperibili contro gli atti amministrativi: può essere censurata solo davanti alla Corte costituzionale, con le forme, i limiti e i tempi di quel giudizio. Per colmare il rischio di un vuoto di tutela, la giurisprudenza osserva che, mentre la verifica della non manifesta infondatezza resta ineludibile, la valutazione sulla rilevanza della questione (art. 23 L. n. 87/1953) risulta decisamente depotenziata: poiché lo scrutinio della disposizione avente sostanza di atto amministrativo spetta in via esclusiva alla Corte, la questione è di regola rilevante, essendo la legge stessa a produrre la lesione. Il vuoto permane comunque sul piano cautelare, perché il giudizio incidentale non conosce una fase cautelare, prevista solo nel giudizio in via principale (art. 35 L. n. 87/1953), sicché la legge-provvedimento continua a produrre effetti, anche irreversibili, per tutta la durata del giudizio.
 
-## 4. Le fonti dell'Unione europea
+Particolarmente controversa è la tutela del privato quando, in pendenza del giudizio contro un atto amministrativo, interviene una legge-provvedimento che ne recepisce il contenuto, perché si scontrano la tutela giurisdizionale contro gli atti amministrativi (artt. 24 e 113 Cost.) e l'autonomia della funzione legislativa. Si potrebbe sostenere che già la pendenza del ricorso impedisca l'adozione della legge di approvazione, ma la giurisprudenza ha respinto questa soluzione, che introdurrebbe un limite alla funzione legislativa non previsto dalla Costituzione, e ha accolto quella secondo cui l'unico limite invalicabile per il legislatore è il **giudicato**. Ricostruendo il rapporto tra sindacato del giudice amministrativo e competenza del giudice delle leggi, la Corte costituzionale ha affermato nel 2018, decidendo un conflitto di attribuzione, che non spetta al giudice amministrativo annullare gli atti del procedimento una volta entrata in vigore la legge regionale di variazione circoscrizionale che lo conclude; nello stesso solco, la giurisprudenza ha ritenuto inammissibile per difetto assoluto di giurisdizione il ricorso con cui si impugna direttamente davanti al giudice amministrativo un atto avente forza di legge, chiedendone l'annullamento previa rimessione alla Corte, sul presupposto che si tratti di una legge-provvedimento.
 
-### 4.1 Il primato del diritto europeo
+## 3. La riserva di legge e il principio di legalità
 
-Nello studio delle fonti conviene muovere dalle fonti dell'Unione europea, che condizionano l'attività normativa dello Stato.
+Numerose disposizioni costituzionali prevedono che determinate materie siano disciplinate con legge, escludendo o limitando il ricorso a fonti secondarie e in particolare ai regolamenti governativi: si istituisce così una **riserva di competenza** a favore del Parlamento. Storicamente le riserve di legge sono nate a garanzia dei diritti di libertà contro gli abusi dell'esecutivo: poiché la legge è espressione della volontà popolare manifestata dai rappresentanti eletti, i limiti ai diritti individuali che essa contiene sono assentiti, in ultima analisi, dagli stessi cittadini. La legge promuove inoltre l'**uguaglianza** attraverso i suoi caratteri tipici della **generalità**, cioè la riferibilità a classi di destinatari, e dell'**astrattezza**, cioè l'idoneità ad applicarsi ripetutamente a casi presenti e futuri.
 
-In base all'art. 117, comma 1, Cost. (e, prima ancora, all'art. 11 Cost.), le fonti dell'Unione si collocano a un livello gerarchicamente più elevato rispetto alle fonti primarie interne. Vige anzi il principio secondo cui le norme nazionali contrastanti con il diritto europeo devono essere **disapplicate**. L'obbligo grava sia sui giudici nazionali, sia sulle pubbliche amministrazioni quando esercitano un potere amministrativo ed emanano un provvedimento.
+La riserva è **assoluta** quando richiede che la legge ponga una disciplina completa ed esaustiva della materia, come per la libertà personale (art. 13 Cost.) e la materia penale (art. 25, comma 2, Cost.); è **rinforzata** quando all'assolutezza si aggiunge la previsione, nella stessa Costituzione, di principi materiali o procedurali che vincolano il legislatore, come per la libertà di circolazione, limitabile solo «per motivi di sanità o di sicurezza» (art. 16 Cost.); è **relativa** quando la legge deve porre le prescrizioni di principio e può lasciare a regolamenti esecutivi le norme di dettaglio, come per le prestazioni personali e patrimoniali (art. 23 Cost.) e per l'organizzazione dei pubblici uffici (art. 97, comma 2, Cost.).
 
-La posizione della p.a. va distinta rispetto alle leggi contrarie alla Costituzione: la p.a. non può disapplicarle, né ha il potere, attribuito ai giudici, di sollevare in via incidentale la questione di legittimità costituzionale. Nei confronti della legge incostituzionale, quindi, l'amministrazione resta vincolata ad applicarla finché la Corte costituzionale non la dichiari illegittima.
+Il **principio di legalità** è uno dei principi fondamentali del diritto amministrativo. È richiamato dall'art. 1, comma 1, L. n. 241/1990, secondo cui l'attività amministrativa persegue i fini determinati dalla legge; in Costituzione è presupposto, in particolare, dall'art. 113, perché la giustiziabilità degli atti amministrativi implica che il giudice trovi nella legge un parametro oggettivo di sindacato; e riceve un riconoscimento implicito anche nei Trattati (art. 19 TUE e art. 263 TFUE, sul ricorso di annullamento contro gli atti dell'Unione). Esso assolve una duplice funzione: di **garanzia**, a tutela delle situazioni soggettive dei privati che il potere può incidere, e di **indirizzo**, ancorando l'azione amministrativa al principio democratico e agli indirizzi espressi dal circuito politico-rappresentativo.
 
-Il primato del diritto europeo si spinge fino a vietare alle pubbliche amministrazioni di dare esecuzione a un provvedimento la cui legittimità sia stata affermata da una sentenza passata in giudicato, quando esso sia stato ritenuto contrario al diritto europeo dalla Corte di giustizia dell'Unione europea.
+In una prima accezione il principio di legalità si intende come **preferenza della legge**: gli atti della p.a. non possono contrastare con la legge, che costituisce un limite negativo all'azione dei poteri pubblici. Lo si desume in particolare dall'art. 4, comma 1, delle disposizioni preliminari al codice civile, secondo cui i regolamenti non possono contenere norme contrarie alle disposizioni di legge, mentre il potere-dovere del giudice ordinario di disapplicare i regolamenti illegittimi deriva dall'art. 5 della legge sul contenzioso amministrativo (L. 20 marzo 1865, n. 2248, all. E). In una seconda accezione il principio richiede che il potere trovi un **fondamento espresso** nella legge, che diviene così un limite positivo. In questo senso si distingue la **legalità formale**, per la quale basta che la legge attribuisca il potere indicando l'apparato competente, dalla **legalità sostanziale**, che esige che la legge ponga, sia pure in termini generali, una disciplina materiale del potere, definendone presupposti, modalità e caratteristiche essenziali.
 
-### 4.2 I Trattati e la Carta dei diritti fondamentali
+La Corte costituzionale ha valorizzato la legalità in senso sostanziale, affermando che non basta che la legge finalizzi il potere alla tutela di un bene o di un valore, ma occorre che il suo esercizio sia determinato nel contenuto e nelle modalità, così da mantenere costantemente una copertura legislativa dell'azione amministrativa. Il caso più noto è la pronuncia del 2011 sulle ordinanze sindacali in materia di sicurezza urbana (art. 54 TUEL), che ha dichiarato illegittimo il potere del sindaco di adottare ordinanze non contingibili e urgenti prive di adeguata delimitazione legislativa.
 
-Le fonti europee sono costituite anzitutto dai **Trattati**, più volte modificati e integrati. In base all'art. 11 Cost., che consente limitazioni di sovranità a favore di organizzazioni internazionali, essi hanno trasferito competenze alle istituzioni europee; le loro disposizioni chiare, precise e incondizionate sono direttamente applicabili negli ordinamenti nazionali.
+Riserva di legge relativa e legalità sostanziale hanno elementi in comune, perché assolvono un'analoga funzione garantistica di delimitazione dell'esecutivo, e quando il potere amministrativo si esplica nell'emanazione di norme secondarie i due principi si sovrappongono. Restano tuttavia distinti: la riserva relativa attiene ai rapporti interni al sistema delle fonti, stabilisce condizioni e limiti del potere regolamentare del Governo ed esige che la legge disciplini almeno una parte della materia; il principio di legalità riguarda invece l'azione amministrativa in generale e richiede all'amministrazione, il più delle volte, non la meccanica applicazione di disposizioni espresse, ma una valutazione articolata delle norme e dei principi riferibili al caso concreto.
 
-Accanto ai Trattati si colloca la **Carta dei diritti fondamentali dell'Unione europea**, che ha lo stesso valore giuridico dei Trattati (art. 6, par. 1, TUE).
+## 4. I regolamenti
 
-Distinta dalle fonti dell'Unione è la **Convenzione europea per la salvaguardia dei diritti dell'uomo (CEDU)**, adottata nell'ambito del Consiglio d'Europa. I diritti fondamentali da essa garantiti fanno parte del diritto dell'Unione in quanto principi generali (art. 6, par. 3, TUE); nell'ordinamento interno la CEDU rileva come obbligo internazionale ai sensi dell'art. 117, comma 1, Cost.
+Il sistema delle fonti è retto dal **principio gerarchico**. Le fonti primarie sono **tipiche**, cioè costituiscono un *numerus clausus* definito dalla Costituzione; le **fonti secondarie** sono invece **atipiche** e in continua trasformazione, e consistono in atti o fatti normativi subordinati alle fonti primarie e privi di forza di legge. Esse hanno una **doppia natura**: sono formalmente amministrative, perché emanate da organi del potere esecutivo, e sostanzialmente normative, perché contengono precetti destinati a innovare l'ordinamento nel rispetto delle fonti primarie. Ne è conferma l'art. 14 d.P.R. n. 1199/1971, che definisce i regolamenti, fonti secondarie per eccellenza, «atti amministrativi generali a contenuto normativo». Sul piano sostanziale le fonti secondarie presentano i caratteri della **generalità**, cioè l'indeterminabilità dei destinatari, dell'**astrattezza**, cioè l'idoneità a regolare una serie indefinita di casi, e dell'**innovatività**, cioè la capacità di concorrere alla costituzione e all'innovazione dell'ordinamento; sono questi i tratti che le distinguono dagli atti amministrativi generali (§ 6). Quando si parla di regolamenti come fonti ci si riferisce ai **regolamenti esterni**, che producono effetti al di fuori dell'organizzazione amministrativa, non a quelli interni, che rientrano tra le norme interne (§ 8).
 
-### 4.3 Regolamenti, direttive e decisioni
+Il fondamento della potestà regolamentare è mutato nel tempo. Nelle monarchie costituzionali essa era espressione di un potere proprio dell'esecutivo, contrapposto a quello legislativo; con lo Stato di diritto, in ossequio al principio di legalità, il suo fondamento si rinviene nella **legge**, che deve indicare l'organo competente e le materie in cui il potere può essere esercitato. Per qualificare un atto come regolamento occorre quindi verificare che sia abilitato dalla legge e che presenti i caratteri di generalità, astrattezza e innovatività. La **copertura legislativa** ha però un'intensità diversa a seconda del tipo: per i regolamenti delegati la legge deve fissare le norme generali regolatrici della materia, che fungono da criteri direttivi per la delegificazione; per quelli esecutivi deve contenere una disciplina sostanziale cui dare esecuzione; per quelli indipendenti si limita ad ammetterne l'adozione, rimettendo al regolamento la disciplina della materia. Secondo il Consiglio di Stato il potere regolamentare deve sempre trovare nella legge la propria legittimazione ed è soggetto a regole di stretta **tipicità**, derogabili solo per i regolamenti c.d. liberi o indipendenti; la dottrina maggioritaria pone invece il problema della tipicità in modo più incisivo anche per questi ultimi.
 
-Gli atti tipici dell'Unione sono disciplinati dall'art. 288 TFUE.
+Sulle conseguenze della mancanza di una base legislativa si contrappongono due tesi: secondo alcuni il regolamento è **illegittimo**, per violazione di legge o per incompetenza, e va impugnato nei termini di decadenza; secondo altri è **nullo** per carenza di potere (difetto assoluto di attribuzione, art. 21-*septies* L. n. 241/1990), con un vizio insanabile, rilevabile d'ufficio e deducibile senza limiti di termine. La giurisprudenza si è interrogata anche sul regolamento emanato dopo la scadenza del termine fissato dalla legge, escludendo che il termine sia perentorio e che la sua scadenza consumi il potere: poiché il legislatore ha voluto affidare alla normazione secondaria il completamento della disciplina, sarebbe contraddittorio lasciarla lacunosa, e la legge inapplicata, solo perché l'autorità regolamentare non ha rispettato il termine.
 
-I **regolamenti** hanno portata generale, sono obbligatori in tutti i loro elementi e direttamente applicabili in ciascuno degli Stati membri. Non richiedono alcuna forma di recepimento e non possono essere derogati dagli Stati. A differenza degli atti normativi nazionali, i regolamenti europei devono essere motivati (art. 296 TFUE).
+Come ogni fonte secondaria, i regolamenti non possono derogare né contrastare la Costituzione e le leggi ordinarie (art. 4, comma 1, preleggi), salvo che sia la legge stessa ad attribuire loro tale potere, come avviene per la delegificazione; non possono disciplinare le materie coperte da riserva assoluta di legge, neppure su autorizzazione legislativa; non possono contrastare il diritto dell'Unione; non possono derogare al principio di irretroattività (art. 11 preleggi), che per la legge ordinaria non ha rango costituzionale fuori dalla materia penale; non possono introdurre sanzioni amministrative, che richiedono una base legislativa (art. 1 L. n. 689/1981), né prevedere fattispecie penali, stante la riserva di legge in materia penale (art. 25, comma 2, Cost.). I regolamenti delle autorità inferiori, infine, non possono contrastare quelli delle autorità superiori, sicché i regolamenti ministeriali non possono dettare norme contrarie a quelli governativi (art. 4, comma 2, preleggi e art. 17, comma 3, L. n. 400/1988).
 
-Le **direttive** hanno come destinatari gli Stati membri e sono vincolanti quanto al risultato da raggiungere. Impongono dunque un obbligo di risultato, lasciando agli Stati la scelta della forma e dei mezzi, cioè delle modalità concrete e del tipo di atti da adottare per raggiungere gli obiettivi.
+Prima della riforma del 2001 la Costituzione si occupava dei regolamenti solo in modo frammentario: l'art. 87 menzionava i regolamenti statali tra gli atti emanati dal Presidente della Repubblica, l'art. 121 quelli regionali e l'art. 128, ora abrogato, l'autonomia degli enti locali, lasciando al legislatore ordinario la scelta di attribuire a questi atti il carattere di fonti. La L. cost. n. 3/2001 ha dato al potere regolamentare una salda copertura costituzionale e lo ha ridimensionato a favore delle Regioni: il nuovo art. 117, comma 6, Cost. ha introdotto il **parallelismo** tra competenza legislativa e competenza regolamentare, per cui lo Stato ha potestà regolamentare solo nelle materie di legislazione esclusiva, salva la possibilità di delegarla alle Regioni, alle quali spetta in ogni altra materia. La disposizione ha trovato attuazione, per la potestà normativa degli enti locali, nella L. 5 giugno 2003, n. 131 (c.d. legge La Loggia). Nelle materie di potestà legislativa regionale lo Stato non può dunque adottare regolamenti: in quelle residuali non ha alcun potere di intervento, in quelle concorrenti (art. 117, comma 3, Cost.) può solo determinare i principi fondamentali, e soltanto con legge. La *ratio* è adeguare i metodi della legislazione alle esigenze dell'autonomia e del decentramento.
 
-Le direttive sono adottate di regola dal Parlamento europeo e dal Consiglio con la procedura legislativa ordinaria; possono essere adottate anche dal solo Consiglio o dalla Commissione nei casi previsti dai Trattati.
+Fa eccezione l'attuazione degli obblighi europei. L'Adunanza generale del Consiglio di Stato, con un parere del 2002, ha ritenuto che il Governo possa emanare regolamenti anche nelle materie regionali per recepire direttive che le Regioni non abbiano tempestivamente trasposto, purché la norma statale contenga la c.d. **clausola di cedevolezza**, fondando la conclusione sull'art. 117, comma 5, Cost., che consente l'intervento sostitutivo dello Stato in caso di inadempimento regionale dell'obbligo di attuare il diritto europeo. La regola è oggi recepita dall'art. 41 L. n. 234/2012: le norme statali così adottate si applicano solo nelle Regioni che non hanno ancora provveduto e perdono efficacia con l'entrata in vigore della normativa regionale. Il baricentro del potere normativo si è così spostato verso le Regioni e le Province autonome, titolari del monopolio della potestà regolamentare nelle materie di loro competenza.
 
-Le direttive sufficientemente chiare, precise e incondizionate (c.d. *self-executing*), non recepite nel termine, possono produrre effetti diretti nei rapporti verticali, cioè essere fatte valere dal privato nei confronti dello Stato e delle pubbliche amministrazioni, che sono tenute ad applicarle.
+La L. 23 agosto 1988, n. 400 ha introdotto la classificazione dei regolamenti dell'esecutivo che ha sostituito quella della L. 31 gennaio 1926, n. 100. L'art. 17, comma 1, prevede che i regolamenti governativi siano emanati con decreto del Presidente della Repubblica, previa deliberazione del Consiglio dei ministri, sentito il parere del Consiglio di Stato. I **regolamenti esecutivi** di leggi, decreti legislativi e regolamenti europei (lett. *a*) curano l'esecuzione della fonte che presuppongono, ponendo le norme di dettaglio per la sua applicazione, come ulteriori specificazioni della fattispecie, modalità procedurali, termini e adempimenti; hanno carattere esecutivo anche quelli che danno esecuzione a regolamenti europei, mentre quelli che recepiscono direttive rientrano tra i regolamenti di attuazione. I **regolamenti di attuazione e integrazione** di leggi e decreti legislativi recanti norme di principio (lett. *b*) completano la disciplina primaria con forza innovativa, superando la discussa limitazione del potere regolamentare alla sola normazione di dettaglio; sono esclusi nelle materie di competenza regionale e, per principio costituzionale, in quelle coperte da riserva assoluta di legge.
 
-Le **decisioni** hanno contenuto puntuale: applicano a fattispecie concrete le norme generali e astratte previste dal diritto europeo. Sono obbligatorie in tutti i loro elementi e, se designano i destinatari, sono obbligatorie soltanto nei confronti di questi.
+I **regolamenti indipendenti** (lett. *c*) intervengono nelle materie non disciplinate da leggi o atti aventi forza di legge, purché non riservate alla legge in via assoluta o relativa. La previsione è un'autorizzazione generale al Governo, la cui compatibilità con il principio di legalità è discussa: ci si chiede se basti una mera attribuzione di potestà normativa nelle materie non legificate o se occorrano indicazioni sostanziali sull'oggetto e sul modo della disciplina. Una parte della dottrina, intendendo la legalità in senso rigoroso, ha ritenuto necessaria un'autorizzazione legislativa espressa che ne definisca anche i contenuti, e si è osservato che la categoria avrebbe comunque scarsa utilità pratica, essendo difficilmente configurabili materie non ancora regolate dalla legge. I **regolamenti di organizzazione** (lett. *d*) disciplinano l'organizzazione e il funzionamento delle amministrazioni secondo le disposizioni di legge: prima della Costituzione erano annoverati tra quelli indipendenti, ma la riserva di legge relativa dell'art. 97 Cost. ha conferito loro carattere esecutivo e di attuazione.
 
-I destinatari della decisione possono essere sia Stati sia privati: la decisione rivolta a un privato è per lui direttamente vincolante, e anche quella rivolta a uno Stato può produrre effetti diretti.
+I **regolamenti delegati**, detti anche autorizzati o di delegificazione (art. 17, comma 2), realizzano la **delegificazione**: la legge attribuisce loro il potere di disciplinare *ex novo* materie già regolate da fonti primarie. Ciò richiede che la materia non sia coperta da riserva assoluta di legge, che la legge di autorizzazione determini le norme generali regolatrici della materia, preesistenti all'esercizio del potere regolamentare, e che la stessa legge disponga l'abrogazione delle norme vigenti con effetto dall'entrata in vigore del regolamento: l'effetto abrogativo deriva quindi dalla legge, ma è sospensivamente condizionato all'entrata in vigore del regolamento. Sono emanati con d.P.R., previa deliberazione del Consiglio dei ministri, sentiti il Consiglio di Stato e le Commissioni parlamentari competenti.
 
-### 4.4 Il recepimento del diritto europeo
+Categoria distinta è quella dei **regolamenti ministeriali e interministeriali**, previsti dall'art. 17, comma 3, L. n. 400/1988 nelle materie di competenza di uno o più ministri: possono essere emanati solo quando la legge conferisce espressamente il potere, sono subordinati ai regolamenti governativi e devono essere comunicati al Presidente del Consiglio prima dell'emanazione. Sotto il profilo formale, sia i regolamenti governativi sia quelli ministeriali sono adottati previo parere del Consiglio di Stato, sottoposti al visto e alla registrazione della Corte dei conti e pubblicati nella Gazzetta Ufficiale (art. 17, comma 4). L'art. 17 non esaurisce comunque la tipologia, perché numerose leggi speciali prevedono fattispecie derogatorie; durante l'emergenza Covid-19, ad esempio, si è fatto ampio ricorso ai decreti del Presidente del Consiglio dei ministri (d.P.C.M.) previsti dai decreti-legge emergenziali, che la Corte costituzionale ha qualificato come atti amministrativi e non come regolamenti.
 
-Il recepimento delle norme europee è oggi disciplinato dalla L. 24 dicembre 2012, n. 234. Lo strumento specifico è costituito da due leggi annuali di iniziativa governativa:
+Data la loro doppia natura, i regolamenti sono soggetti in parte al regime dei provvedimenti amministrativi. Secondo la lettera dell'art. 134 Cost., il sindacato di costituzionalità riguarda solo le leggi e gli atti aventi forza di legge, e la stessa Corte costituzionale nega la propria competenza a giudicare dei regolamenti, che, se illegittimi, sono disapplicati dal giudice ordinario o annullati dal giudice amministrativo. L'art. 134 non esclude però che i regolamenti, come ogni atto amministrativo, siano portati davanti alla Corte nell'ambito di un **conflitto di attribuzione**, in particolare tra Stato e Regioni.
 
-- la **legge europea**, che modifica o abroga le disposizioni statali vigenti in contrasto con il diritto europeo;
-- la **legge di delegazione europea**, che conferisce al Governo le deleghe legislative per il recepimento delle direttive.
+L'azione di annullamento va proposta dal titolare di una posizione qualificata lesa dal regolamento entro il termine di decadenza di sessanta giorni (art. 29 c.p.a.), ma il contenuto generale dei regolamenti rende eccezionale la loro impugnazione immediata. I **regolamenti di volizione preliminare**, generali e astratti, non incidono subito sulla sfera dei destinatari, perché il pregiudizio deriva solo dal provvedimento applicativo che traduce in concreto la previsione normativa: se si fa valere un vizio proprio dell'atto applicativo si impugna solo questo, mentre se l'atto applicativo mutua il vizio dal regolamento occorre impugnarli insieme, per evitare che il regolamento continui a produrre effetti (c.d. **doppia impugnativa**), con un meccanismo che garantisce anche la necessaria titolarità, in capo al ricorrente, di una posizione differenziata. I **regolamenti di volizione-azione** sono invece regolamenti solo di nome: hanno contenuto puntuale, privo di generalità e astrattezza, non sono fonti e producono effetti immediatamente lesivi, sicché vanno impugnati subito, e la mancata impugnazione nel termine preclude la contestazione degli atti applicativi per vizi derivati, restando censurabili solo i loro vizi propri. Nei **regolamenti misti**, che contengono sia prescrizioni programmatiche sia disposizioni immediatamente lesive, il regime varia a seconda delle disposizioni contestate.
 
-La L. n. 234/2012 ha abrogato e sostituito la L. 4 febbraio 2005, n. 11, sdoppiando la precedente legge comunitaria annuale nella legge europea e nella legge di delegazione europea.
+L'impugnazione pone anche un problema di **controinteressati**, che la giurisprudenza individua in base a un requisito sostanziale, cioè la titolarità di una posizione di vantaggio derivante dall'atto, e a uno formale, cioè l'indicazione nominativa nell'atto o la sua agevole individuabilità. Mancando di regola il requisito sostanziale, data la natura normativa dell'atto, la giurisprudenza maggioritaria esclude che nell'impugnazione di un regolamento vi siano controinteressati, salvo che la loro individuazione sia agevole ed esigibile secondo l'ordinaria diligenza.
 
-## 5. Le fonti primarie
+Il Consiglio di Stato ha più volte affermato che la sentenza di annullamento di un regolamento produce effetti *erga omnes* ed *ex tunc*, in deroga al principio per cui il giudicato fa stato solo tra le parti, i loro eredi e aventi causa (art. 2909 c.c.). Lo giustificano esigenze di certezza del diritto, perché la natura unitaria del regolamento impedisce che continui ad applicarsi ad alcuni dopo essere stato dichiarato illegittimo, nonché l'indeterminabilità dei destinatari e l'indivisibilità del suo contenuto. Quanto agli atti applicativi, in caso di doppia impugnativa l'annullamento del regolamento travolge anche l'atto impugnato insieme a esso, per **invalidità derivata**; è invece controversa la sorte degli atti applicativi adottati *medio tempore* e non impugnati: secondo un primo orientamento l'annullamento ha **effetto caducante** e li travolge automaticamente, mentre secondo quello prevalente ha efficacia solo **viziante**, sicché restano efficaci, così come la dichiarazione di incostituzionalità, pur operando *ex tunc*, non tocca i rapporti esauriti.
 
-### 5.1 Legge, decreto-legge e decreto legislativo
+Davanti al giudice ordinario il regolamento illegittimo può essere **disapplicato** ai sensi dell'art. 5 della legge sul contenzioso amministrativo. Anche il giudice amministrativo può disapplicarlo, quando il provvedimento impugnato viola un regolamento a sua volta difforme dalla legge, che quindi non può fungere da parametro, o quando il provvedimento è conforme a un regolamento contrastante con la legge, nel qual caso il giudice valuta il provvedimento direttamente alla stregua della legge. Il controllo sulla legittimità dei regolamenti è dunque affidato al giudice comune nel caso concreto, come per gli atti generali, ma con lo strumento aggiuntivo della disapplicazione.
 
-La Costituzione individua come fonti primarie:
+## 5. Testi unici, codici, fonti regionali e locali, autorità indipendenti
 
-- la **legge** approvata dalle due Camere e promulgata dal Presidente della Repubblica (artt. 70-74 Cost.);
-- il **decreto-legge**, che il Governo può adottare in casi straordinari di necessità e urgenza e che perde efficacia sin dall'inizio se non è convertito in legge dalle Camere entro sessanta giorni dalla pubblicazione (art. 77 Cost.);
-- il **decreto legislativo**, emanato dal Governo sulla base di una legge di delega che ne definisce l'oggetto, determina i principi e criteri direttivi e fissa il termine entro il quale la delega può essere esercitata (art. 76 Cost.).
+La produzione normativa ha assunto una dimensione patologica. L'**inflazione legislativa** e il disordine normativo dipendono anzitutto dal cattivo funzionamento del Parlamento, legato a fattori propri della forma di governo, e lo *stock* di leggi amministrative si presenta frastagliato, stratificato nel tempo e poco stabile. Dagli anni Novanta è stato perciò avviato un **riordino della legislazione**, almeno nelle materie più rilevanti, e si è cercato di istituzionalizzarlo prevedendo la presentazione annuale al Parlamento di un disegno di legge di semplificazione e riassetto normativo, originariamente disciplinato dall'art. 20 L. n. 59/1997. Oggi la materia è regolata dalla L. 10 novembre 2025, n. 167, che ha abrogato l'art. 20 e istituito la **legge annuale di semplificazione normativa**: il Governo presenta alle Camere entro il 30 giugno di ogni anno un disegno di legge per la semplificazione, il riordino e il riassetto della normativa in determinate materie, anche mediante deleghe legislative.
 
-Il limite posto dall'art. 76 Cost. alla delega è anche temporale: essa può essere conferita solo «per tempo limitato e per oggetti definiti».
+Lo strumento di riordino più tradizionale è il **testo unico**, che accorpa e razionalizza in un unico corpo normativo le disposizioni vigenti in una materia. I **testi unici innovativi** sono emanati sulla base di un'autorizzazione legislativa che fissa i criteri del riordino e consente di modificare la disciplina vigente; i **testi unici compilativi** si limitano invece a riunire le disposizioni vigenti per renderne più agevole il reperimento, senza forza innovativa. Questi ultimi sono oggi disciplinati dall'art. 17-*bis* L. n. 400/1988 come strumento di semplificazione: il Governo vi raccoglie le disposizioni aventi forza di legge relative a materie omogenee, individuando puntualmente il testo vigente, ricognendo le norme abrogate anche implicitamente, coordinando formalmente le disposizioni per garantirne la coerenza logica e sistematica e indicando quelle non inserite che restano in vigore. Lo schema è deliberato dal Consiglio dei ministri, sentito il Consiglio di Stato, ed è emanato con d.P.R. previa ulteriore deliberazione. Il **codice**, previsto ormai come modalità ordinaria di riassetto, si differenzia dal testo unico perché non si limita a coordinare i testi, ma innova in modo più esteso la disciplina, di solito sulla base di una legge di delega: ne sono esempi il codice dei contratti pubblici (oggi d.lgs. n. 36/2023), il codice della protezione civile (d.lgs. n. 1/2018), il codice in materia di protezione dei dati personali (d.lgs. n. 196/2003), il codice dei beni culturali e del paesaggio (d.lgs. n. 42/2004) e il codice dell'amministrazione digitale (d.lgs. n. 82/2005).
 
-### 5.2 Le leggi-provvedimento: nozione
+La Costituzione prevede tre fonti regionali: statuti, leggi e regolamenti. Lo **statuto** della Regione ordinaria determina, in armonia con la Costituzione, la forma di governo e i principi fondamentali di organizzazione e funzionamento (art. 123 Cost.); è approvato con legge regionale a maggioranza assoluta del Consiglio, con due deliberazioni successive a intervallo non minore di due mesi; il Governo può promuoverne la questione di legittimità costituzionale entro trenta giorni dalla pubblicazione, ed esso è sottoposto a *referendum* se entro tre mesi lo chiedono un cinquantesimo degli elettori della Regione o un quinto dei consiglieri. Lo statuto delle Regioni speciali è invece adottato con legge costituzionale (art. 116 Cost.). Le **leggi regionali** sono approvate dal Consiglio e promulgate dal Presidente della Regione nelle materie di competenza concorrente o residuale (art. 117 Cost.). La giurisprudenza costituzionale ha però ammesso, entro certi limiti, l'intervento statale anche in queste materie, sia perché alcune competenze esclusive dello Stato hanno natura **trasversale**, come la tutela della concorrenza, i livelli essenziali delle prestazioni e la tutela dell'ambiente (art. 117, comma 2, lett. *e*, *m* e *s*, Cost.), e consentono quindi alla legge statale di porre disposizioni inderogabili per le Regioni; sia perché, in base alla **sussidiarietà verticale**, quando una funzione amministrativa richiede un esercizio unitario a livello statale anche la relativa funzione legislativa viene attratta allo Stato (c.d. **chiamata in sussidiarietà**), come ha affermato la Corte costituzionale nel 2003, subordinandola tra l'altro al rispetto della leale collaborazione e al raggiungimento di un'intesa con le Regioni interessate.
 
-Le **leggi-provvedimento** sono atti formalmente legislativi e sostanzialmente amministrativi: pur avendo la forma di legge, sono prive dei caratteri della generalità e dell'astrattezza e regolano in concreto casi specifici, alla pari dei comuni provvedimenti amministrativi, sostituendosi a una determinazione amministrativa o a un provvedimento precedente. Sono tali, ad esempio, le leggi che:
+I **regolamenti regionali** possono essere emanati, secondo il parallelismo con la funzione legislativa, nelle materie di competenza concorrente e residuale e, su delega dello Stato, in quelle di competenza esclusiva statale (art. 117, comma 6, Cost.). Nelle materie residuali le Regioni dispongono di spazi di normazione particolarmente ampi; in quelle concorrenti, invece, dopo i principi fondamentali fissati dallo Stato, i tratti essenziali della disciplina devono essere dettati dal legislatore regionale, sicché tra la legge statale di principio e il regolamento regionale deve sempre interporsi una legge regionale. Se lo Stato non ha ancora fissato i principi, la Regione può comunque legiferare ricavandoli dalla legislazione vigente, perché altrimenti l'inerzia statale paralizzerebbe *sine die* la potestà regionale, in contrasto con l'equiordinazione e con un orientamento che la Corte costituzionale aveva affermato già prima della riforma del Titolo V. Dopo la L. cost. n. 1/1999, che ha modificato l'art. 121 Cost., la potestà regolamentare non è più riservata al Consiglio regionale: l'organo competente è individuato dallo statuto, che spesso la attribuisce alla Giunta.
 
-- rilasciano, prorogano o revocano concessioni amministrative riferite a determinate imprese;
-- costituiscono o disciplinano singole società per azioni;
-- erogano finanziamenti a una o più imprese;
-- approvano un atto di pianificazione o sottopongono a vincolo un bene specifico.
+Le fonti di Comuni, Province e Città metropolitane sono essenzialmente gli statuti e i regolamenti. Lo **statuto** disciplina l'organizzazione dell'ente e le linee fondamentali della sua attività; l'autonomia statutaria trova fondamento nel principio autonomistico (art. 5 Cost.) e nell'art. 114, comma 2, Cost., secondo cui Comuni, Province, Città metropolitane e Regioni sono enti autonomi con propri statuti, poteri e funzioni, e a livello legislativo nell'art. 6 TUEL e nell'art. 4 L. n. 131/2003. Sulla sua collocazione nel sistema delle fonti si confrontano tre tesi. Secondo quella prevalente gli statuti sono fonti secondarie, pur dotate di un'autonomia maggiore delle altre; secondo altri, per l'ampiezza dell'autonomia e il suo preciso fondamento costituzionale, sono **fonti subprimarie**, che si collocano sotto le leggi statali di principio ma prevalgono sui regolamenti dell'ente, in un rapporto con la legge non di gerarchia ma di riparto verticale di competenze, analogo a quello tra legge statale di principio e legge regionale nelle materie concorrenti; secondo un'altra parte della dottrina, valorizzando la lettera dell'art. 114, comma 2, Cost., sono a tutti gli effetti fonti primarie.
 
-Una categoria particolarmente problematica è quella delle **leggi di approvazione**, nelle quali la volontà legislativa e quella amministrativa si fondono: all'involucro della legge formale corrisponde un contenuto sostanziale costituito da un provvedimento amministrativo, che dalla legge resta assorbito.
+Quanto al contenuto, l'art. 6, comma 2, TUEL stabilisce che lo statuto, nell'ambito dei principi del testo unico, detta le norme fondamentali dell'organizzazione dell'ente e in particolare specifica le attribuzioni degli organi, le forme di garanzia e partecipazione delle minoranze e i modi di esercizio della rappresentanza legale, oltre ai criteri generali di organizzazione, alle forme di collaborazione tra Comuni e Province, di partecipazione popolare, di decentramento e di accesso dei cittadini alle informazioni e ai procedimenti, allo stemma e al gonfalone. La locuzione «in particolare» rivela la natura esemplificativa dell'elenco, mentre resta discusso se tutte le materie elencate debbano necessariamente essere disciplinate dallo statuto. Lo statuto è approvato dal Consiglio con il voto dei due terzi dei consiglieri assegnati o, in mancanza, con la maggioranza assoluta in due votazioni successive (art. 6, comma 4, TUEL). Poiché è per sua natura inidoneo a ledere direttamente la sfera dei singoli, chi intende contestarlo deve ricorrere alla doppia impugnativa, insieme al provvedimento che ne fa applicazione. I **regolamenti** degli enti locali, cui l'art. 117, comma 6, Cost. riconosce la disciplina dell'organizzazione e dello svolgimento delle funzioni attribuite, sono regolati dall'art. 7 TUEL (d.lgs. n. 267/2000); approvati di regola dal Consiglio, sono una fonte assai frequente in materie come l'urbanistica, l'edilizia, il traffico e il commercio, con l'eccezione del regolamento sull'ordinamento degli uffici e dei servizi, adottato dalla Giunta nel rispetto dei criteri generali stabiliti dal Consiglio (art. 48, comma 3, TUEL).
 
-### 5.3 L'ammissibilità costituzionale
+Le **autorità amministrative indipendenti** svolgono compiti di vigilanza e regolazione di particolari settori economici e sono titolari di poteri di auto-organizzazione e normativi assai estesi. Poiché le leggi istitutive attribuiscono loro poteri normativi poco delimitati, la giurisprudenza ritiene che il deficit di legalità sostanziale sia compensato da un rafforzamento della **legalità procedurale**: gli atti di regolazione di questi organismi tecnici, non politici, devono essere preceduti da una **consultazione** degli interessati, forma necessaria e trasparente di partecipazione, devono essere motivati anche quando sono generali, devono avvalersi degli strumenti di qualità della regolazione come l'AIR e la VIR e richiedono adeguate forme di pubblicità.
 
-La questione preliminare è se il legislatore possa disciplinare fattispecie concrete e particolari servendosi di uno strumento tradizionalmente riservato alle determinazioni degli organi amministrativi. A prima vista sembrerebbe violato il principio di legalità, che presuppone la distinzione tra la legge, che pone la regola, e l'amministrazione, che la applica.
+Un banco di prova di questi principi sono state le **linee guida** del codice dei contratti pubblici del 2016 (d.lgs. n. 50/2016), che aveva abbandonato la dicotomia legge-regolamento, affidando l'attuazione di dettaglio a strumenti più elastici del precedente regolamento di esecuzione (d.P.R. n. 207/2010), ritenuto inadatto alle esigenze di rapido adeguamento del settore. La legge delega (art. 1, comma 1, lett. *t*, L. n. 11/2016) e il codice (art. 213, comma 2) attribuivano all'ANAC l'adozione di linee guida, bandi-tipo, contratti-tipo e altri strumenti di regolazione flessibile, anche vincolanti, e si distinguevano le linee guida adottate con decreto del Ministro delle infrastrutture su proposta dell'ANAC, quelle adottate con delibera dell'ANAC vincolanti *erga omnes* e quelle non vincolanti. Poiché la legge taceva sulla loro natura, è intervenuto il Consiglio di Stato in sede consultiva. Le **linee guida ministeriali**, avendo efficacia innovativa e contenuto generale e astratto, sono state qualificate, indipendentemente dal *nomen iuris*, come regolamenti ministeriali ai sensi dell'art. 17, comma 3, L. n. 400/1988, con le conseguenze che ne derivano quanto a forza e valore dell'atto, forma e procedimento di adozione, limiti derivanti dalla potestà regolamentare delle Regioni e rafforzamento procedurale imposto dalla delega. Le **linee guida vincolanti dell'ANAC** sono state invece ricondotte agli atti di regolazione delle autorità indipendenti, cioè ad atti amministrativi generali e non a regolamenti: qualificazione che ne consente l'impugnazione davanti al giudice amministrativo, conferma la loro vincolatività *erga omnes* e assicura loro le garanzie della legalità procedurale; il Consiglio di Stato ha inoltre raccomandato di far confluire le linee guida della stessa materia in testi unici integrati.
 
-La Corte costituzionale ha tuttavia sempre affermato la compatibilità delle leggi-provvedimento con la Costituzione, sulla base di due considerazioni:
+La dottrina ha criticato questa ricostruzione, sostenendo la natura regolamentare anche delle linee guida vincolanti dell'ANAC: il criterio nominalistico è irrilevante; la concezione «governativa» dei regolamenti è superata, perché regolamenti di autorità diverse dal Governo sono ammissibili se sorretti da un'adeguata base legale; la Costituzione prevede un sistema aperto delle fonti regolamentari, che lascia al legislatore la scelta di denominazione, procedure e autorità competenti; il carattere flessibile delle linee guida non ne esclude la vincolatività quando dettano precetti cogenti anziché limitarsi a fissare obiettivi; e le linee guida vincolanti presentano i caratteri della generalità, dell'astrattezza e dell'innovatività. Il sistema è stato comunque superato: già nel 2019 il legislatore aveva previsto il ritorno a un regolamento unico di esecuzione (art. 216, comma 27-*octies*, d.lgs. n. 50/2016), e il nuovo codice (d.lgs. n. 36/2023) ha adottato un modello c.d. autoesecutivo, con la disciplina di dettaglio contenuta in allegati, lasciando all'ANAC il potere di adottare bandi-tipo, capitolati-tipo, contratti-tipo e altri atti amministrativi generali (art. 222, comma 2).
 
-- la Costituzione non contiene una **riserva di amministrazione**, cioè non attribuisce in via esclusiva alle autorità amministrative la disciplina dei rapporti tra p.a. e privati;
-- l'unico vincolo imposto al legislatore ordinario riguarda il procedimento di formazione della legge (artt. 70 ss. Cost.), mentre manca qualsiasi indicazione sul contenuto e sul tipo di fattispecie che la legge può disciplinare.
+## 6. Gli atti amministrativi generali
 
-Ne deriva che la natura di legge di un atto dipende esclusivamente dalla sua forma e dal rispetto del procedimento legislativo, essendo irrilevante il carattere generale e astratto del contenuto.
+Di regola i provvedimenti amministrativi hanno contenuto concreto e si rivolgono a destinatari determinati, fissando il modo di essere di un rapporto tra p.a. e privato in relazione a una specifica situazione di fatto. Di frequente, tuttavia, la p.a. emana **atti amministrativi generali**, propedeutici all'adozione di provvedimenti puntuali o espressione dell'attività di organizzazione degli uffici, che si rivolgono in modo indifferenziato a categorie più o meno ampie di destinatari, non necessariamente determinati nell'atto, e talora si applicano a una serie ripetuta di casi, presentando anche il carattere dell'astrattezza. La loro tipologia è variegata e le classificazioni dottrinali hanno valenza per lo più descrittiva: vi si fanno rientrare di solito i piani, i programmi, le direttive e gli atti di indirizzo. Il loro regime deroga in parte a quello dei provvedimenti e ricalca quello degli atti normativi, perché come i regolamenti non richiedono motivazione (art. 3, comma 2, L. n. 241/1990), sono esclusi dalle norme sulla partecipazione (art. 13) e dal diritto di accesso (art. 24, comma 1, lett. *c*).
 
-Le leggi-provvedimento sono però soggette a uno **scrutinio stretto di costituzionalità**, il cui parametro è il principio di **ragionevolezza**: la legge è incostituzionale quando la disciplina che contiene appare manifestamente arbitraria o iniqua, oppure incoerente rispetto all'interesse pubblico perseguito. Il potere del legislatore di svolgere un'attività a contenuto amministrativo non può infatti tradursi in un espediente per aggirare i principi di buon andamento e imparzialità (art. 97 Cost.), che del principio di ragionevolezza sono proiezioni indefettibili.
+Stabilire se un atto sia una fonte secondaria o un atto amministrativo generale è spesso problematico, e la questione non è teorica, perché dalla qualificazione dipende la disciplina applicabile: se l'atto è espressione di potestà normativa è fonte del diritto, se è un provvedimento resta tale nonostante la generalità dei destinatari. Dottrina e giurisprudenza hanno fatto ricorso ora allo spessore politico dell'atto, ora a un criterio formale, ora a un criterio sostanziale, ma la giurisprudenza ha da tempo affermato l'irrinunciabilità del **criterio sostanziale**, che guarda al contenuto dell'atto, cioè alla generalità, astrattezza e innovatività delle sue prescrizioni. La generalità è comune alle due categorie, che si rivolgono entrambe a una pluralità indistinta di destinatari, ma con una differenza: i destinatari dell'atto normativo non sono determinabili neppure *a posteriori*, mentre quelli dell'atto generale, pur non determinati *a priori*, sono agevolmente individuabili in seguito, come accade nel bando di gara o di concorso con la presentazione delle domande. L'astrattezza ricorre quando le disposizioni sono suscettibili di applicazione indefinitamente ripetuta, mentre gli atti non normativi mirano alla cura concreta di un determinato interesse pubblico. Sull'innovatività si contendono il campo due tesi: per la prima, avallata dalla giurisprudenza costituzionale, indica l'attitudine dell'atto a modificare in modo stabile l'ordinamento; per la seconda, hanno carattere normativo anche gli atti che innovano l'ordinamento per un periodo circoscritto. In sintesi, secondo il Consiglio di Stato, gli atti amministrativi generali sono espressione di una potestà amministrativa funzionale alla cura concreta di interessi pubblici e hanno destinatari comunque determinabili, mentre i regolamenti sono espressione di una potestà normativa secondaria ma innovativa e recano precetti generali e astratti.
 
-### 5.4 La tutela del privato
+Le conseguenze della distinzione sono numerose. Alle fonti secondarie si applicano i principi *iura novit curia* e *ignorantia legis non excusat*, che non valgono per gli atti generali; l'atto normativo si interpreta secondo l'art. 12 delle preleggi, quello generale secondo le regole di interpretazione dei contratti (artt. 1362 ss. c.c.), applicate in via estensiva. L'atto contrario a un regolamento è illegittimo per **violazione di legge**, mentre l'inosservanza di un atto generale è figura sintomatica di **eccesso di potere**, sicché l'amministrazione può discostarsi dalle prescrizioni generali che si è data solo con una motivazione completa e adeguata, in ossequio ai principi di ragionevolezza e parità di trattamento. La violazione di un regolamento da parte del giudice è denunciabile in Cassazione come violazione di norme di diritto (art. 360, comma 1, n. 3, c.p.c.), l'erronea interpretazione di un atto generale no. Secondo la tesi maggioritaria, accolta dalla giurisprudenza più recente, il regolamento illegittimo può essere disapplicato dal giudice amministrativo e dalla stessa p.a., mentre l'atto generale illegittimo può solo essere impugnato nei termini o annullato in autotutela. Per i regolamenti governativi, infine, è previsto uno specifico procedimento di adozione, la cui violazione ne determina l'illegittimità. La distinzione aveva rilievo anche in ambito penale, perché il delitto di abuso d'ufficio (art. 323 c.p.) richiedeva originariamente la violazione «di norme di legge o di regolamento»; il d.l. n. 76/2020 ha sostituito l'inciso con il riferimento a «specifiche regole di condotta espressamente previste dalla legge o da atti aventi forza di legge», escludendo i regolamenti, e il reato è stato poi abrogato dalla L. 9 agosto 2024, n. 114.
 
-La legge-provvedimento elimina le garanzie che il regime dell'atto e del procedimento amministrativo offre al privato, come la partecipazione al procedimento e l'obbligo di motivazione. Soprattutto, pur avendo contenuto sostanzialmente amministrativo, non è impugnabile con i rimedi esperibili contro gli atti amministrativi: può essere censurata solo sotto il profilo della legittimità costituzionale, con le forme, i limiti e i tempi del giudizio davanti alla Corte costituzionale. Si rischia così un vuoto di tutela, che l'interprete cerca di colmare.
+Tra gli atti generali più importanti vi sono il bando di gara e il bando di concorso. Il **bando di gara** è l'atto iniziale della procedura di scelta del contraente; il **bando di concorso** avvia il procedimento di selezione del personale e ha contenuto concreto, perché esaurisce i suoi effetti con l'approvazione della graduatoria finale. Il bando di gara è redatto in conformità ai **bandi-tipo** dell'ANAC, volti a migliorare la qualità dei documenti di gara e a diffondere le buone pratiche, dai quali le stazioni appaltanti possono discostarsi motivando espressamente le deroghe nella delibera a contrarre (artt. 83, comma 3, e 222, comma 2, d.lgs. n. 36/2023). Esso deve contenere tutte le informazioni necessarie e indicare il tipo di procedura e il criterio di aggiudicazione, del prezzo più basso o dell'offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità/prezzo (art. 108). Nel definire oggetto del contratto, regole della procedura e criteri di valutazione l'amministrazione gode di ampia **discrezionalità**, da esercitare però secondo ragionevolezza e proporzionalità, per garantire la *par condicio* e non restringere la concorrenza con requisiti irragionevolmente stringenti. Il bando richiede idonea pubblicità e contiene un **autovincolo**: pone la *lex specialis* della procedura, cioè le regole del gioco che l'amministrazione si obbliga a rispettare e che condizionano la legittimità degli atti successivi, sicché esse non possono essere modificate o disapplicate dopo l'avvio della procedura, potendo l'amministrazione soltanto annullare o revocare il bando e indirne uno nuovo. Per la giurisprudenza i candidati privi dei requisiti vanno necessariamente esclusi, senza deroghe *in bonam partem*, salvo che sia praticabile un'interpretazione estensiva secondo il principio del *favor participationis*.
 
-Nel giudizio in via incidentale il giudice *a quo* rimette la questione alla Corte solo se è rilevante per la decisione della controversia e non manifestamente infondata (art. 23 L. n. 87/1953). Secondo la giurisprudenza, in materia di leggi-provvedimento la verifica della non manifesta infondatezza resta ineludibile, mentre risulta decisamente depotenziata la valutazione sulla rilevanza: poiché lo scrutinio della disposizione legislativa avente sostanza di atto amministrativo spetta in via esclusiva alla Corte costituzionale, la questione è di regola rilevante, perché è la legge stessa a produrre la lesione lamentata.
+Secondo l'orientamento tradizionale i bandi non sono atti normativi, ma atti amministrativi generali: si rivolgono a soggetti non determinabili *ex ante* ma determinabili *ex post*, e non innovano l'ordinamento, perché dettano regole riferite a un singolo e concreto procedimento. Sono quindi soggetti al regime di impugnazione degli atti amministrativi, che varia secondo il grado di lesività delle clausole. Le **clausole immediatamente lesive**, che fissano requisiti di partecipazione tali da precludere *ex ante* a determinati soggetti l'esito favorevole della procedura, vanno impugnate nel termine di trenta giorni dalla pubblicazione del bando (art. 120, comma 5, c.p.a.); vi rientrano i c.d. **bandi-fotografia**, che richiedono requisiti posseduti solo da determinate imprese o persone. Le clausole non immediatamente lesive, come quelle sulla composizione della commissione o sul criterio di valutazione delle offerte, si impugnano invece con l'atto applicativo, mentre le clausole plurivoche presentano un'ambiguità che rende incerto il loro grado di lesività.
 
-Il vuoto di tutela permane comunque sul piano cautelare: il giudizio incidentale non conosce una fase cautelare (la sospensione dell'atto impugnato è prevista solo nel giudizio in via principale, art. 35 L. n. 87/1953), sicché la legge-provvedimento continua a produrre effetti, anche irreversibili, per tutta la durata del giudizio costituzionale.
+L'Adunanza plenaria n. 1/2003 ha confermato l'impostazione tradizionale, negando che la disapplicazione ammessa per gli atti normativi possa estendersi ai bandi e respingendo sia gli orientamenti che posticipavano sempre all'atto applicativo una lesione già prodotta dal bando, sia quelli che imponevano l'impugnazione immediata anche delle clausole non lesive. Il criterio per stabilire quando decorre il termine è l'**interesse processuale** a ricorrere, distinto da quello sostanziale: di regola bandi e lettere di invito vanno impugnati con gli atti che ne fanno applicazione, perché sono questi a individuare il soggetto leso e a rendere attuale la lesione, mentre di fronte a una clausola illegittima il partecipante non sa ancora se l'illegittimità, astratta e potenziale, si tradurrà in un esito negativo. L'Adunanza plenaria n. 4/2018 ha ribadito questi principi, escludendo la disapplicabilità delle clausole lesive non impugnate e respingendo la tendenza a considerare lesive tutte le prescrizioni illegittime in quanto incidenti sul diritto a una gara rispettosa delle regole di concorrenza. L'onere di impugnazione immediata resta circoscritto alle **clausole escludenti**, intese però nel senso ampio elaborato dopo il 2003, mentre le altre vanno impugnate con l'aggiudicazione a terzi, senza che questo differimento contrasti con l'effettività della tutela. La Plenaria ha anche individuato un catalogo di clausole immediatamente escludenti: quelle che impongono oneri manifestamente incomprensibili o sproporzionati, o rendono la partecipazione incongruamente difficoltosa o impossibile; le disposizioni abnormi o irragionevoli che impediscono il calcolo di convenienza tecnica ed economica; le condizioni negoziali che rendono il rapporto eccessivamente oneroso e obiettivamente non conveniente; le clausole che impongono obblighi *contra ius*; i bandi con gravi carenze nell'indicazione di dati essenziali per l'offerta; gli atti di gara privi dell'indicazione dei costi della sicurezza non soggetti a ribasso.
 
-### 5.5 La legge-provvedimento sopravvenuta in pendenza di giudizio
+Quando il bando è immediatamente impugnabile, ci si chiede se la **presentazione della domanda di partecipazione** sia condizione della legittimazione a ricorrere. Già in precedenza l'Adunanza plenaria aveva affermato che nelle controversie sulle gare è legittimato solo l'operatore che abbia partecipato alla procedura, e la Plenaria del 2018 ha confermato che la domanda è di regola necessaria, perché dimostra l'interesse concreto e attuale: chi non l'ha presentata è titolare di una mera *chance* di aggiudicazione e non può contestare le clausole del bando, salvo che queste abbiano nei suoi confronti portata escludente o comunque indebitamente lesiva. La questione è stata rimessa alla Corte di giustizia, che con sentenza del 28 novembre 2018 ha ritenuto compatibile con il diritto europeo questo orientamento, ammettendo che la partecipazione possa validamente costituire condizione per dimostrare l'interesse all'aggiudicazione, salvo il caso eccezionale dell'operatore che dimostri che le clausole del bando gli rendevano impossibile formulare un'offerta.
 
-Particolarmente controversa è la tutela del privato quando, in pendenza del giudizio contro un atto amministrativo, interviene una legge-provvedimento che ne recepisce il contenuto. Si scontrano due principi costituzionali: la tutela giurisdizionale contro gli atti amministrativi (artt. 24 e 113 Cost.) e l'autonomia della funzione legislativa.
+Atti generali sono anche gli atti di **pianificazione e programmazione**, che creano raccordi tra i diversi livelli di governo secondo il metodo della c.d. **pianificazione a cascata**, coerente con una strategia complessiva: in materia sanitaria, ad esempio, la programmazione si articola nel piano sanitario nazionale, nei piani sanitari regionali e negli atti di programmazione delle aziende sanitarie locali. Nella teoria della regolazione, gli atti di pianificazione introdotti con frequenza nella legislazione economica del secondo Novecento sono considerati tra gli strumenti di intervento più intrusivi della libertà di iniziativa economica e, talora, distorsivi della concorrenza.
 
-In astratto sono prospettabili due soluzioni:
+Un tipo a sé è il **Piano nazionale di ripresa e resilienza (PNRR)**, adottato nel 2021 nell'ambito del programma *Next Generation EU*, presentato dal Governo alla Commissione europea alla fine di aprile 2021 e approvato dal Consiglio dell'Unione nel luglio successivo. Esso comprende un elenco di progetti, con tempi di realizzazione e importi, e le riforme strutturali da approvare per legge per favorire la crescita. In sua attuazione è stato introdotto il **Piano integrato di attività e organizzazione (PIAO)** (art. 6 d.l. n. 80/2021), che le amministrazioni con più di cinquanta dipendenti adottano entro il 31 gennaio di ogni anno: ha durata triennale ed è aggiornato annualmente, indica obiettivi programmatici, strategie di gestione del personale, strumenti per la trasparenza e la prevenzione della corruzione e misure di semplificazione, e assorbe i precedenti piani della performance, del fabbisogno di personale e di prevenzione della corruzione.
 
-- la mera pendenza del ricorso contro il provvedimento impedirebbe l'adozione della legge di approvazione;
-- solo il giudicato formatosi nel giudizio contro il provvedimento impedirebbe l'adozione di una legge in contrasto con quanto deciso.
+Il **piano regolatore generale (PRG)** suddivide il territorio comunale in **zone omogenee**, indicando per ciascuna le attività insediabili, e individua le aree destinate a edifici e infrastrutture pubbliche o di uso pubblico; si inserisce in un sistema articolato di pianificazione, condizionato a monte dai piani territoriali regionali, dal piano territoriale di coordinamento provinciale e dai piani paesaggistici. È approvato all'esito di un procedimento aperto ai privati: il progetto adottato dal Comune è depositato per trenta giorni consecutivi presso la segreteria comunale, durante i quali chiunque può prenderne visione, e nei trenta giorni successivi possono essere presentate osservazioni (art. 9 L. n. 1150/1942), che secondo la giurisprudenza costituiscono un mero apporto collaborativo, sicché l'amministrazione non deve confutarle analiticamente, essendo sufficiente che le abbia esaminate e motivate in termini generali. Poiché l'approvazione richiede tempi lunghi, il piano produce effetti fin dall'adozione, precludendo il rilascio di permessi di costruire in contrasto con le nuove prescrizioni (c.d. **misure di salvaguardia**, art. 12, comma 3, d.P.R. n. 380/2001). La sua natura giuridica è controversa, ma in giurisprudenza prevale la tesi della **natura mista**: il piano dispone in via generale e astratta sul governo dell'intero territorio comunale, ma contiene anche prescrizioni concrete di definizione e destinazione di singole sue parti.
 
-La prima soluzione non è stata accolta dalla giurisprudenza, perché introdurrebbe un limite alla funzione legislativa non previsto dalla Costituzione. È invece condivisa la seconda, che individua nel **giudicato** l'unico limite invalicabile per il legislatore.
+## 7. Le ordinanze contingibili e urgenti
 
-Ricostruendo il rapporto tra sindacato del giudice amministrativo e competenza del giudice delle leggi, la Corte costituzionale ha affermato nel 2018, decidendo un conflitto di attribuzione, che non spetta al giudice amministrativo annullare gli atti del procedimento una volta entrata in vigore la legge regionale di variazione circoscrizionale che lo conclude. Nello stesso solco, la giurisprudenza ha ritenuto inammissibile per difetto assoluto di giurisdizione il ricorso con cui si impugna direttamente davanti al giudice amministrativo un atto avente forza di legge, chiedendone l'annullamento previa rimessione della questione alla Corte costituzionale, sul presupposto che si tratti di una legge-provvedimento.
+Il termine **ordinanza** non ha una definizione precisa e indica atti di vario tipo, non necessariamente amministrativi; in ambito amministrativo designa gli atti che creano obblighi o divieti o impongono ordini. Ogni Stato deve disporre di strumenti per far fronte a emergenze imprevedibili, e le **ordinanze contingibili e urgenti** sono la valvola di sfogo di cui ogni Stato di diritto deve necessariamente disporre per fronteggiare situazioni che, per la loro imprevedibilità, non si prestano a essere disciplinate *ex ante* dalle fonti primarie. Sono atti a contenuto atipico, adottabili nei soli casi previsti dalla legge, espressione di un potere *extra ordinem* che attua una sorta di delega normativa «in bianco» quando gli strumenti ordinari si rivelino inadeguati. Ne sono caratteristiche l'atipicità, l'indeterminatezza e l'elasticità del contenuto, il potere di derogare alle disposizioni di legge quando ciò sia necessario, il presupposto di una situazione eccezionale, imprevedibile e urgente, la tutela di un interesse generale che trascende la posizione del singolo e l'obbligo di un'adeguata motivazione sui presupposti e sugli elementi del provvedimento. Esse derogano al principio di tipicità degli atti amministrativi e vanno perciò distinte dagli **atti necessitati**, anch'essi adottabili in situazioni di necessità e urgenza, ma tipici e nominati, con contenuto integralmente predeterminato dal legislatore.
 
-## 6. La riserva di legge
+Il principio di legalità impone che il potere di ordinanza, specie quando può derogare a fonti primarie, sia espressamente previsto dalla legge, e numerose disposizioni lo attribuiscono a diverse autorità. Il **prefetto**, in caso di urgenza o per grave necessità pubblica, può adottare i provvedimenti indispensabili per la tutela dell'ordine e della sicurezza pubblica (art. 2 TULPS, r.d. n. 773/1931). In materia di **protezione civile**, quando si verificano calamità che richiedono interventi immediati con mezzi e poteri straordinari, il Consiglio dei ministri delibera lo **stato di emergenza**, fissandone durata ed estensione territoriale e disponendo sull'esercizio del potere di ordinanza, e le ordinanze sono adottate in deroga alle disposizioni vigenti, ma nel rispetto dei principi generali dell'ordinamento e del diritto dell'Unione (artt. 24 e 25 d.lgs. n. 1/2018). Il **sindaco** adotta ordinanze contingibili e urgenti come rappresentante della comunità locale in caso di emergenze sanitarie o di igiene pubblica (art. 50, comma 5, TUEL) e come ufficiale del Governo per prevenire ed eliminare gravi pericoli per l'incolumità pubblica e la sicurezza urbana (art. 54, comma 4, TUEL); il **Ministro della salute** le adotta in materia di igiene e sanità pubblica (art. 32 L. n. 833/1978). Il Consiglio di Stato ha ritenuto legittima nel 2021, ad esempio, l'ordinanza con cui il sindaco, nelle more di una gara, aveva affidato in via transitoria il servizio di gestione dei rifiuti urbani a una nuova società, in sostituzione dell'affidataria.
 
-### 6.1 Nozione e fondamento
+Le leggi attributive si limitano di solito a individuare l'autorità competente, a descrivere in termini generali il presupposto e a indicare il fine pubblico, lasciando un'ampia discrezionalità che incontra però limiti rigorosi. Il principale è il rispetto della Costituzione e in particolare della **separazione dei poteri**: la p.a. non può esercitare poteri spettanti ad altri organi costituzionali, come quello legislativo, pur essendo consentita una deroga alla legge provvisoria e limitata nel tempo. Già nel 1956 e nel 1961, con riferimento all'art. 2 TULPS, la Corte costituzionale ha precisato che le ordinanze devono rispettare i principi generali dell'ordinamento, essere adeguatamente motivate e pubblicate, e non possono intervenire nelle materie coperte da riserva assoluta di legge. Il potere incontra inoltre i limiti dell'**eccezionalità** e dell'**imprevedibilità** della situazione, della **temporaneità** degli effetti, della **residualità**, potendo essere esercitato solo quando l'emergenza non sia fronteggiabile con gli strumenti ordinari, e della **proporzionalità**, che impone di conformare il contenuto dell'ordinanza ai canoni di idoneità e congruità del mezzo rispetto allo scopo, di coerenza tra circostanze di fatto e contenuto dell'atto e del minor sacrificio possibile per i destinatari.
 
-Numerose disposizioni costituzionali prevedono che determinate materie siano disciplinate con legge, escludendo o limitando il ricorso a fonti secondarie e in particolare ai regolamenti governativi. Si istituisce così una **riserva di competenza** a favore del Parlamento.
+Le ordinanze contingibili e urgenti hanno di regola natura non normativa, ma quando l'emergenza tende a protrarsi finiscono per acquistare il carattere dell'astrattezza e perdere quello della temporaneità. Sulle conseguenze della mancanza dei presupposti di necessità e urgenza si confrontano due tesi: secondo la prima si configura una **carenza di potere**, con conseguente **nullità** del provvedimento; secondo l'altra si tratta di un cattivo uso del potere, cioè di uno sviamento dalla causa tipica, con mera **annullabilità** e giurisdizione del giudice amministrativo. In entrambi i casi, essendo ormai riconosciuta la risarcibilità degli interessi legittimi, il giudice può accordare il risarcimento dei danni causati dall'esercizio illegittimo del potere.
 
-Storicamente le riserve di legge sono state previste a garanzia dei diritti di libertà del cittadino contro gli abusi del potere esecutivo. Poiché le leggi sono espressione della volontà popolare manifestata in Parlamento dai rappresentanti eletti, i vincoli e le limitazioni ai diritti individuali in esse contenuti sono assentiti, in ultima analisi, dagli stessi cittadini e non sono rimessi all'arbitrio del potere esecutivo.
+## 8. Direttive, norme interne, circolari e altre fonti
 
-La legge promuove inoltre l'**uguaglianza** dei cittadini nella titolarità dei diritti e dei doveri attraverso due suoi caratteri tipici:
+Ciò che caratterizza le **direttive** è il contenuto, che non consiste in prescrizioni puntuali e vincolanti in modo assoluto, ma nell'indicazione dei fini e degli obiettivi da raggiungere, dei criteri di massima e dei mezzi per conseguirli. Esse lasciano quindi ai destinatari spazi di valutazione più o meno estesi, così da tener conto delle circostanze del caso concreto, e i destinatari possono anche discostarsene, quando ciò sia giustificato, esponendone le ragioni nella motivazione. Nei **rapporti interorganici** la direttiva è lo strumento con cui l'organo sovraordinato orienta l'attività degli organi sottordinati: nei rapporti gerarchici può sostituire l'atto più tipico di questa relazione, cioè l'**ordine gerarchico**, che ha contenuto puntuale; quando invece l'organo sottordinato è titolare di una competenza autonoma, il rapporto non è propriamente gerarchico e la direttiva connota un rapporto di **direzione**. L'esempio più rilevante è il rapporto tra ministro e dirigenti, fondato sul **principio di distinzione** tra indirizzo politico-amministrativo e gestione (artt. 4 e 14 d.lgs. n. 165/2001): al ministro è preclusa ogni competenza gestionale diretta e spetta solo il potere di formulare direttive generali, mentre i dirigenti adottano gli atti e i provvedimenti, curano l'attuazione delle direttive e definiscono a loro volta gli obiettivi dei dirigenti sottoposti; l'art. 14, comma 3, stabilisce espressamente che il ministro non può revocare, riformare, riservare o avocare a sé o altrimenti adottare atti di competenza dei dirigenti. Nei **rapporti intersoggettivi** la direttiva è lo strumento con cui il ministro competente o la Regione esercitano il potere di indirizzo nei confronti degli **enti strumentali**, la cui attività deve essere coerente con i fini istituzionali dell'ente di riferimento.
 
-- la **generalità**, cioè la riferibilità a classi più o meno ampie di destinatari;
-- l'**astrattezza**, cioè l'idoneità ad applicarsi ripetutamente a casi presenti e futuri.
+Le organizzazioni complesse, anche private, si dotano di regole interne volte a disciplinarne il funzionamento, come i regolamenti aziendali e i manuali di procedura delle grandi imprese. Le **norme interne** sono gli atti con cui le pubbliche amministrazioni, creando ordinamenti giuridici particolari, disciplinano l'organizzazione e l'azione dei propri organi e uffici, in espressione del potere di auto-organizzazione e dei principi di buon andamento e imparzialità (art. 97 Cost.). Il tema si ricollega alla ricostruzione della p.a. come ordinamento speciale e alla teoria della **pluralità degli ordinamenti giuridici** [Santi Romano], per cui ciò che avviene all'interno di un ordinamento speciale non sempre rileva in quello generale. A differenza delle fonti secondarie, le norme interne, prive di rilevanza esterna, non richiedono copertura legislativa e non sono fonti del diritto. Ne fanno parte i **regolamenti interni**, che disciplinano il funzionamento degli uffici; gli **ordini**, che contengono il comando di agire in un certo modo; le direttive, che fissano invece un obiettivo da perseguire; le **istruzioni**, che contengono disposizioni tecniche impartite dagli uffici superiori; e le circolari, la forma più usuale ma dai contorni più incerti. Un esempio di ordinamento particolare è quello **sportivo**, con un'organizzazione pubblicistica che fa capo al CONI e alle federazioni.
 
-### 6.2 Tipologie
+Le norme interne rilevano nell'ordinamento generale in via mediata, perché i destinatari devono darvi esecuzione quando adottano atti esterni e l'atto esterno che le contrasta è illegittimo per eccesso di potere, di cui la loro violazione è figura sintomatica. La loro vincolatività non è però assoluta: il dipendente che riceva un ordine palesemente illegittimo deve farne rimostranza e, se l'ordine è rinnovato per iscritto, deve eseguirlo, salvo che l'atto sia vietato dalla legge penale (art. 17 d.P.R. n. 3/1957). Sempre più spesso, del resto, le norme interne e i comportamenti tenuti in base a esse acquistano rilevanza esterna: l'illecito sportivo può comportare anche sanzioni dell'ordinamento generale, e i rapporti tra ordinamento sportivo e statale sono oggi regolati dal d.l. n. 220/2003, convertito dalla L. n. 280/2003, che riconosce l'autonomia dell'ordinamento sportivo salvi i casi di rilevanza per l'ordinamento statale delle situazioni soggettive connesse, mentre la frode in competizioni sportive è punita dalla L. n. 401/1989. Contribuisce alla rilevanza esterna anche l'**obbligo di pubblicazione** di direttive, circolari, programmi e istruzioni (art. 12 d.lgs. n. 33/2013), che le rende conoscibili oltre la cerchia degli addetti agli uffici.
 
-La riserva di legge si distingue in:
+Le **circolari** sono il mezzo principale di comunicazione delle norme interne e la figura più discussa: nella vita degli uffici sono uno strumento di orientamento con un grado di cogenza di fatto talora superiore a quello delle stesse leggi. Sulla loro natura una tesi [Sandulli] le considera un istituto autonomo, cioè norme interne espressione del potere di auto-organizzazione o di supremazia speciale, fondate sulla pluralità degli ordinamenti; un'altra [Giannini] le riduce a semplici strumenti di comunicazione; la dottrina oggi prevalente vi vede un mezzo per comunicare contenuti diversi, non necessariamente norme interne, come ordini, direttive o interpretazioni di atti normativi; la giurisprudenza le qualifica come direttive interne prive di valore provvedimentale e di forza di legge, che non vincolano né i privati né il giudice, il quale può disapplicarle se contrastano con le fonti primarie.
 
-- **assoluta**, che richiede che la legge ponga una disciplina completa ed esaustiva della materia;
-- **rinforzata**, che aggiunge al carattere dell'assolutezza il fatto che la Costituzione ponga direttamente alcuni principi materiali o procedurali relativi alla disciplina della materia, che vincolano il legislatore ordinario;
-- **relativa**, che richiede che la legge ponga le prescrizioni di principio e consente l'emanazione di regolamenti esecutivi contenenti le norme di dettaglio che completano la disciplina della materia.
+In base al contenuto si distinguono le circolari **organizzative**, relative al funzionamento degli uffici; quelle **interpretative**, che mirano a rendere omogenea l'applicazione delle norme ma non hanno effetti esterni e vincolano di più negli apparati gerarchici; quelle **normative**, che orientano l'esercizio della discrezionalità, vincolano gli uffici sottordinati salvo un discostamento motivato e non sono comunque fonti; e quelle **informative** o **di cortesia**, prive di rilevanza giuridica. Un caso a parte sono le **circolari-regolamento**, o «false circolari», che hanno la forma della circolare ma la sostanza del regolamento e, se non rispettano i requisiti della L. n. 400/1988, vanno trattate come regolamenti nulli o illegittimi. Quanto ai destinatari, le circolari sono di regola **interorganiche**; per quelle **intersoggettive** la tesi prevalente ne esclude la vincolatività, mentre una tesi più elastica valuta caso per caso il rapporto tra autorità emanante e destinatari.
 
-Esempi tipici sono, per la riserva assoluta, l'art. 13 Cost. (libertà personale) e l'art. 25, comma 2, Cost. (materia penale); per la riserva rinforzata, l'art. 16 Cost. (limiti alla libertà di circolazione solo «per motivi di sanità o di sicurezza»); per la riserva relativa, l'art. 23 Cost. (prestazioni personali e patrimoniali) e l'art. 97, comma 2, Cost. (organizzazione dei pubblici uffici).
+Le circolari hanno un'efficacia esterna solo mediata, perché raggiungono i privati attraverso l'atto che le applica: l'atto conforme fa presumere il corretto esercizio del potere, quello difforme è indice di eccesso di potere, salva in entrambi i casi la prova contraria. Se sono in gioco diritti soggettivi decide il giudice ordinario, che conosce della circolare in via incidentale; se sono in gioco interessi legittimi, la circolare non è autonomamente impugnabile, perché fino all'atto applicativo manca un interesse attuale a ricorrere. Adottato l'atto, secondo una tesi si impugna solo questo, lasciando al TAR competente per territorio la disapplicazione della circolare; secondo la tesi prevalente in giurisprudenza è invece ammessa l'impugnazione congiunta, sul modello della doppia impugnativa dei regolamenti, e in tal caso la competenza è determinata dall'atto generale presupposto (art. 13, comma 4-*bis*, c.p.a.) e spetta quindi al TAR Lazio per le circolari ministeriali nazionali. Per le circolari-regolamento valgono le regole dei regolamenti, sicché quelle immediatamente lesive si impugnano subito e quelle di volizione preliminare insieme all'atto applicativo, oppure impugnando solo quest'ultimo e chiedendo la disapplicazione della circolare; in generale la circolare è direttamente impugnabile quando detta prescrizioni immediatamente lesive.
 
-## 7. Il principio di legalità
+La ***soft law*** è l'insieme di strumenti, spesso informali, volti a influenzare i comportamenti delle autorità amministrative e dei soggetti amministrati; essa mette in discussione il **principio di tipicità** delle fonti e degli atti regolatori, che è un'esplicazione del principio di legalità, e la stessa nozione di vincolatività. Molti Stati si sono poi dotati di strumenti di ***better regulation***, volti a contenere l'iperregolazione, a ridurre gli oneri di adeguamento alle nuove norme per amministrazioni e privati e a evitare che un eccesso di regole comprometta la competitività. Il principale è l'**analisi di impatto della regolazione (AIR)**, che obbliga le amministrazioni, prima di approvare un atto di regolazione, a individuare e confrontare le alternative possibili, compresa quella di non intervenire, valutandone gli effetti sui destinatari; è disciplinata dall'art. 14 L. n. 246/2005, che prevede anche la **verifica dell'impatto della regolazione (VIR)**, cioè la valutazione *ex post* degli effetti degli atti adottati. In epoca recente sono stati sperimentati modelli innovativi come il ***nudge***, o «spinta gentile» [Thaler, Sunstein]: lo Stato, anziché imporre comportamenti sotto minaccia di sanzioni, individua l'opzione che ritiene preferibile nell'interesse reale dei privati e la fa operare **per *default***, cioè in mancanza di una diversa scelta dell'interessato, senza eliminarne la libertà, come accadrebbe prevedendo una trattenuta sui salari per finanziare prestazioni previdenziali future con facoltà di rinunciarvi. Un esempio italiano è il silenzio-assenso per il conferimento del trattamento di fine rapporto ai fondi pensione (d.lgs. n. 252/2005).
 
-### 7.1 Fondamento
+Vi sono poi categorie di atti la cui collocazione tra le fonti secondarie o tra gli atti generali è incerta, e per le quali vale il criterio sostanziale (§ 6). I **capitolati generali** contengono le condizioni applicabili a una serie indefinita di contratti dell'amministrazione e si distinguono dai capitolati speciali, che disciplinano il singolo contratto e hanno natura negoziale o provvedimentale; secondo l'orientamento tradizionale, il capitolato generale per gli appalti di opere pubbliche dello Stato ha valore normativo per i contratti statali, mentre per gli altri enti vale solo come clausola negoziale se richiamato, e oggi la funzione di uniformazione è svolta in larga parte dai capitolati-tipo dell'ANAC (art. 222, comma 2, d.lgs. n. 36/2023). I **provvedimenti prezzi e tariffari** fissano in via autoritativa i prezzi di determinati beni o le tariffe di determinati servizi (c.d. prezzi amministrati): un tempo adottati soprattutto dal Comitato interministeriale prezzi (CIP), poi soppresso, sono oggi in larga parte di competenza delle autorità indipendenti di regolazione; la loro natura è discussa tra atto generale, atto normativo e atto plurimo, e quando sono imposti dalla legge i prezzi così fissati si inseriscono di diritto nei contratti, anche in sostituzione delle clausole difformi (art. 1339 c.c.). I **bandi militari** sono atti emanati in tempo di guerra dalle autorità militari nei territori interessati dalle operazioni, per disciplinare situazioni eccezionali anche in deroga alla legislazione ordinaria: costituiscono una fonte eccezionale, legata allo stato di guerra deliberato dalle Camere, che conferiscono al Governo i poteri necessari (art. 78 Cost.).
 
-Il **principio di legalità** è uno dei principi fondamentali del diritto amministrativo. È richiamato dall'art. 1, comma 1, L. n. 241/1990, secondo cui l'attività amministrativa persegue i fini determinati dalla legge.
+Le **carte dei servizi pubblici** sono gli atti con cui i soggetti erogatori fissano gli standard di qualità delle prestazioni, le modalità di accesso e di reclamo e le forme di ristoro per gli utenti in caso di disservizio. Introdotte dalla direttiva del Presidente del Consiglio dei ministri del 27 gennaio 1994 sui principi per l'erogazione dei servizi pubblici e oggi previste in via generale dall'art. 11 d.lgs. n. 286/1999, costituiscono una forma di autovincolo del gestore e integrano il rapporto con l'utente; la loro violazione è anche uno dei presupposti dell'azione per l'efficienza delle amministrazioni e dei concessionari di servizi pubblici (c.d. *class action* pubblica, art. 1 d.lgs. n. 198/2009).
 
-In Costituzione il principio è presupposto, in particolare, dall'art. 113 Cost.: la giustiziabilità degli atti amministrativi implica che il giudice trovi nella legge un parametro oggettivo alla stregua del quale sindacare gli atti impugnati.
+Ipotesi di confine sono state anche le misure di contenimento dell'emergenza Covid-19. Il **d.l. 23 febbraio 2020, n. 6** prevedeva all'art. 1 un elenco di misure adottabili nei Comuni e nelle aree interessati dal contagio e all'art. 2 la possibilità di adottare «ulteriori misure di contenimento e gestione dell'emergenza» anche fuori da tali casi, clausola priva di tipizzazione e criticata per la sua compatibilità con il principio di legalità e con le riserve di legge a tutela delle libertà. Il **d.l. 25 marzo 2020, n. 19** lo ha abrogato quasi interamente e ha rimediato a queste criticità, tipizzando le misure adottabili in un elenco tassativo (art. 1, comma 2), prevedendone l'adozione per periodi predeterminati secondo adeguatezza e proporzionalità al rischio (art. 1) e individuando come strumento di attuazione il **d.P.C.M.**, adottato su proposta del Ministro della salute, sentiti gli altri ministri competenti e i presidenti delle Regioni interessate (art. 2). La Corte costituzionale ha qualificato questi d.P.C.M. come atti amministrativi e non come fonti, trovando il fondamento e la delimitazione del potere nel decreto-legge che ne ha tipizzato i contenuti.
 
-Il principio riceve un riconoscimento implicito anche nei Trattati europei (art. 19 TUE e art. 263 TFUE, che disciplina il ricorso di annullamento contro gli atti dell'Unione).
-
-### 7.2 Funzioni
-
-Il principio di legalità assolve una duplice funzione:
-
-- **legalità-garanzia**: tutela delle situazioni giuridiche soggettive dei privati che possono essere incise dal potere amministrativo;
-- **legalità-indirizzo**: ancoraggio dell'azione amministrativa al principio democratico e agli indirizzi che emergono all'interno del circuito politico-rappresentativo.
-
-### 7.3 Le due accezioni: preferenza della legge e legalità come fondamento del potere
-
-In una prima accezione il principio di legalità si intende come **preferenza della legge**: gli atti della p.a. non possono porsi in contrasto con la legge, che costituisce quindi un **limite negativo** all'attività dei poteri pubblici.
-
-Il principio di preferenza si desume da varie disposizioni, in particolare dall'art. 4, comma 1, delle disposizioni preliminari al codice civile, secondo cui i regolamenti non possono contenere norme contrarie alle disposizioni di legge.
-
-Il potere-dovere del giudice ordinario di disapplicare i regolamenti illegittimi deriva invece dall'art. 5 della legge sul contenzioso amministrativo (L. 20 marzo 1865, n. 2248, all. E).
-
-In una seconda accezione il principio di legalità richiede che il potere amministrativo trovi un **fondamento espresso** in una norma di legge: la legge diviene così un **limite positivo**. Intesa in questo senso, la legalità ha una duplice dimensione:
-
-- **legalità formale** (o estrinseca): è sufficiente che la legge attribuisca il potere, normativo secondario o amministrativo, indicando l'apparato pubblico competente a esercitarlo;
-- **legalità sostanziale** (o intrinseca): occorre che la legge ponga, sia pure in termini generali, una disciplina materiale del potere, definendone i presupposti, le modalità procedurali e le altre caratteristiche essenziali.
-
-### 7.4 La legalità sostanziale nella giurisprudenza costituzionale
-
-La Corte costituzionale ha valorizzato il principio di legalità in senso sostanziale. Secondo la Corte non è sufficiente che il potere sia finalizzato dalla legge alla tutela di un bene o di un valore: è indispensabile che il suo esercizio sia determinato nel contenuto e nelle modalità, così da mantenere costantemente una copertura legislativa dell'azione amministrativa.
-
-Il caso più noto è la pronuncia della Corte costituzionale del 2011 sulle ordinanze sindacali in materia di sicurezza urbana (art. 54 TUEL), con cui è stato dichiarato illegittimo il potere del sindaco di adottare ordinanze non contingibili e urgenti prive di adeguata delimitazione legislativa.
-
-## 8. Riserva di legge relativa e principio di legalità
-
-La riserva di legge relativa e il principio di legalità in senso sostanziale hanno elementi in comune, perché assolvono un'analoga funzione garantistica di delimitazione del potere esecutivo. Quando il potere dell'amministrazione si esplica nell'emanazione di norme secondarie, il principio di legalità esige che esso trovi fondamento nella legge: su questo piano i due principi si sovrappongono.
-
-Restano tuttavia distinti:
-
-- la **riserva di legge relativa** attiene ai rapporti, per così dire, interni al sistema delle fonti: stabilisce condizioni e limiti del potere regolamentare del Governo ed esige che la legge disciplini almeno una parte della materia;
-- il **principio di legalità** riguarda l'azione amministrativa in generale e richiede all'amministrazione, il più delle volte, non una meccanica applicazione di una o più disposizioni espresse, ma una valutazione articolata delle norme e dei principi generali riferibili al caso concreto.
-
-## 9. Le fonti secondarie e i regolamenti governativi
-
-### 9.1 Le fonti secondarie: nozione e caratteri
-
-Il sistema delle fonti è retto dal **principio gerarchico**. Le fonti primarie sono **tipiche**: costituiscono un *numerus clausus* definito dalla Costituzione. Le **fonti secondarie** sono invece **atipiche** e in continua trasformazione: si tratta di atti o fatti normativi subordinati alle fonti primarie e privi di forza di legge.
-
-Gli atti che rientrano tra le fonti secondarie hanno una **doppia natura**: sono formalmente (o soggettivamente) amministrativi, perché emanati da organi del potere esecutivo, ma sono sostanzialmente normativi, perché contengono precetti destinati a innovare l'ordinamento giuridico nel rispetto delle fonti primarie. Ne è conferma l'art. 14 d.P.R. n. 1199/1971, che si riferisce ai regolamenti, fonti secondarie per eccellenza, come ad «atti amministrativi generali a contenuto normativo».
-
-Sul piano sostanziale, le fonti secondarie presentano quindi tre requisiti, che servono anche a distinguerle dagli atti amministrativi generali (§ 14.3):
-
-- la **generalità**, cioè l'indeterminabilità dei destinatari;
-- l'**astrattezza**, cioè l'idoneità a regolare una serie indefinita di casi, con applicazione ripetuta della norma;
-- l'**innovatività**, cioè la capacità di concorrere alla costituzione e all'innovazione dell'ordinamento giuridico.
-
-Quando si parla di regolamenti come fonti si fa riferimento ai **regolamenti esterni**, che producono effetti giuridicamente rilevanti al di fuori dell'organizzazione amministrativa, e non ai regolamenti interni, che rientrano tra le norme interne (§ 17).
-
-### 9.2 Il fondamento della potestà regolamentare
-
-Il fondamento della potestà regolamentare è mutato nel tempo. Nelle monarchie costituzionali il potere regolamentare era espressione di un potere proprio dell'esecutivo, contrapposto a quello legislativo. Con l'avvento dello Stato di diritto, in ossequio al principio di legalità, il fondamento della potestà regolamentare si rinviene nella **legge**, che deve indicare l'organo competente e le materie nelle quali il potere può essere esercitato.
-
-Per qualificare un atto come regolamento occorre quindi verificare, secondo il criterio sostanziale, che esso sia abilitato dalla legge e presenti i requisiti di generalità, astrattezza e innovatività.
-
-La **copertura legislativa** ha un'intensità diversa a seconda del tipo di regolamento (§ 9.5):
-
-- per i regolamenti delegati, la legge deve fissare le norme generali regolatrici della materia, che fungono da criteri direttivi per l'esercizio del potere delegificante;
-- per i regolamenti esecutivi, la legge deve contenere una disciplina sostanziale cui dare esecuzione;
-- per i regolamenti indipendenti, la legge si limita ad ammetterne l'adozione, mentre la disciplina sostanziale della materia è rimessa al regolamento.
-
-Secondo il Consiglio di Stato, il potere regolamentare deve sempre trovare nella legge la propria legittimazione ed è soggetto a regole di stretta **tipicità**, derogabili solo per i regolamenti c.d. liberi (indipendenti). La dottrina maggioritaria pone invece il problema della tipicità in modo più incisivo anche per i regolamenti indipendenti.
-
-Sulle conseguenze della mancanza di una base legislativa del potere regolamentare si contrappongono due tesi:
-
-- secondo alcuni, il regolamento è **illegittimo**, per violazione di legge o per incompetenza, e deve quindi essere impugnato nei termini di decadenza;
-- secondo altri, il regolamento è **nullo** per carenza di potere (difetto assoluto di attribuzione, art. 21-*septies* L. n. 241/1990): si tratta di un vizio insanabile, rilevabile d'ufficio e senza necessità di impugnazione nei termini.
-
-La giurisprudenza si è interrogata, in particolare, sulle conseguenze del regolamento emanato dopo la scadenza del termine fissato dalla legge per l'esercizio della potestà regolamentare. Si esclude che il termine abbia natura perentoria e che la sua scadenza consumi il potere: poiché il legislatore ha ritenuto opportuno affidare alla normazione secondaria il completamento della disciplina, sarebbe contraddittorio che questa restasse lacunosa, e la legge di fatto inapplicata, solo perché l'autorità regolamentare non ha rispettato il termine assegnatole.
-
-### 9.3 I limiti della potestà regolamentare
-
-Come ogni fonte secondaria, i regolamenti incontrano i seguenti limiti:
-
-- non possono derogare né contrastare la Costituzione;
-- non possono derogare né contrastare le leggi ordinarie (art. 4, comma 1, preleggi), salvo che sia la legge stessa ad attribuire loro tale potere, come avviene per i regolamenti di delegificazione;
-- non possono disciplinare le materie coperte da riserva assoluta di legge, e neppure una legge ordinaria può attribuire loro tale potere;
-- non possono contrastare il diritto dell'Unione europea;
-- non possono derogare al principio di irretroattività (art. 11 preleggi), che per la legge ordinaria non ha rango costituzionale, salvo che in materia penale;
-- non possono introdurre sanzioni amministrative, che richiedono una base legislativa (art. 1 L. n. 689/1981), né prevedere fattispecie penali, stante la riserva di legge tendenzialmente assoluta in materia penale (art. 25, comma 2, Cost.);
-- i regolamenti emanati da autorità inferiori non possono contrastare quelli emanati dalle autorità gerarchicamente superiori: i regolamenti ministeriali, ad esempio, non possono dettare norme contrarie a quelli governativi (art. 4, comma 2, preleggi e art. 17, comma 3, L. n. 400/1988).
-
-### 9.4 Il riparto della potestà regolamentare tra Stato e Regioni
-
-Prima della riforma del 2001 la Costituzione si occupava dei regolamenti solo in modo frammentario: l'art. 87 menzionava i regolamenti statali tra gli atti emanati dal Presidente della Repubblica, l'art. 121 i regolamenti regionali e l'art. 128 (ora abrogato) l'autonomia degli enti locali. Erano formulazioni generiche, che lasciavano al legislatore ordinario la scelta di attribuire a questi atti, privi di valore di legge, il carattere di fonti dell'ordinamento.
-
-La L. cost. n. 3/2001 ha dato al potere regolamentare una salda copertura costituzionale e ne ha profondamente modificato l'assetto, ridimensionando quello statale a favore di quello regionale. Il nuovo art. 117, comma 6, Cost. ha introdotto il principio del **parallelismo** tra competenza legislativa e competenza regolamentare: lo Stato è titolare della potestà regolamentare esclusivamente nelle materie di sua legislazione esclusiva, salva la possibilità di delegarla alle Regioni; in ogni altra materia la potestà regolamentare spetta alle Regioni. Ne è derivata una significativa riduzione dell'ambito dei regolamenti governativi e ministeriali. La disposizione ha trovato attuazione, per la potestà normativa degli enti locali, nella L. 5 giugno 2003, n. 131 (c.d. legge La Loggia).
-
-Nelle materie di potestà legislativa regionale lo Stato non può dunque adottare regolamenti. Nelle materie residuali non ha infatti alcun potere di intervento; in quelle concorrenti (art. 117, comma 3, Cost.) la sua azione è limitata alla determinazione dei principi fondamentali, che possono essere posti solo con legge e non con regolamento. La *ratio* è quella di adeguare i metodi della legislazione alle esigenze dell'autonomia e del decentramento.
-
-Fa eccezione l'attuazione degli obblighi europei. L'Adunanza generale del Consiglio di Stato, con un parere del 2002, ha ritenuto che il Governo possa emanare regolamenti anche nelle materie di competenza regionale per recepire direttive che le Regioni non abbiano tempestivamente trasposto, purché la norma statale contenga la c.d. **clausola di cedevolezza**. Il Consiglio di Stato ha fondato questa conclusione sull'art. 117, comma 5, Cost., che consente l'intervento sostitutivo dello Stato per rimediare al mancato esercizio, da parte delle Regioni, del potere-dovere di attuare il diritto europeo. La regola è oggi recepita dall'art. 41 L. n. 234/2012: le norme statali così adottate si applicano solo nelle Regioni che non hanno ancora provveduto e perdono efficacia con l'entrata in vigore della normativa regionale di attuazione.
-
-Il baricentro del potere normativo si è così spostato verso le Regioni e le Province autonome, titolari del monopolio della potestà regolamentare nelle materie di loro competenza (§ 11.3).
-
-### 9.5 Le tipologie (art. 17 L. n. 400/1988)
-
-La L. 23 agosto 1988, n. 400 ha introdotto una nuova classificazione dei regolamenti dell'esecutivo, che ha sostituito quella della L. 31 gennaio 1926, n. 100. L'art. 17, comma 1, prevede che i regolamenti governativi siano emanati con decreto del Presidente della Repubblica, previa deliberazione del Consiglio dei ministri, sentito il parere del Consiglio di Stato. Le tipologie sono le seguenti.
-
-1. I **regolamenti esecutivi** di leggi, decreti legislativi e regolamenti europei (lett. *a*) sono necessari per curare l'esecuzione della fonte che presuppongono e alla quale si ricollegano: pongono le norme di dettaglio per la sua applicazione concreta (ulteriori specificazioni della fattispecie, modalità procedurali, termini e adempimenti). I regolamenti che danno esecuzione a regolamenti europei hanno carattere esecutivo; quelli che recepiscono direttive rientrano invece tra i regolamenti di attuazione e integrazione.
-2. I **regolamenti di attuazione e integrazione** di leggi e decreti legislativi recanti norme di principio (lett. *b*) completano la disciplina posta dalla fonte primaria e hanno forza innovativa: con essi la legge ha superato la discussa limitazione del potere regolamentare alla sola normazione di dettaglio. Sono esclusi nelle materie riservate alla competenza regionale e, per principio costituzionale, nelle materie coperte da riserva assoluta di legge.
-3. I **regolamenti indipendenti** (lett. *c*) intervengono nelle materie non disciplinate da leggi o atti aventi forza di legge, purché non riservate alla legge, né in via assoluta né in via relativa. La previsione costituisce un'autorizzazione generale al Governo, la cui compatibilità con il principio di legalità è discussa: ci si chiede se basti una mera attribuzione di potestà normativa nelle materie non legificate o se occorrano anche indicazioni sostanziali sull'oggetto e sul modo della disciplina. Una parte della dottrina, intendendo il principio di legalità in senso rigoroso, ha ritenuto che ogni manifestazione del potere normativo richieda un'autorizzazione legislativa espressa che ne definisca anche i contenuti. Si è inoltre osservato che la categoria avrebbe scarsa utilità pratica, essendo difficilmente configurabili materie non ancora regolate dalla legge.
-4. I **regolamenti di organizzazione** (lett. *d*) disciplinano l'organizzazione e il funzionamento delle amministrazioni pubbliche secondo le disposizioni dettate dalla legge. Prima della Costituzione erano annoverati tra i regolamenti indipendenti; poiché l'art. 97 Cost. ha posto una riserva di legge relativa in materia di organizzazione dei pubblici uffici, hanno assunto carattere esecutivo e di attuazione.
-5. I **regolamenti delegati** (o autorizzati, o di delegificazione), previsti dall'art. 17, comma 2, realizzano la **delegificazione**: sono atti normativi secondari ai quali la legge attribuisce il potere di disciplinare *ex novo* materie già regolate da fonti primarie. Ne sono condizioni:
-   - la materia non deve essere coperta da riserva assoluta di legge;
-   - la legge di autorizzazione deve determinare le norme generali regolatrici della materia, che devono preesistere all'esercizio del potere regolamentare;
-   - la stessa legge deve disporre l'abrogazione delle norme vigenti, con effetto dall'entrata in vigore del regolamento. L'effetto abrogativo è quindi riconducibile alla legge di autorizzazione, ma è sospensivamente condizionato all'entrata in vigore del regolamento.
-
-   Sono emanati con d.P.R., previa deliberazione del Consiglio dei ministri, sentiti il Consiglio di Stato e le Commissioni parlamentari competenti.
-
-I regolamenti ministeriali e interministeriali (art. 17, comma 3) costituiscono una categoria distinta da queste cinque tipologie.
-
-### 9.6 I regolamenti ministeriali e interministeriali
-
-I **regolamenti ministeriali e interministeriali** sono previsti dall'art. 17, comma 3, L. n. 400/1988 nelle materie di competenza di uno o più ministri. Possono essere emanati solo quando la legge espressamente conferisca tale potere e sono gerarchicamente subordinati ai regolamenti governativi, con i quali non possono porsi in contrasto. Devono essere comunicati al Presidente del Consiglio dei ministri prima della loro emanazione.
-
-### 9.7 Il procedimento di adozione
-
-Sotto il profilo formale, ai sensi dell'art. 17, comma 4, L. n. 400/1988, sia i regolamenti governativi sia quelli ministeriali e interministeriali:
-
-- sono adottati previo parere del Consiglio di Stato;
-- sono sottoposti al visto e alla registrazione della Corte dei conti;
-- sono pubblicati nella Gazzetta Ufficiale.
-
-### 9.8 Regolamenti previsti da leggi speciali
-
-L'art. 17 L. n. 400/1988 non esaurisce la tipologia dei regolamenti governativi: numerose leggi speciali prevedono fattispecie che derogano alla disciplina generale.
-
-Durante l'emergenza Covid-19 si è fatto ampio ricorso ai decreti del Presidente del Consiglio dei ministri (d.P.C.M.) previsti dai decreti-legge emergenziali, che la Corte costituzionale ha qualificato come atti amministrativi e non come regolamenti.
-
-### 9.9 Il regime giuridico e il sindacato della Corte costituzionale
-
-Data la loro doppia natura (§ 9.1), i regolamenti sono soggetti in parte al regime dei provvedimenti amministrativi.
-
-Secondo l'interpretazione letterale dell'art. 134 Cost., il sindacato di costituzionalità riguarda solo le fonti primarie, cioè le leggi e gli atti aventi forza di legge, con esclusione delle fonti secondarie. La stessa Corte costituzionale nega la propria competenza a giudicare della legittimità dei regolamenti, in quanto giudice delle leggi. I regolamenti restano quindi soggetti al regime degli atti amministrativi: se illegittimi, sono disapplicati dal giudice ordinario o annullati dal giudice amministrativo.
-
-L'art. 134 Cost. non esclude, invece, che i regolamenti, come ogni atto amministrativo, siano sottoposti alla Corte costituzionale nell'ambito di un **conflitto di attribuzione**, in particolare tra Stato e Regioni.
-
-### 9.10 L'impugnazione davanti al giudice amministrativo
-
-L'azione di annullamento deve essere proposta dal titolare di una posizione giuridica qualificata, lesa dal regolamento, entro il termine di decadenza previsto dal codice del processo amministrativo (sessanta giorni, art. 29 c.p.a.).
-
-Il contenuto generale dei regolamenti rende però eccezionale la loro impugnazione diretta e immediata. Si distinguono, a questo fine:
-
-- i **regolamenti di volizione preliminare**, generali e astratti, che non incidono immediatamente sulla sfera giuridica dei destinatari: il pregiudizio deriva solo dal provvedimento applicativo che traduce in concreto la previsione normativa, e il regolamento va quindi impugnato congiuntamente a esso;
-- i **regolamenti di volizione-azione**, regolamenti solo nominalmente, perché hanno contenuto puntuale, privo di generalità e astrattezza: non sono fonti normative e producono effetti immediatamente lesivi nella sfera dei destinatari, e vanno quindi impugnati immediatamente.
-
-Per i regolamenti di volizione preliminare occorre distinguere:
-
-- se si fa valere un vizio proprio del provvedimento attuativo, non derivante dal regolamento, si impugna solo l'atto applicativo;
-- se il provvedimento applicativo mutua il vizio dal regolamento, il ricorrente deve impugnare congiuntamente l'atto applicativo e il regolamento presupposto, per evitare che questo continui a produrre effetti (c.d. **doppia impugnativa**).
-
-Il meccanismo della doppia impugnativa garantisce il rispetto dei principi del processo, tra cui la necessaria titolarità, in capo al ricorrente, di una posizione differenziata rispetto alla generalità dei consociati.
-
-I regolamenti di volizione-azione vanno invece impugnati immediatamente. La mancata impugnazione nel termine di decadenza preclude anche l'impugnazione degli atti applicativi per vizi derivanti dal regolamento; restano censurabili solo i loro vizi propri.
-
-Nei **regolamenti misti**, che contengono sia prescrizioni di carattere programmatico sia disposizioni immediatamente lesive, il regime di impugnazione varia a seconda della natura delle disposizioni contestate.
-
-L'impugnazione dei regolamenti pone un problema in ordine ai **controinteressati**. La giurisprudenza amministrativa ne ha elaborato una nozione in senso stretto, fondata su due requisiti:
-
-- uno **sostanziale**: la titolarità di una posizione giuridica di vantaggio derivante dall'atto impugnato;
-- uno **formale**: l'indicazione nominativa del soggetto nell'atto impugnato o, comunque, la sua agevole individuabilità sulla base dello stesso.
-
-La giurisprudenza maggioritaria, muovendo dalla mancanza del requisito sostanziale, ritiene di regola non configurabili controinteressati nell'impugnazione di un regolamento: data la natura normativa dell'atto, mancano soggetti che ne traggano un beneficio diretto. Ciò non esclude, tuttavia, la presenza di controinteressati quando la loro individuazione sia agevole ed esigibile secondo l'ordinaria diligenza.
-
-### 9.11 Il giudicato di annullamento e la sorte degli atti applicativi
-
-Il Consiglio di Stato ha più volte affermato che la sentenza di annullamento di un regolamento produce effetti *erga omnes* ed *ex tunc*, in deroga al principio generale secondo cui il giudicato fa stato solo tra le parti, i loro eredi e aventi causa (art. 2909 c.c.).
-
-Il superamento dei limiti soggettivi del giudicato si giustifica con esigenze di certezza del diritto: la natura unitaria del regolamento impedisce che esso continui a trovare applicazione nei confronti di alcuni dopo essere stato dichiarato illegittimo. L'efficacia *erga omnes* si fonda inoltre sull'indeterminabilità dei destinatari e sull'indivisibilità del contenuto del regolamento, che non può essere frazionato in relazione ai singoli destinatari.
-
-Quanto alla sorte dei **provvedimenti attuativi**:
-
-- in caso di doppia impugnativa, l'annullamento del regolamento travolge anche l'atto applicativo impugnato insieme a esso. Si parla di **invalidità derivata**: l'annullamento dell'atto presupposto si ripercuote sull'atto successivo che ne mutua il vizio;
-- è invece controversa la sorte degli atti applicativi adottati *medio tempore* e non impugnati tempestivamente. Secondo un primo orientamento, l'annullamento del regolamento ha **effetto caducante** e travolge automaticamente anche questi atti. Secondo l'orientamento prevalente, l'annullamento ha efficacia meramente **viziante**: gli atti applicativi non impugnati restano efficaci, così come la dichiarazione di illegittimità costituzionale, pur operando *ex tunc*, non tocca i rapporti esauriti.
-
-### 9.12 La disapplicazione
-
-Davanti al giudice ordinario il regolamento illegittimo può essere **disapplicato** ai sensi dell'art. 5 della legge sul contenzioso amministrativo (§ 7.3).
-
-Anche il giudice amministrativo può disapplicare una norma regolamentare, in almeno due ipotesi:
-
-- quando il provvedimento impugnato viola un regolamento che, a sua volta, è difforme dalla legge: il regolamento illegittimo non può fungere da parametro di legittimità del provvedimento;
-- quando il provvedimento impugnato è conforme a un regolamento che però contrasta con la legge: il giudice disapplica il regolamento e valuta il provvedimento direttamente alla stregua della legge.
-
-Il controllo sulla legittimità dei regolamenti è quindi affidato al giudice comune nel caso concreto, come per gli atti generali, ma con lo strumento aggiuntivo della disapplicazione (§ 14.3).
-
-## 10. Testi unici e codici
-
-### 10.1 L'inflazione legislativa e il riordino normativo
-
-La produzione normativa ha assunto una dimensione patologica. L'**inflazione legislativa** e il disordine normativo sono dovuti anzitutto al cattivo funzionamento del Parlamento, riconducibile a fattori legati alla forma di governo. Lo *stock* di leggi amministrative si presenta come un insieme frastagliato, stratificato nel tempo e poco stabile.
-
-A partire dagli anni Novanta del secolo scorso è stato avviato un **riordino della legislazione**, almeno nelle materie più rilevanti. Si è cercato anzi di istituzionalizzare questa attività, prevedendo la presentazione al Parlamento, a cadenza annuale, di un disegno di legge per la semplificazione e il riassetto normativo, originariamente previsto dall'art. 20 L. n. 59/1997. Oggi la materia è disciplinata dalla L. 10 novembre 2025, n. 167, che ha abrogato l'art. 20 e ha istituito la **legge annuale di semplificazione normativa**: il Governo presenta alle Camere entro il 30 giugno di ogni anno un disegno di legge per la semplificazione, il riordino e il riassetto della normativa vigente in determinate materie, anche mediante deleghe legislative.
-
-### 10.2 I testi unici
-
-Lo strumento di riordino più tradizionale è costituito dai **testi unici**, che accorpano e razionalizzano in un unico corpo normativo le disposizioni vigenti relative a una determinata materia. Si distinguono di solito in:
-
-- **testi unici innovativi**, emanati sulla base di un'autorizzazione legislativa che stabilisce i criteri del riordino e che consente quindi di modificare la disciplina vigente;
-- **testi unici compilativi**, che hanno la funzione di riunire in un unico testo le disposizioni vigenti, per renderne più semplice il reperimento, senza alcuna forza innovativa.
-
-I testi unici compilativi sono oggi disciplinati dall'art. 17-*bis* L. n. 400/1988, che li configura come strumento di semplificazione legislativa. Il Governo vi raccoglie le disposizioni aventi forza di legge relative a materie e settori omogenei, attenendosi ai seguenti criteri:
-
-- puntuale individuazione del testo vigente delle norme;
-- ricognizione delle norme abrogate, anche implicitamente, da disposizioni successive;
-- coordinamento formale del testo delle disposizioni vigenti, così da garantire la coerenza logica e sistematica della normativa;
-- ricognizione delle disposizioni non inserite nel testo unico che restano comunque in vigore.
-
-Lo schema di testo unico è deliberato dal Consiglio dei ministri, sentito il Consiglio di Stato, ed è emanato con d.P.R. previa ulteriore deliberazione del Consiglio dei ministri.
-
-### 10.3 I codici
-
-Un altro strumento è il **codice**, previsto ora come modalità ordinaria di riassetto. Il codice si differenzia dal testo unico perché è concepito non solo per coordinare i testi normativi, ma anche per innovare in modo più esteso la disciplina, di solito sulla base di una legge di delega.
-
-Sono stati adottati codici in numerose materie: ad esempio il codice dei contratti pubblici (oggi d.lgs. n. 36/2023), il codice della protezione civile (d.lgs. n. 1/2018), il codice in materia di protezione dei dati personali (d.lgs. n. 196/2003), il codice dei beni culturali e del paesaggio (d.lgs. n. 42/2004) e il codice dell'amministrazione digitale (d.lgs. n. 82/2005).
-
-## 11. Le fonti regionali
-
-La Costituzione prevede tre fonti normative regionali: gli statuti, le leggi e i regolamenti.
-
-### 11.1 Gli statuti
-
-Lo **statuto** della Regione ordinaria determina, in armonia con la Costituzione, la forma di governo e i principi fondamentali di organizzazione e funzionamento (art. 123 Cost.). È approvato con un procedimento aggravato: legge regionale approvata dal Consiglio regionale a maggioranza assoluta, con due deliberazioni successive adottate a intervallo non minore di due mesi.
-
-Ai sensi dell'art. 123 Cost., il Governo può promuovere la questione di legittimità costituzionale dello statuto entro trenta giorni dalla pubblicazione; lo statuto è inoltre sottoposto a *referendum* popolare se, entro tre mesi dalla pubblicazione, ne fa richiesta un cinquantesimo degli elettori della Regione o un quinto dei componenti del Consiglio regionale.
-
-Lo statuto delle Regioni a statuto speciale è invece adottato con legge costituzionale (art. 116 Cost.).
-
-### 11.2 Le leggi regionali
-
-Le **leggi regionali** sono approvate dal Consiglio regionale e promulgate dal Presidente della Regione nelle materie attribuite dall'art. 117 Cost. alla competenza regionale, concorrente o residuale.
-
-La giurisprudenza costituzionale ha peraltro ritenuto che, entro certi limiti, lo Stato possa legiferare anche nelle materie di competenza regionale, per due ragioni:
-
-- alcune materie di competenza legislativa esclusiva statale hanno natura **trasversale** e consentono quindi alla legge statale di introdurre disposizioni che le Regioni non possono derogare;
-- in base al principio di **sussidiarietà verticale**, quando una funzione amministrativa richiede di essere esercitata in modo unitario a livello statale, anche la relativa funzione legislativa viene, per così dire, **attratta** nella competenza statale (c.d. chiamata in sussidiarietà).
-
-Sono tipicamente considerate materie trasversali la tutela della concorrenza, la determinazione dei livelli essenziali delle prestazioni concernenti i diritti civili e sociali e la tutela dell'ambiente (art. 117, comma 2, lett. *e*, *m* e *s*, Cost.). La chiamata in sussidiarietà è stata elaborata dalla Corte costituzionale nel 2003, che l'ha subordinata, tra l'altro, al rispetto del principio di leale collaborazione, in particolare attraverso il raggiungimento di un'intesa con le Regioni interessate.
-
-### 11.3 I regolamenti regionali
-
-I **regolamenti regionali** possono essere emanati, secondo il principio del parallelismo tra funzione legislativa e funzione regolamentare, nelle materie di competenza legislativa concorrente e residuale delle Regioni, oltre che nelle materie di competenza esclusiva statale in caso di delega da parte dello Stato (art. 117, comma 6, Cost.).
-
-Nelle materie di competenza residuale le Regioni dispongono di spazi di normazione particolarmente ampi. Nelle materie di competenza concorrente, invece, dopo i principi fondamentali fissati dallo Stato, i tratti essenziali della disciplina devono essere dettati dal legislatore regionale: tra la legge statale di principio e il regolamento regionale deve sempre interporsi una normativa regionale di rango primario.
-
-Se lo Stato non ha ancora fissato i principi fondamentali, la Regione può comunque legiferare, ricavandoli dalla legislazione statale vigente. Ritenere il contrario significherebbe consentire che l'inerzia dello Stato paralizzi *sine die* la potestà legislativa regionale, in contrasto con l'equiordinazione tra Stato e Regioni e con un orientamento che la Corte costituzionale aveva già affermato prima della riforma del Titolo V.
-
-Dopo la L. cost. n. 1/1999, che ha modificato l'art. 121 Cost., la Costituzione non riserva più la potestà regolamentare al Consiglio regionale: l'organo competente è individuato dallo statuto di ciascuna Regione, che spesso la attribuisce alla Giunta.
-
-## 12. Le fonti degli enti locali
-
-Le fonti normative di Comuni, Province e Città metropolitane sono essenzialmente gli statuti e i regolamenti.
-
-### 12.1 Gli statuti
-
-Lo **statuto** ha per oggetto l'organizzazione dell'ente e le linee fondamentali della sua attività. L'autonomia statutaria degli enti locali trova fondamento, a livello costituzionale, nel principio autonomistico (art. 5 Cost.) e nell'art. 114, comma 2, Cost., secondo cui Comuni, Province, Città metropolitane e Regioni sono enti autonomi con propri statuti, poteri e funzioni secondo i principi fissati dalla Costituzione; a livello di legge ordinaria, nell'art. 6 TUEL (e nell'art. 4 L. n. 131/2003).
-
-Sulla collocazione degli statuti nel sistema delle fonti si confrontano tre tesi:
-
-- secondo la tesi prevalente, sono **fonti secondarie**, pur dotate di un grado di autonomia maggiore rispetto alle altre fonti secondarie;
-- secondo altri autori, considerata l'ampiezza della sfera di autonomia statutaria e il suo preciso fondamento costituzionale, sono **fonti subprimarie**: si collocano al di sotto delle leggi statali che ne fissano i principi, ma prevalgono sui regolamenti dell'ente. Tra legge e statuto non vi sarebbe allora un rapporto di gerarchia, ma di riparto di competenze, sia pure verticale, analogo a quello tra legge statale di principio e legge regionale nelle materie concorrenti (art. 117, comma 3, Cost.);
-- secondo un'altra parte della dottrina, che valorizza il tenore letterale dell'art. 114, comma 2, Cost., il quale estende espressamente a tutti gli enti locali l'autonomia statutaria costituzionalmente garantita, gli statuti sono a tutti gli effetti **fonti primarie**.
-
-Quanto al contenuto, l'art. 6, comma 2, TUEL stabilisce che lo statuto, nell'ambito dei principi fissati dal testo unico, detta le norme fondamentali dell'organizzazione dell'ente e, in particolare, specifica le attribuzioni degli organi, le forme di garanzia e di partecipazione delle minoranze e i modi di esercizio della rappresentanza legale dell'ente; stabilisce inoltre i criteri generali in materia di organizzazione, le forme di collaborazione tra Comuni e Province, della partecipazione popolare, del decentramento e dell'accesso dei cittadini alle informazioni e ai procedimenti amministrativi, nonché lo stemma e il gonfalone. Due problemi si pongono al riguardo:
-
-- se l'elenco sia tassativo: dall'uso della locuzione «in particolare» se ne desume la natura esemplificativa;
-- se tutte le materie elencate debbano necessariamente essere disciplinate dallo statuto.
-
-Lo statuto è approvato dal Consiglio con il voto favorevole dei due terzi dei consiglieri assegnati; se tale maggioranza non è raggiunta, la votazione è ripetuta in successive sedute ed è sufficiente la maggioranza assoluta in due votazioni (art. 6, comma 4, TUEL).
-
-Quanto alla tutela giurisdizionale, lo statuto è per sua natura inidoneo a ledere in via diretta e immediata la sfera giuridica dei singoli. Chi intende contestarlo deve quindi ricorrere alla doppia impugnativa, impugnando insieme lo statuto e il provvedimento che ne fa applicazione (§ 9.10).
-
-### 12.2 I regolamenti
-
-I **regolamenti** degli enti locali sono richiamati dall'art. 117, comma 6, Cost., secondo cui gli enti locali hanno potestà regolamentare in ordine alla disciplina dell'organizzazione e dello svolgimento delle funzioni loro attribuite, e sono disciplinati dall'art. 7 del testo unico delle leggi sull'ordinamento degli enti locali (TUEL, d.lgs. n. 267/2000).
-
-I regolamenti comunali, approvati di regola dal Consiglio comunale, sono una fonte di utilizzo assai frequente e intervengono in materie importanti come l'urbanistica, l'edilizia, il traffico e il commercio.
-
-Fa eccezione il regolamento sull'ordinamento degli uffici e dei servizi, adottato dalla Giunta nel rispetto dei criteri generali stabiliti dal Consiglio (art. 48, comma 3, TUEL).
-
-## 13. Le autorità amministrative indipendenti e le linee guida ANAC
-
-### 13.1 I poteri normativi delle autorità indipendenti
-
-Le **autorità amministrative indipendenti** svolgono un ruolo di vigilanza e regolazione di particolari settori economici e sono titolari di poteri di auto-organizzazione e normativi assai estesi.
-
-Poiché le leggi istitutive attribuiscono spesso a queste autorità poteri normativi poco delimitati, la giurisprudenza amministrativa ritiene che il deficit di legalità sostanziale sia compensato da un rafforzamento della **legalità procedurale**. Gli atti di regolazione delle autorità indipendenti, organismi di natura tecnica e non politica, sono quindi soggetti a precise garanzie:
-
-- l'obbligo di sottoporre le delibere di regolazione a una preventiva **consultazione** degli interessati, forma necessaria, strutturale e trasparente di partecipazione al processo decisionale;
-- l'obbligo di motivazione, anche per gli atti regolatori generali;
-- l'utilizzo degli strumenti di qualità della regolazione, come l'AIR e la VIR (§ 19.2);
-- adeguate forme di pubblicità.
-
-### 13.2 Le linee guida nel codice dei contratti pubblici del 2016
-
-Il codice dei contratti pubblici del 2016 (d.lgs. n. 50/2016) aveva ridisegnato il sistema delle fonti del settore, abbandonando la tradizionale dicotomia legge-regolamento e prevedendo una pluralità eterogenea di atti attuativi, denominati **linee guida**. L'obiettivo era un testo normativo unico, tendenzialmente completo, la cui attuazione di dettaglio fosse affidata a strumenti più elastici e flessibili del precedente regolamento di esecuzione (d.P.R. n. 207/2010), ritenuto inadatto alle esigenze di rapido adeguamento proprie del settore. La legge delega (art. 1, comma 1, lett. *t*, L. n. 11/2016) e il codice (art. 213, comma 2) attribuivano all'ANAC l'adozione di linee guida, bandi-tipo, contratti-tipo e altri strumenti di regolazione flessibile, anche vincolanti.
-
-Si distinguevano tre tipologie di atti attuativi:
-
-- le linee guida adottate con decreto del Ministro delle infrastrutture e dei trasporti, su proposta dell'ANAC;
-- le linee guida adottate con delibera dell'ANAC, vincolanti *erga omnes*;
-- le linee guida adottate con delibera dell'ANAC, non vincolanti.
-
-Poiché la legge taceva sulla loro natura giuridica, il Consiglio di Stato, in sede consultiva, ne ha ricostruito la collocazione nel sistema delle fonti.
-
-Le **linee guida ministeriali** hanno efficacia innovativa dell'ordinamento e contengono disposizioni generali e astratte. Indipendentemente dal *nomen iuris*, sono quindi **regolamenti ministeriali** ai sensi dell'art. 17, comma 3, L. n. 400/1988, con le relative conseguenze in ordine:
-
-- alla forza e al valore dell'atto;
-- alla forma e al procedimento di adozione previsti dai commi 3 e 4 dell'art. 17 (§ 9.6 e § 9.7);
-- ai limiti derivanti dalla potestà regolamentare costituzionalmente riconosciuta alle Regioni (§ 9.4);
-- al rafforzamento del procedimento disposto dalla legge delega.
-
-Le **linee guida vincolanti dell'ANAC** rientrano invece tra gli atti di regolazione delle autorità indipendenti: non sono regolamenti in senso proprio, ma atti amministrativi generali di regolazione. Questa qualificazione:
-
-- ne consente l'impugnazione davanti al giudice amministrativo;
-- non pregiudica, ma conferma, la loro efficacia vincolante *erga omnes* prevista dalla delega;
-- assicura anche a questi atti le garanzie di legalità procedurale proprie delle autorità indipendenti (§ 13.1); il Consiglio di Stato ha inoltre raccomandato di far confluire le linee guida relative alla stessa materia in testi unici integrati.
-
-La dottrina ha criticato questa ricostruzione, sostenendo che anche le linee guida vincolanti dell'ANAC avrebbero natura regolamentare, per le seguenti ragioni:
-
-- il criterio nominalistico, cioè la denominazione non regolamentare dell'atto, è irrilevante;
-- deve ritenersi superata la concezione «governativa» dei regolamenti: regolamenti di autorità diverse dal Governo sono ammissibili se sorretti da un'adeguata base legale;
-- la Costituzione prevede un sistema aperto delle fonti regolamentari, che lascia al legislatore la scelta di denominazione, procedure e autorità competenti;
-- il carattere flessibile delle linee guida non ne esclude la vincolatività quando, anziché limitarsi a fissare obiettivi, dettano precetti cogenti;
-- le linee guida vincolanti presentano i caratteri della generalità, dell'astrattezza e dell'innovatività.
-
-### 13.3 Il superamento del modello
-
-Il sistema delle linee guida è stato superato. Già nel 2019 il legislatore aveva previsto il ritorno a un regolamento unico di esecuzione (art. 216, comma 27-*octies*, d.lgs. n. 50/2016). Il nuovo codice dei contratti pubblici (d.lgs. n. 36/2023) ha poi abbandonato il modello, adottando un codice c.d. autoesecutivo, la cui disciplina di dettaglio è contenuta in allegati al codice stesso; all'ANAC resta il potere di adottare bandi-tipo, capitolati-tipo, contratti-tipo e altri atti amministrativi generali (art. 222, comma 2, d.lgs. n. 36/2023; § 14.4).
-
-## 14. Gli atti amministrativi generali
-
-### 14.1 Nozione
-
-Di regola i provvedimenti amministrativi hanno un contenuto concreto e si rivolgono a uno o più destinatari determinati: fissano il modo di essere di un rapporto giuridico tra p.a. e privato in relazione a una specifica situazione di fatto.
-
-Di frequente, tuttavia, la p.a. ha il potere di emanare **atti amministrativi generali**. Essi sono propedeutici all'emanazione di provvedimenti puntuali o trovano svolgimento in un'attività di organizzazione degli uffici pubblici. Si rivolgono in modo indifferenziato a categorie più o meno ampie di destinatari, non necessariamente determinati nel provvedimento. Talora sono suscettibili di applicazione in una serie ripetuta di casi e presentano quindi anche il carattere dell'astrattezza.
-
-La tipologia degli atti amministrativi generali è variegata e le classificazioni proposte in dottrina hanno per lo più valenza descrittiva. Vi si fanno rientrare di solito i piani, i programmi, le direttive e gli atti di indirizzo.
-
-### 14.2 Il regime giuridico
-
-Gli atti amministrativi generali sono soggetti a un regime che deroga in parte a quello dei provvedimenti amministrativi e ricalca quello degli atti normativi. Come i regolamenti:
-
-- non richiedono la motivazione (art. 3, comma 2, L. n. 241/1990);
-- il procedimento per la loro adozione non prevede la partecipazione dei privati (art. 13 L. n. 241/1990);
-- l'attività dell'amministrazione diretta alla loro emanazione è esclusa dal diritto di accesso (art. 24, comma 1, lett. *c*, L. n. 241/1990).
-
-### 14.3 La distinzione dai regolamenti
-
-Stabilire se un atto sia una fonte secondaria o un atto amministrativo generale è spesso problematico e non ammette soluzioni univoche. La questione non è meramente teorica, perché dalla qualificazione dipende la disciplina applicabile: se l'atto è espressione di potestà normativa, è fonte del diritto; se è un provvedimento, resta tale nonostante la generalità dei destinatari.
-
-Per risolvere il problema, dottrina e giurisprudenza hanno fatto ricorso a criteri diversi: talvolta allo spessore politico dell'atto, talaltra a un criterio formale o a un criterio sostanziale. La giurisprudenza ha da tempo affermato l'irrinunciabilità del **criterio sostanziale**, in base al quale la natura dell'atto si accerta guardando al suo contenuto, e cioè alla generalità, astrattezza e innovatività delle prescrizioni che esso contiene.
-
-La **generalità** è l'elemento comune alle fonti secondarie e agli atti amministrativi generali, che si rivolgono entrambi a una pluralità indistinta di destinatari. La differenza sta nella determinabilità di questi ultimi: i destinatari dell'atto normativo non sono determinabili neppure *a posteriori*; quelli dell'atto amministrativo generale, pur non determinati *a priori*, sono agevolmente individuabili in un momento successivo. È il caso del bando di gara o di concorso, i cui destinatari diventano determinati con la presentazione delle domande.
-
-L'**astrattezza** ricorre quando le disposizioni dell'atto sono suscettibili di applicazione indefinitamente ripetuta a fattispecie concrete. Gli atti non normativi, invece, non disciplinano in astratto tipi di rapporti giuridici, ma mirano alla cura concreta di un determinato interesse pubblico.
-
-Sull'**innovatività** si contendono il campo due posizioni. Secondo una prima tesi, avallata dalla giurisprudenza costituzionale, il requisito indica l'attitudine dell'atto a modificare in modo stabile l'ordinamento giuridico. Secondo una diversa ricostruzione, hanno carattere normativo anche gli atti che recano precetti temporanei, cioè che innovano l'ordinamento per un periodo circoscritto.
-
-In sintesi, secondo il Consiglio di Stato:
-
-- gli **atti amministrativi generali** sono espressione di una potestà amministrativa, funzionale alla cura concreta di interessi pubblici, e i loro destinatari, pur non necessariamente determinati nel provvedimento, sono comunque determinabili;
-- i **regolamenti** sono espressione della potestà normativa dell'amministrazione, secondaria rispetto a quella legislativa ma comunque innovativa dell'ordinamento, e recano precetti generali e astratti.
-
-Le principali conseguenze della distinzione sono le seguenti:
-
-- **conoscenza**: alle fonti secondarie si applicano i principi *iura novit curia* e *ignorantia legis non excusat*, che non valgono per gli atti amministrativi generali;
-- **interpretazione**: l'atto normativo si interpreta secondo i criteri dell'art. 12 delle disposizioni preliminari al codice civile; all'atto amministrativo generale si applicano invece, in via estensiva, le regole di interpretazione dei contratti (artt. 1362 ss. c.c.);
-- **vizi dell'atto applicativo**: l'atto contrario a un regolamento è illegittimo per **violazione di legge**, mentre l'inosservanza di un atto amministrativo generale costituisce una figura sintomatica di **eccesso di potere**. L'amministrazione può discostarsi dalle prescrizioni di un atto generale che si è data solo con una motivazione completa e adeguata, in ossequio ai principi di ragionevolezza e di parità di trattamento;
-- **ricorso per cassazione**: la violazione o falsa applicazione di un regolamento da parte del giudice è denunciabile in Cassazione come violazione di norme di diritto (art. 360, comma 1, n. 3, c.p.c.); non così l'erronea interpretazione di un atto generale;
-- **disapplicazione**: secondo la tesi maggioritaria, accolta dalla giurisprudenza più recente, il regolamento illegittimo può essere disapplicato dal giudice amministrativo (§ 9.12) e dalla stessa p.a., mentre l'atto amministrativo generale illegittimo può solo essere impugnato nei termini o annullato in autotutela;
-- **procedimento**: per i regolamenti governativi è previsto uno specifico procedimento di adozione (§ 9.7), la cui violazione ne determina l'illegittimità.
-
-La distinzione aveva rilievo anche in ambito penale. Il delitto di abuso d'ufficio (art. 323 c.p.) richiedeva originariamente la violazione «di norme di legge o di regolamento»; il d.l. n. 76/2020 ha sostituito questo inciso con il riferimento a «specifiche regole di condotta espressamente previste dalla legge o da atti aventi forza di legge», escludendo così i regolamenti. Il reato è stato infine abrogato dalla L. 9 agosto 2024, n. 114.
-
-Sotto altri profili, invece, la L. n. 241/1990 ha uniformato il trattamento di atti normativi e atti generali: per entrambi valgono l'esonero dall'obbligo di motivazione, l'inapplicabilità delle norme sulla partecipazione e l'esclusione dell'accesso (§ 14.2).
-
-### 14.4 Il bando di gara e il bando di concorso: nozione e contenuto
-
-Il **bando di gara** è l'atto iniziale della procedura di scelta del contraente in senso stretto. Il **bando di concorso** è l'atto di avvio del procedimento di selezione del personale delle pubbliche amministrazioni; ha contenuto concreto, perché esaurisce i suoi effetti con il completamento della procedura, che avviene con l'approvazione della graduatoria finale.
-
-Il bando di gara è redatto in conformità ai **bandi-tipo** adottati dall'Autorità nazionale anticorruzione (ANAC), volti a migliorare la qualità dei documenti di gara e a diffondere le buone pratiche (artt. 83, comma 3, e 222, comma 2, d.lgs. n. 36/2023). Le stazioni appaltanti possono discostarsene, motivando espressamente le deroghe nella delibera a contrarre.
-
-Il bando deve contenere tutte le informazioni necessarie, indicare il tipo di procedura scelta e il criterio di aggiudicazione: quello del prezzo più basso o quello dell'offerta economicamente più vantaggiosa, individuata sulla base del miglior rapporto qualità/prezzo (art. 108 d.lgs. n. 36/2023).
-
-Nel definire con il bando l'oggetto del contratto, le regole della procedura e i criteri di valutazione l'amministrazione gode di ampia **discrezionalità**. Questa deve tuttavia essere esercitata secondo ragionevolezza e proporzionalità, così da garantire la *par condicio* tra i concorrenti e non restringere eccessivamente la concorrenza con requisiti irragionevolmente stringenti.
-
-Il bando richiede idonea pubblicità e contiene un **autovincolo**: con esso l'amministrazione pone la *lex specialis* della procedura, cioè le regole del gioco che si obbliga a rispettare, e che condizionano la legittimità degli atti successivi. Le regole non possono essere modificate o disapplicate dopo l'avvio della procedura: l'amministrazione che intenda discostarsene può solo annullare o revocare il bando e indire una nuova procedura. Per la giurisprudenza, i candidati privi dei requisiti previsti dal bando vanno necessariamente esclusi, senza spazio per disapplicazioni o deroghe *in bonam partem*, salvo che sia praticabile un'interpretazione estensiva secondo il principio del *favor participationis*.
-
-### 14.5 La natura del bando e il regime di impugnazione
-
-Secondo l'orientamento tradizionale, i bandi di gara e di concorso non sono atti normativi, ma **atti amministrativi generali** (§ 14.3): si rivolgono a soggetti non determinabili *ex ante*, ma determinabili *ex post*. Sono privi di contenuto normativo perché non innovano l'ordinamento: dettano regole riferite non a una serie indefinita di casi, ma a un singolo e concreto procedimento. Sono quindi soggetti al normale regime di impugnazione degli atti amministrativi.
-
-Si distinguono, in base al grado di lesività:
-
-- le **clausole immediatamente lesive**, da impugnare nel termine di decadenza di trenta giorni dalla pubblicazione del bando (art. 120, comma 5, c.p.a.): sono le clausole che fissano requisiti di partecipazione tali da precludere *ex ante* a determinati soggetti l'esito favorevole della procedura. Vi rientrano i c.d. **bandi-fotografia**, che richiedono requisiti posseduti solo da determinate imprese o persone e hanno quindi carattere immediatamente escludente nei confronti degli altri aspiranti;
-- le **clausole non immediatamente lesive**, come quelle relative alla composizione della commissione o al criterio di valutazione delle offerte (ad esempio quella che dà illegittimamente prevalenza al prezzo rispetto alla qualità tecnica);
-- le **clausole plurivoche**, caratterizzate da un'ambiguità interpretativa che rende incerto il loro grado di lesività.
-
-L'**Adunanza plenaria n. 1/2003** ha confermato l'impostazione tradizionale:
-
-- la disapplicazione, ammessa per gli atti normativi, non può essere estesa ai bandi;
-- vanno respinti sia gli orientamenti che posticipano sempre all'atto applicativo una lesione già prodotta dal bando, imponendo un'impugnazione sempre congiunta, sia quelli che impongono l'immediata impugnazione anche delle clausole non immediatamente lesive.
-
-Per la Plenaria, il criterio per stabilire quando decorre il termine di decadenza è l'**interesse processuale** a ricorrere, da tenere distinto dall'interesse sostanziale. Di regola, i bandi di gara e di concorso e le lettere di invito vanno impugnati insieme agli atti che ne fanno applicazione, perché sono questi a individuare in concreto il soggetto leso e a rendere attuale la lesione. Di fronte a una clausola illegittima, infatti, il partecipante non ha ancora un interesse attuale a ricorrere: non sa ancora se l'illegittimità, astratta e potenziale, si tradurrà in un esito negativo della procedura e quindi in una lesione effettiva della sua posizione.
-
-L'**Adunanza plenaria n. 4/2018** ha ribadito questi principi:
-
-- ha escluso la disapplicabilità delle clausole lesive non impugnate;
-- ha respinto la tendenza a dilatare la nozione di clausola lesiva fino a ricomprendervi tutte le prescrizioni illegittime, in quanto incidenti sul diritto a partecipare a una gara rispettosa delle regole a tutela della concorrenza;
-- ha affermato che l'onere di immediata impugnazione è circoscritto alle **clausole escludenti**, intese però nel senso ampio delineato dalla giurisprudenza successiva al 2003;
-- ha confermato che, anche nel quadro del codice dei contratti pubblici allora vigente, le clausole non escludenti vanno impugnate insieme al provvedimento che rende attuale la lesione, cioè l'aggiudicazione a terzi; il differimento della tutela a questo momento successivo ed eventuale non contrasta con i principi di effettività della tutela, come già affermato nel 2003.
-
-La Plenaria ha inoltre individuato un catalogo di **clausole immediatamente escludenti**:
-
-- clausole che impongono, ai fini della partecipazione, oneri manifestamente incomprensibili o del tutto sproporzionati;
-- regole che rendono la partecipazione incongruamente difficoltosa o addirittura impossibile;
-- disposizioni abnormi o irragionevoli che rendono impossibile il calcolo di convenienza tecnica ed economica ai fini della partecipazione;
-- condizioni negoziali che rendono il rapporto contrattuale eccessivamente oneroso e obiettivamente non conveniente;
-- clausole che impongono obblighi *contra ius*;
-- bandi con gravi carenze nell'indicazione di dati essenziali per la formulazione dell'offerta;
-- atti di gara del tutto privi della prescritta indicazione, nel bando, dei costi della sicurezza non soggetti a ribasso.
-
-Quando il bando è immediatamente impugnabile, si pone il problema se la **presentazione della domanda di partecipazione** sia condizione necessaria per la legittimazione a ricorrere. Già in precedenza l'Adunanza plenaria aveva affermato che, nelle controversie sulle gare d'appalto, è legittimato a ricorrere solo l'operatore economico che abbia partecipato alla procedura. La Plenaria del 2018 ha confermato che la domanda di partecipazione è di regola necessaria, perché dimostra l'interesse concreto e attuale del ricorrente: l'operatore del settore che non l'abbia presentata non è legittimato a contestare le clausole del bando, salvo che queste abbiano nei suoi confronti portata escludente o comunque indebitamente lesiva. In mancanza della domanda, infatti, egli è titolare di una mera *chance* di aggiudicazione, insufficiente a fondare l'interesse a ricorrere.
-
-La questione è stata rimessa alla Corte di giustizia dell'Unione europea, per verificare la compatibilità con il diritto europeo di un orientamento che riserva l'impugnazione degli atti di gara a chi abbia presentato domanda; il giudice remittente aveva sottolineato l'estrema incertezza della giurisprudenza in materia. Con sentenza del 28 novembre 2018, la Corte di giustizia ha ritenuto tale orientamento compatibile con il diritto europeo: la partecipazione alla procedura può validamente costituire condizione per dimostrare l'interesse all'aggiudicazione. In via eccezionale, tuttavia, l'operatore che non abbia presentato domanda può ricorrere se dimostra che le clausole del bando gli rendevano impossibile formulare un'offerta.
-
-### 14.6 Gli atti di pianificazione e programmazione
-
-L'attività di **pianificazione e programmazione** serve a creare raccordi tra i diversi livelli di governo (Stato, Regioni, Comuni) secondo il metodo della c.d. **pianificazione a cascata**, in modo coerente con una strategia complessiva. In materia sanitaria, ad esempio, la programmazione si articola nel piano sanitario nazionale, nei piani sanitari regionali e, infine, negli atti di programmazione delle aziende sanitarie locali (ASL).
-
-Dal punto di vista della teoria della regolazione amministrativa, gli atti di pianificazione introdotti con frequenza nella legislazione economica della seconda metà del secolo scorso sono considerati tra gli strumenti di intervento pubblico più intrusivi della libertà di iniziativa economica privata e, in taluni casi, distorsivi della concorrenza.
-
-### 14.7 Il Piano nazionale di ripresa e resilienza (PNRR)
-
-Il **PNRR** costituisce un tipo a sé. È stato adottato nel 2021 nell'ambito del programma *Next Generation EU* ed è stato presentato dal Governo italiano alla Commissione europea alla fine di aprile 2021.
-
-Dopo la valutazione della Commissione, il Piano è stato approvato dal Consiglio dell'Unione nel luglio 2021.
-
-Il Piano ha due componenti:
-
-- un elenco di progetti, con le tempistiche di realizzazione e gli importi da stanziare per ciascuno;
-- le riforme strutturali da approvare per legge, al fine di creare condizioni favorevoli alla crescita economica.
-
-In attuazione del PNRR è stato introdotto il **Piano integrato di attività e organizzazione (PIAO)** (art. 6 d.l. n. 80/2021), che le amministrazioni con più di cinquanta dipendenti adottano entro il 31 gennaio di ogni anno. Il Piano ha durata triennale ed è aggiornato annualmente; indica gli obiettivi programmatici, le strategie di gestione del personale, gli strumenti per promuovere la trasparenza e la lotta alla corruzione e le misure di semplificazione da attuare, e assorbe i precedenti piani della performance, del fabbisogno di personale e di prevenzione della corruzione e della trasparenza.
-
-### 14.8 Il piano regolatore generale
-
-Il **piano regolatore generale (PRG)** suddivide anzitutto il territorio comunale in **zone omogenee**, indicando per ciascuna le attività insediabili; individua inoltre le aree destinate a edifici e infrastrutture pubbliche o di uso pubblico.
-
-Il PRG si inserisce in un sistema articolato di strumenti di pianificazione ed è condizionato a monte dai piani territoriali regionali, dal piano territoriale di coordinamento provinciale e dai piani paesaggistici.
-
-Il PRG è approvato all'esito di un procedimento aperto alla partecipazione dei privati: il progetto di piano adottato dal Comune è depositato presso la segreteria comunale per trenta giorni consecutivi, durante i quali chiunque può prenderne visione, e nei trenta giorni successivi possono essere presentate osservazioni (art. 9 L. n. 1150/1942).
-
-Secondo l'orientamento consolidato della giurisprudenza, le osservazioni dei privati costituiscono un mero apporto collaborativo: l'amministrazione non è tenuta a confutarle analiticamente, essendo sufficiente che le abbia esaminate e motivate in termini generali.
-
-Poiché la procedura di approvazione richiede tempi lunghi, il piano produce effetti fin dalla sua adozione formale: preclude il rilascio di permessi di costruire in contrasto con le nuove prescrizioni (c.d. **misure di salvaguardia**, oggi previste dall'art. 12, comma 3, d.P.R. n. 380/2001).
-
-### 14.9 La natura giuridica del piano regolatore
-
-La natura giuridica del PRG è controversa: si discute se abbia natura normativa (regolamentare) o di atto amministrativo.
-
-Nella giurisprudenza prevale la tesi intermedia della **natura mista**: i piani regolatori, da un lato, dispongono in via generale e astratta in ordine al governo e all'utilizzazione dell'intero territorio comunale; dall'altro, contengono prescrizioni di concreta definizione, sistemazione e destinazione di singole parti del territorio urbano.
-
-## 15. Le ordinanze contingibili e urgenti
-
-### 15.1 Nozione e funzione
-
-Il termine **ordinanza** non ha una definizione precisa e indica atti di vario tipo, non necessariamente amministrativi. In ambito amministrativo designa gli atti che creano obblighi o divieti o impongono ordini.
-
-Ogni Stato deve disporre di strumenti per far fronte a emergenze imprevedibili. Le **ordinanze contingibili e urgenti** (o di necessità e urgenza) sono la valvola di sfogo di cui ogni Stato di diritto deve necessariamente disporre: servono a fronteggiare emergenze che, per la loro imprevedibilità, non si prestano a essere classificate e disciplinate *ex ante* in modo puntuale dalle fonti primarie.
-
-Si tratta di atti a contenuto atipico, adottabili nei soli casi espressamente previsti dalla legge, espressione di un potere amministrativo *extra ordinem* che attua una sorta di delega normativa «in bianco», per fronteggiare situazioni di urgente necessità quando gli strumenti ordinari previsti dal legislatore si rivelino inadeguati.
-
-Ne sono caratteristiche:
-
-- l'atipicità, l'indeterminatezza e l'elasticità del contenuto;
-- il potere di derogare alle disposizioni di legge, quando ciò sia necessario per fronteggiare la situazione di necessità e urgenza;
-- l'esistenza di una situazione eccezionale, imprevedibile e urgente;
-- la tutela di un interesse generale, che trascende la posizione del singolo soggetto nominativamente individuato;
-- un'adeguata motivazione, riferita alla fattispecie concreta, sui presupposti e sugli elementi costitutivi del provvedimento.
-
-Le ordinanze contingibili e urgenti, che derogano al principio di tipicità degli atti amministrativi, vanno distinte dagli **atti necessitati**: anche questi sono adottabili in situazioni di necessità e urgenza, ma sono atti tipici e nominati, il cui contenuto è integralmente predeterminato dal legislatore.
-
-### 15.2 Le principali ipotesi
-
-Il principio di legalità impone che il potere di ordinanza, specie quando può tradursi nella deroga a fonti primarie, sia espressamente previsto dalla legge. A livello subcostituzionale numerose disposizioni attribuiscono ad autorità amministrative questo potere. Ad esempio:
-
-- il **prefetto**, nel caso di urgenza o per grave necessità pubblica, ha facoltà di adottare i provvedimenti indispensabili per la tutela dell'ordine pubblico e della sicurezza pubblica (art. 2 TULPS, r.d. n. 773/1931);
-- in materia di **protezione civile**, quando si verificano calamità che richiedono interventi immediati con mezzi e poteri straordinari, il Consiglio dei ministri può deliberare lo **stato di emergenza**, fissandone la durata e l'estensione territoriale e disponendo in ordine all'esercizio del potere di ordinanza (artt. 24 e 25 d.lgs. n. 1/2018). Le ordinanze di protezione civile sono adottate in deroga alle disposizioni vigenti, ma nel rispetto dei principi generali dell'ordinamento e delle norme dell'Unione europea;
-- il **sindaco** adotta ordinanze contingibili e urgenti quale rappresentante della comunità locale in caso di emergenze sanitarie o di igiene pubblica (art. 50, comma 5, TUEL) e quale ufficiale del Governo per prevenire ed eliminare gravi pericoli per l'incolumità pubblica e la sicurezza urbana (art. 54, comma 4, TUEL);
-- il **Ministro della salute** adotta ordinanze in materia di igiene e sanità pubblica (art. 32 L. n. 833/1978).
-
-Il Consiglio di Stato, nel 2021, ha ad esempio ritenuto legittima l'ordinanza contingibile e urgente con cui il sindaco, nelle more della conclusione di una procedura di gara, aveva affidato in via transitoria il servizio di gestione dei rifiuti urbani a una nuova società, in sostituzione dell'affidataria.
-
-### 15.3 Presupposti e limiti
-
-Le leggi che attribuiscono questi poteri si limitano di solito a individuare l'autorità competente, a descrivere in termini generali il presupposto che ne legittima l'esercizio e a specificare il fine pubblico da perseguire. L'autorità competente è quindi titolare di un'ampia discrezionalità, che incontra però limiti rigorosi, data la straordinarietà del potere.
-
-Il principale limite sostanziale è il rispetto della Costituzione e, in particolare, del principio di **separazione dei poteri**: la p.a. non può esercitare poteri spettanti ad altri organi costituzionali, come quello legislativo, pur essendo consentita una deroga alla legge provvisoria e limitata nel tempo. La Corte costituzionale, già nel 1956 e nel 1961 con riferimento all'art. 2 TULPS, ha precisato che le ordinanze devono rispettare i principi generali dell'ordinamento giuridico, essere adeguatamente motivate e pubblicate, e non possono intervenire nelle materie coperte da riserva assoluta di legge.
-
-Sono inoltre limiti al potere di ordinanza:
-
-- l'**eccezionalità** e l'**imprevedibilità** della situazione;
-- la **temporaneità** degli effetti;
-- la **residualità**: trattandosi di uno strumento *extra ordinem*, il potere può essere esercitato solo quando l'emergenza non possa essere fronteggiata con gli strumenti ordinari;
-- la **proporzionalità**: secondo la giurisprudenza, l'amministrazione deve conformare il contenuto dell'ordinanza ai canoni di idoneità e congruità del mezzo prescelto rispetto allo scopo, di coerenza tra le circostanze di fatto e il contenuto dell'atto e del minor sacrificio possibile per i destinatari.
-
-### 15.4 Natura e vizi
-
-Le ordinanze contingibili e urgenti hanno di regola **natura non normativa**. Tuttavia, quando la situazione di emergenza tende a protrarsi, esse finiscono inevitabilmente per acquistare il carattere dell'astrattezza e per perdere quello della temporaneità.
-
-Sulle conseguenze della mancanza dei presupposti di necessità e urgenza si confrontano due tesi:
-
-- secondo una prima tesi, si configura una **carenza di potere** in capo all'amministrazione, con conseguente **nullità** del provvedimento;
-- secondo un'altra tesi, si tratta di un cattivo uso del potere, cioè di uno sviamento dalla causa tipica, con conseguente mera **annullabilità** del provvedimento e giurisdizione del giudice amministrativo.
-
-In entrambi i casi, essendo ormai riconosciuta la risarcibilità degli interessi legittimi, il giudice può accordare la tutela risarcitoria per i danni causati dall'esercizio illegittimo del potere di ordinanza.
-
-## 16. Le direttive e gli atti di indirizzo
-
-### 16.1 Nozione
-
-Ciò che caratterizza le **direttive** è il loro contenuto: esso non consiste in prescrizioni puntuali e vincolanti in modo assoluto, ma si limita all'indicazione dei fini e degli obiettivi da raggiungere, dei criteri di massima e dei mezzi per conseguirli.
-
-Le direttive lasciano quindi ai destinatari spazi di valutazione e decisione più o meno estesi, così da consentire di tener conto, in sede applicativa, di tutte le circostanze del caso concreto. I destinatari possono anche discostarsene, in tutto o in parte, quando ciò sia giustificato, esponendone le ragioni nella motivazione.
-
-Si distinguono di solito le direttive nei **rapporti interorganici** e nei **rapporti intersoggettivi**.
-
-### 16.2 Le direttive nei rapporti interorganici
-
-Le direttive interorganiche sono lo strumento con cui l'organo sovraordinato orienta l'attività degli organi sottordinati.
-
-Nei rapporti gerarchici la direttiva può essere talvolta utilizzata in luogo dell'atto più tipico di questa relazione, cioè l'**ordine gerarchico**, che ha contenuto puntuale ed è riferito a una situazione concreta.
-
-Quando invece l'organo sottordinato è titolare di una competenza autonoma, non interamente compresa in quella dell'organo sovraordinato, il rapporto non può qualificarsi come propriamente gerarchico. La direttiva assume allora contorni più tipici e connota un rapporto definito di **direzione**.
-
-Tra gli esempi più rilevanti vi è il rapporto tra ministro e dirigenti generali, fondato sul **principio di distinzione** tra indirizzo politico-amministrativo e attività di gestione (artt. 4 e 14 d.lgs. n. 165/2001):
-
-- al ministro è preclusa ogni competenza gestionale e amministrativa diretta: egli può soltanto formulare direttive generali per l'attività amministrativa e per la gestione;
-- i dirigenti sono titolari dei poteri di gestione e di adozione degli atti e dei provvedimenti, curano l'attuazione delle direttive generali del ministro e, a loro volta, definiscono gli obiettivi che i dirigenti loro sottoposti devono perseguire.
-
-L'art. 14, comma 3, d.lgs. n. 165/2001 stabilisce espressamente che il ministro non può revocare, riformare, riservare o avocare a sé o altrimenti adottare provvedimenti o atti di competenza dei dirigenti.
-
-### 16.3 Le direttive nei rapporti intersoggettivi
-
-Le direttive intersoggettive sono lo strumento con cui il ministro competente o la Regione esercitano il potere di indirizzo nei confronti degli **enti strumentali**, la cui attività deve essere resa coerente con i fini istituzionali del Ministero di settore o della Regione.
-
-## 17. Le norme interne e le circolari
-
-### 17.1 Le norme interne
-
-Le organizzazioni complesse, anche private, si dotano di regole interne volte a disciplinarne il funzionamento e i raccordi tra le varie unità operative: le grandi imprese, ad esempio, approvano regolamenti aziendali, manuali di procedura e altri atti organizzativi.
-
-Le **norme interne** sono gli atti con cui le pubbliche amministrazioni, creando ordinamenti giuridici particolari, disciplinano l'organizzazione e l'azione dei propri organi e uffici. Sono espressione del potere di auto-organizzazione della p.a. e dei principi di buon andamento e imparzialità (art. 97 Cost.).
-
-Il tema si ricollega storicamente alla ricostruzione della p.a. come ordinamento giuridico speciale. In base alla teoria della **pluralità degli ordinamenti giuridici** [Santi Romano], ciò che avviene all'interno di ciascun ordinamento speciale non ha sempre rilevanza nell'ordinamento generale.
-
-A differenza delle fonti secondarie, le norme interne, prive di rilevanza esterna, non richiedono una copertura legislativa: il loro fondamento risiede nei principi appena richiamati. Non sono, quindi, fonti normative.
-
-Le norme interne si distinguono in:
-
-- **regolamenti interni**, che dettano disposizioni sul funzionamento degli uffici;
-- **ordini**, che contengono il comando di agire in un determinato modo;
-- **direttive**, che, a differenza degli ordini, fissano un obiettivo da perseguire da parte dell'autorità sottordinata (§ 16);
-- **istruzioni**, che contengono disposizioni di carattere tecnico impartite dagli uffici superiori a quelli sottordinati;
-- **circolari**, la forma più usuale, ma anche la categoria dai contorni dogmatici più incerti (§ 17.3).
-
-Un esempio è offerto dall'**ordinamento sportivo**, che prevede un'organizzazione pubblicistica facente capo a un ente pubblico, il CONI, e alle federazioni sportive.
-
-### 17.2 La rilevanza esterna delle norme interne
-
-Le norme interne rilevano nell'ordinamento generale in via mediata e indiretta, sotto due profili:
-
-- i destinatari sono tenuti a darvi esecuzione quando adottano atti rilevanti all'esterno;
-- l'atto amministrativo esterno che contrasta con le prescrizioni interne è illegittimo per eccesso di potere, di cui la violazione della norma interna è figura sintomatica.
-
-La vincolatività delle norme interne non è però assoluta. Il dipendente che riceva dal superiore un ordine palesemente illegittimo deve farne rimostranza, indicandone le ragioni; se l'ordine è rinnovato per iscritto, deve eseguirlo, salvo che l'atto sia vietato dalla legge penale (art. 17 d.P.R. n. 3/1957).
-
-Le norme interne, e i comportamenti tenuti sulla base di esse, acquistano peraltro sempre più spesso rilevanza nell'ordinamento generale. L'illecito sportivo, ad esempio, può comportare l'applicazione non solo delle sanzioni previste dalle norme interne dell'ordinamento sportivo, ma anche di quelle previste dall'ordinamento generale.
-
-I rapporti tra ordinamento sportivo e ordinamento statale sono oggi disciplinati dal d.l. n. 220/2003, convertito dalla L. n. 280/2003, che riconosce l'autonomia dell'ordinamento sportivo, salvi i casi di rilevanza per l'ordinamento statale di situazioni giuridiche soggettive connesse con esso. Sul piano penale, la frode in competizioni sportive è punita dalla L. n. 401/1989.
-
-Contribuisce alla rilevanza esterna delle norme interne anche l'**obbligo di pubblicazione**, che le rende conoscibili al di là della cerchia, talvolta ristretta, dei titolari e degli addetti agli uffici. 
-L'obbligo di pubblicazione di direttive, circolari, programmi e istruzioni è oggi previsto dall'art. 12 d.lgs. n. 33/2013 (decreto trasparenza).
-
-### 17.3 Le circolari: nozione e natura
-
-Le **circolari** sono il mezzo principale di comunicazione delle norme interne e la figura più discussa tra esse. Nella vita quotidiana degli uffici sono uno strumento di orientamento e di guida che ha di fatto, per essi, un grado di cogenza talora superiore a quello delle norme giuridiche, anche di rango primario.
-
-Sulla loro natura si confrontano diverse posizioni:
-
-- secondo una tesi [Sandulli], sono un istituto giuridico autonomo: norme interne espressione del potere di auto-organizzazione o di supremazia speciale, fondate sulla pluralità degli ordinamenti;
-- secondo un'altra tesi [Giannini], sono semplici strumenti di comunicazione e non un tipo autonomo di atto;
-- la dottrina oggi prevalente le considera un mezzo attraverso il quale si comunicano contenuti diversi, non necessariamente norme interne: ordini, direttive, interpretazioni di leggi o di altri atti normativi;
-- la giurisprudenza le qualifica come direttive interne, prive di valore provvedimentale e di forza di legge. Non vincolano quindi né i privati né il giudice, che può disapplicarle se contrastano con le fonti primarie.
-
-### 17.4 I tipi di circolari
-
-In base al contenuto si distinguono:
-
-- le **circolari organizzative**, relative al funzionamento degli uffici;
-- le **circolari interpretative**, che mirano a rendere omogenea l'applicazione delle normative da parte delle pubbliche amministrazioni, ma non hanno effetti esterni. Hanno un grado di vincolatività maggiore quando sono emanate nell'ambito di apparati strutturati in modo gerarchico;
-- le **circolari normative**, che orientano l'esercizio del potere discrezionale: non hanno per oggetto l'interpretazione delle norme, ma gli spazi di valutazione che la legge rimette all'autorità amministrativa. Vincolano gli uffici sottordinati, salvo un discostamento motivato, rilevano solo nell'attività discrezionale e non sono comunque fonti del diritto;
-- le **circolari informative** e **di cortesia**, che diffondono notizie, informazioni e messaggi di varia natura e non hanno rilevanza giuridica.
-
-Un caso a parte sono le **circolari-regolamento** (o «false circolari»), che hanno la forma della circolare ma la sostanza del regolamento. Se non rispettano i requisiti della L. n. 400/1988 (§ 9.7), vanno trattate come regolamenti nulli o illegittimi.
-
-In base ai destinatari, le circolari sono di regola **interorganiche**, cioè rivolte a uffici dello stesso apparato. Per quelle **intersoggettive**, rivolte a soggetti esterni, la tesi prevalente ne esclude la vincolatività, mentre una tesi più elastica valuta caso per caso il rapporto tra l'autorità emanante e i destinatari.
-
-### 17.5 L'efficacia esterna e la tutela giurisdizionale
-
-Le circolari hanno un'efficacia esterna solo mediata: raggiungono i privati attraverso l'atto che le applica. L'atto conforme alla circolare fa presumere il corretto esercizio del potere; l'atto difforme è invece indice di eccesso di potere. In entrambi i casi la presunzione può essere superata dalla prova contraria.
-
-Quanto alla tutela giurisdizionale:
-
-- se sono in gioco **diritti soggettivi**, decide il giudice ordinario, che conosce della circolare in via incidentale;
-- se sono in gioco **interessi legittimi**, la circolare non è autonomamente impugnabile, perché fino all'adozione dell'atto applicativo manca un interesse attuale a ricorrere.
-
-Adottato l'atto applicativo, secondo una tesi va impugnato solo quest'ultimo, lasciando al TAR competente per territorio il compito di disapplicare la circolare. La tesi prevalente in giurisprudenza ammette invece l'impugnazione congiunta dell'atto applicativo e della circolare, sul modello della doppia impugnativa dei regolamenti (§ 9.10). In tal caso la competenza resta determinata dall'atto generale presupposto (art. 13, comma 4-*bis*, c.p.a.) e spetta quindi al TAR Lazio per le circolari ministeriali di portata nazionale.
-
-Per le circolari-regolamento valgono le regole dei regolamenti: quelle immediatamente lesive vanno impugnate subito; quelle di volizione preliminare vanno impugnate insieme all'atto applicativo, oppure si impugna solo l'atto chiedendo la disapplicazione della circolare. In generale, la circolare è direttamente impugnabile quando detta prescrizioni immediatamente lesive per i privati.
-
-## 18. La *soft law*
-
-La ***soft law*** è l'insieme di strumenti, spesso informali, volti a influenzare i comportamenti delle autorità amministrative e dei soggetti amministrati.
-
-La *soft law* mette in discussione il **principio di tipicità** delle fonti e degli atti amministrativi a valenza regolatoria, che costituisce un'esplicazione del principio di legalità, nonché la stessa nozione di vincolatività.
-
-## 19. La *better regulation*
-
-### 19.1 Obiettivi
-
-Molti Stati si sono dotati di strumenti volti a promuovere la qualità della regolazione (***better regulation***), che perseguono una pluralità di obiettivi:
-
-- contenere l'iperregolazione;
-- ridurre gli oneri che gravano sulle pubbliche amministrazioni e sui privati per adeguarsi alle nuove normative;
-- evitare che un'eccessiva quantità di regole comprometta la competitività del sistema economico.
-
-### 19.2 L'analisi di impatto della regolazione (AIR)
-
-L'**analisi di impatto della regolazione (AIR)** obbliga le pubbliche amministrazioni, prima di approvare un atto di regolazione, a individuare e confrontare le soluzioni alternative possibili, compresa quella di non intervenire, valutandone gli effetti sui destinatari.
-
-L'AIR è disciplinata in via generale dall'art. 14 L. n. 246/2005, che prevede anche la verifica dell'impatto della regolazione (VIR), cioè la valutazione *ex post* degli effetti prodotti dagli atti normativi adottati.
-
-### 19.3 Il *nudge*
-
-In epoca recente sono stati sperimentati in vari Paesi modelli innovativi di regolazione, come il ***nudge*** («spinta gentile») [Thaler, Sunstein].
-
-Lo Stato, anziché obbligare i privati a tenere determinati comportamenti, eventualmente con la minaccia di sanzioni, individua l'opzione che ritiene preferibile nell'interesse reale degli stessi privati, senza però eliminarne la libertà di scelta. L'opzione proposta dai pubblici poteri si applica, per così dire, **per *default***, cioè in mancanza di una diversa ed esplicita manifestazione di volontà dell'interessato. Lo Stato potrebbe, ad esempio, prevedere come regola generale una trattenuta sui salari per finanziare prestazioni previdenziali o sanitarie future, lasciando al lavoratore la facoltà di rinunciarvi.
-
-Un esempio nell'ordinamento italiano è il meccanismo del silenzio-assenso per il conferimento del trattamento di fine rapporto ai fondi pensione, previsto dal d.lgs. n. 252/2005.
-
-## 20. Ipotesi di confine tra fonti secondarie e atti amministrativi
-
-Esistono alcune categorie di atti la cui collocazione tra le fonti secondarie o tra gli atti amministrativi generali è incerta; per ciascuna vale il criterio sostanziale illustrato al § 14.3.
-
-### 20.1 I capitolati generali
-
-I **capitolati generali** contengono le condizioni generali applicabili a una serie indefinita di contratti stipulati dall'amministrazione; vanno distinti dai **capitolati speciali**, che disciplinano il singolo contratto e hanno natura negoziale o provvedimentale. Il caso classico è il capitolato generale per gli appalti di opere pubbliche dello Stato. Secondo l'orientamento tradizionale, questi capitolati hanno valore normativo per i contratti dello Stato, mentre per gli altri enti valgono solo come clausole negoziali, se espressamente richiamati nel contratto. Nel sistema attuale, la funzione di uniformazione è svolta in larga parte dai capitolati-tipo dell'ANAC (art. 222, comma 2, d.lgs. n. 36/2023; § 13.3).
-
-### 20.2 I provvedimenti prezzi e tariffari
-
-I **provvedimenti prezzi e tariffari** fissano in via autoritativa i prezzi di determinati beni o le tariffe di determinati servizi (c.d. prezzi amministrati). Storicamente erano adottati soprattutto dal Comitato interministeriale prezzi (CIP), poi soppresso; oggi le tariffe dei servizi di pubblica utilità sono in larga parte determinate dalle autorità indipendenti di regolazione.
-
-La loro natura è discussa: sono stati qualificati come atti amministrativi generali, come atti normativi o come atti plurimi. Quando sono imposti dalla legge, i prezzi così fissati si inseriscono di diritto nei contratti, anche in sostituzione delle clausole difformi pattuite dalle parti (art. 1339 c.c.).
-
-### 20.3 I bandi militari
-
-I **bandi militari** sono atti emanati in tempo di guerra dalle autorità militari, nei territori interessati dalle operazioni belliche, per disciplinare situazioni eccezionali, anche in deroga alla legislazione ordinaria. Costituiscono una fonte eccezionale, legata allo stato di guerra deliberato dalle Camere, che conferiscono al Governo i poteri necessari (art. 78 Cost.), e sono storicamente collocati tra le ipotesi limite del sistema delle fonti.
-
-### 20.4 Le carte dei servizi pubblici
-
-Le **carte dei servizi pubblici** sono atti con cui i soggetti erogatori di servizi pubblici fissano gli standard di qualità delle prestazioni, le modalità di accesso e di reclamo e le forme di ristoro per gli utenti in caso di disservizio. Sono state introdotte dalla direttiva del Presidente del Consiglio dei ministri del 27 gennaio 1994 sui principi per l'erogazione dei servizi pubblici e sono oggi previste, in via generale, dall'art. 11 d.lgs. n. 286/1999.
-
-Le carte costituiscono una forma di autovincolo del gestore e integrano il rapporto con l'utente. La loro violazione è rilevante anche sul piano processuale: la mancata osservanza degli obblighi contenuti nelle carte dei servizi è uno dei presupposti dell'azione per l'efficienza delle amministrazioni e dei concessionari di servizi pubblici (c.d. *class action* pubblica, art. 1 d.lgs. n. 198/2009).
-
-### 20.5 Le misure di contenimento dell'emergenza Covid-19 (d.l. n. 6/2020 e d.l. n. 19/2020)
-
-Il **d.l. 23 febbraio 2020, n. 6** prevedeva, all'art. 1, un elenco di misure di contenimento adottabili dalle autorità competenti nei Comuni e nelle aree interessati dal contagio e, all'art. 2, la possibilità di adottare «ulteriori misure di contenimento e gestione dell'emergenza» anche fuori da tali casi. Quest'ultima clausola, priva di una tipizzazione delle misure, è stata criticata per la sua compatibilità con il principio di legalità e con le riserve di legge poste a tutela delle libertà costituzionali.
-
-Il **d.l. 25 marzo 2020, n. 19** ha abrogato quasi interamente il d.l. n. 6/2020 e ha rimediato a queste criticità:
-
-- ha **tipizzato** le misure adottabili, in un elenco tassativo (art. 1, comma 2);
-- ne ha previsto l'adozione per periodi predeterminati, secondo principi di adeguatezza e proporzionalità al rischio effettivamente presente (art. 1);
-- ha individuato nel **d.P.C.M.** lo strumento di attuazione, adottato su proposta del Ministro della salute, sentiti gli altri ministri competenti e i presidenti delle Regioni interessate (art. 2).
-
-Come già osservato (§ 9.8), la Corte costituzionale ha qualificato i d.P.C.M. emergenziali come atti amministrativi e non come fonti normative: il fondamento del potere e la sua delimitazione si trovano nel decreto-legge, che ne ha tipizzato i contenuti.
-
-## 21. La consuetudine e la prassi amministrativa
-
-La **consuetudine** è la fonte non scritta per eccellenza. Richiede due elementi:
-
-- la ripetizione costante e generalizzata di un comportamento (*diuturnitas*);
-- la convinzione della sua obbligatorietà giuridica (*opinio iuris ac necessitatis*).
-
-La consuetudine è ammessa *praeter legem*, nelle materie non regolate dalla legge, e *secundum legem*, nelle materie regolate dalla legge e dai regolamenti solo in quanto da essi richiamata (art. 8 preleggi). Non è invece ammessa la consuetudine *contra legem*, perché le leggi possono essere abrogate solo da leggi posteriori (art. 15 preleggi); per la stessa ragione non ha efficacia abrogativa la desuetudine.
-
-Dalla consuetudine si distingue la **prassi amministrativa**, che non è fonte del diritto perché le manca l'*opinio iuris ac necessitatis*. Essa costituisce soltanto un parametro di riferimento per le scelte discrezionali: discostarsene senza motivazione integra un eccesso di potere, per violazione dei principi di coerenza e di tutela dell'affidamento.
-
+Resta infine la **consuetudine**, fonte non scritta per eccellenza, che richiede la ripetizione costante e generalizzata di un comportamento (*diuturnitas*) e la convinzione della sua obbligatorietà giuridica (*opinio iuris ac necessitatis*). È ammessa *praeter legem*, nelle materie non regolate dalla legge, e *secundum legem*, nelle materie regolate dalla legge e dai regolamenti solo in quanto da essi richiamata (art. 8 preleggi); non è invece ammessa la consuetudine *contra legem*, perché le leggi si abrogano solo con leggi posteriori (art. 15 preleggi), e per la stessa ragione la desuetudine non ha efficacia abrogativa. Dalla consuetudine si distingue la **prassi amministrativa**, che non è fonte perché le manca l'*opinio iuris*: essa è solo un parametro di riferimento per le scelte discrezionali, e discostarsene senza motivazione integra un eccesso di potere per violazione dei principi di coerenza e di tutela dell'affidamento.
