@@ -188,3 +188,38 @@ L'amministrazione titolare di un potere, invece, deve scegliere tra una pluralit
 La scelta discrezionale avviene all'esito di una **valutazione comparativa** degli interessi pubblici e privati rilevanti nella fattispecie, acquisiti nel corso dell'istruttoria procedimentale [Giannini].
 
 Tra essi vi è anzitutto l'**interesse pubblico primario**, corrispondente al fine pubblico individuato dalla norma attributiva e affidato alla cura dell'amministrazione titolare del potere (§ 7.2). Poiché gli interessi non vivono isolati, l'interesse primario deve essere confrontato con gli **interessi secondari** rilevanti, pubblici e privati, e valutato alla loro luce.
+
+### 8.5 Gli ambiti della discrezionalità
+
+La discrezionalità può riguardare quattro elementi logicamente distinti:
+
+- l'*an*, cioè se esercitare il potere in una determinata situazione concreta ed emanare il provvedimento;
+- il *quid*, cioè il contenuto del provvedimento;
+- il *quomodo*, cioè le modalità da seguire per l'adozione del provvedimento, al di là delle sequenze di atti imposte dalla legge;
+- il *quando*, cioè il momento più opportuno per esercitare un potere d'ufficio avviando il procedimento.
+
+### 8.6 L'autovincolo
+
+L'ambito della discrezionalità può ridursi anche attraverso l'**autovincolo**: di frequente, tra la norma attributiva, che lascia all'amministrazione spazi di discrezionalità, e il provvedimento si interpone la predeterminazione, da parte della stessa amministrazione, di criteri e parametri che vincolano l'esercizio della discrezionalità. Ne è un esempio l'art. 12 L. n. 241/1990, che subordina la concessione di sovvenzioni, contributi e vantaggi economici alla predeterminazione dei criteri e delle modalità cui le amministrazioni devono attenersi; un altro è il bando di gara (cap. 02, § 14.4).
+
+L'autovincolo costituisce, in definitiva, un tentativo di recuperare in parte le esigenze sottese alla legalità sostanziale, sacrificate dalla tecnica del conferimento di poteri discrezionali.
+
+### 8.7 La natura della discrezionalità
+
+In dottrina si è discusso se l'esercizio della discrezionalità consista in un'attività meramente intellettiva e di giudizio oppure, al contrario, in un'attività volitiva e creativa.
+
+## 9. Il merito amministrativo
+
+### 9.1 Nozione
+
+Speculare rispetto alla discrezionalità è il **merito amministrativo**, che ha una dimensione essenzialmente negativa e residuale: si riferisce all'eventuale ambito di valutazione e di scelta spettante all'amministrazione che si colloca al di là dei limiti coperti dall'area della legalità. Se il potere è integralmente vincolato, lo spazio del merito è nullo.
+
+Nell'area del merito l'attività dell'amministrazione è essenzialmente libera: la scelta tra una pluralità di soluzioni, tutte legittime, può essere apprezzata solo in termini di opportunità o inopportunità. Vi rientra di regola, ad esempio, la valutazione espressa da una commissione di concorso su un candidato.
+
+### 9.2 La rilevanza della distinzione tra legittimità e merito
+
+La distinzione tra legittimità e merito rileva in più contesti:
+
+- nei **controlli amministrativi**: i controlli di legittimità sono finalizzati, eventualmente, all'annullamento degli atti illegittimi; i controlli di merito sono volti a modificare o sostituire l'atto controllato;
+- nel **processo amministrativo**: il codice del processo amministrativo distingue la giurisdizione di legittimità dalla giurisdizione con cognizione estesa al merito, nell'esercizio della quale il giudice amministrativo può sostituirsi all'amministrazione (artt. 7, comma 6, e 134 c.p.a.);
+- nella **responsabilità amministrativa** dei pubblici funzionari per il danno erariale, rimessa alla giurisdizione della Corte dei conti: l'art. 1, comma 1, L. n. 20/1994 fa salva l'insindacabilità nel merito delle scelte discrezionali.
