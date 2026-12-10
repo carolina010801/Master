@@ -73,6 +73,7 @@ Testo in prosa, paragrafi brevi.
 ```
 
 - Titoli: `#` per l'argomento, `##` per i paragrafi numerati (1, 2, 3…), `###` per i sottoparagrafi (1.1, 1.2…). Non oltre il terzo livello.
+- **Struttura da manuale, con pochi paragrafi**: ogni capitolo ha pochi paragrafi ampi (indicativamente 4-6) e pochi sottoparagrafi per paragrafo; i nuovi dettati si inseriscono nei paragrafi esistenti invece di aprirne di nuovi, salvo che l'argomento sia davvero autonomo.
 - Ordine logico di ogni argomento: nozione, fondamento normativo, disciplina, questioni controverse, giurisprudenza.
 - Prosa continua, in paragrafi brevi; elenchi puntati solo per enumerazioni vere (requisiti, elementi, tipologie, presupposti).
 - **Grassetto** solo alla prima comparsa delle nozioni chiave e degli istituti; *corsivo* per le espressioni latine e straniere.

@@ -1,26 +1,20 @@
-# 03. Funzione, attività, potere e atto amministrativo
+# 03. Potere amministrativo e interesse legittimo
 
 ---
 
-## 1. La funzione di amministrazione attiva
+## 1. Funzione, attività e potere amministrativo
 
-### 1.1 Nozione
+### 1.1 La funzione di amministrazione attiva e l'interesse pubblico
 
 La **funzione di amministrazione attiva** consiste nell'esercizio, attraverso moduli procedimentali, dei poteri amministrativi che la legge attribuisce a un apparato pubblico al fine di curare l'interesse pubblico.
 
-### 1.2 L'interesse pubblico
-
 Un interesse è **pubblico** quando una legge dello Stato lo riconosce formalmente: lo individua, ne detta la disciplina e istituisce apparati che se ne facciano istituzionalmente carico. Gli interessi qualificati come pubblici variano nel tempo, in funzione dell'evoluzione della consapevolezza sociale e politica.
-
-### 1.3 Fini, funzioni, risorse e poteri
 
 Quando istituisce un apparato amministrativo, la legge ne delinea anzitutto le **funzioni**, correlate alle finalità di interesse pubblico. I **fini pubblici** definiscono, con espressione atecnica, la "missione" affidata al soggetto pubblico, cioè la cura di un determinato interesse pubblico.
 
 L'apparato è tenuto a esercitare tali funzioni per la cura in concreto dell'interesse pubblico. A tal fine la legge gli conferisce le risorse e i poteri necessari e ne distribuisce la titolarità tra gli organi che lo compongono.
 
-## 2. L'attività amministrativa
-
-### 2.1 Nozione e doverosità
+### 1.2 L'attività amministrativa
 
 L'esercizio delle funzioni comporta lo svolgimento, da parte dell'apparato pubblico, di una varietà di attività materiali e giuridiche. Ne deriva la nozione di **attività amministrativa**: l'insieme delle azioni e delle decisioni riconducibili a una p.a. in relazione alle funzioni che la legge le affida.
 
@@ -28,15 +22,11 @@ L'attività amministrativa è rivolta a un fine pubblico, cioè alla cura di un 
 
 Ai sensi dell'art. 1, comma 1, L. n. 241/1990, l'attività amministrativa persegue i fini determinati dalla legge ed è retta da criteri di economicità, efficacia, imparzialità, pubblicità e trasparenza, secondo le modalità previste dalla stessa legge e dalle altre disposizioni che disciplinano singoli procedimenti, nonché dai principi dell'ordinamento europeo.
 
-### 2.2 Attività e atto: l'amministrazione di risultato
-
 L'attività amministrativa indica l'operato complessivo delle singole amministrazioni e non coincide quindi con la nozione di atto. Proprio con riguardo all'attività è nata l'espressione **amministrazione di risultato**, contrapposta all'amministrazione per atti, che mira a cogliere la *performance* complessiva di un apparato.
 
 L'attività amministrativa può esprimersi in azioni e comportamenti oppure nell'adozione di atti e provvedimenti, che sono la manifestazione concreta dei poteri amministrativi.
 
-## 3. Il potere amministrativo
-
-### 3.1 Nozione e caratteri
+### 1.3 Il potere amministrativo
 
 La legge individua in modo puntuale i poteri conferiti al singolo apparato. I poteri amministrativi attribuiscono all'apparato che ne è titolare una **capacità giuridica speciale di diritto pubblico**, che consiste nella possibilità di produrre, con una manifestazione di volontà unilaterale, effetti giuridici nella sfera dei destinatari.
 
@@ -44,9 +34,7 @@ Il potere amministrativo presenta quindi i seguenti caratteri:
 
 - è **unilaterale**: produce effetti nella sfera giuridica altrui senza bisogno del consenso del destinatario;
 - pone il titolare in una posizione di **sovraordinazione** rispetto al soggetto nella cui sfera giuridica ricadono gli effetti del suo esercizio;
-- è un **potere-dovere**, poiché è attribuito per la cura di un interesse pubblico e il suo esercizio è doveroso (§ 2.1).
-
-### 3.2 Potere in astratto e potere in concreto
+- è un **potere-dovere**, poiché è attribuito per la cura di un interesse pubblico e il suo esercizio è doveroso (§ 1.2).
 
 Occorre distinguere tra potere in astratto e potere in concreto.
 
@@ -54,9 +42,7 @@ Il **potere in astratto** ha il carattere dell'**inesauribilità**: finché rest
 
 Il **potere in concreto** sorge quando si verificano i presupposti di fatto previsti dalla norma attributiva. In tal caso l'amministrazione non solo è legittimata, ma è tenuta ad avviare un procedimento che si conclude con l'emanazione di un atto o di un provvedimento idoneo a incidere nella sfera giuridica del destinatario.
 
-## 4. L'atto amministrativo
-
-### 4.1 Nozione e fondamento costituzionale
+### 1.4 Atto e provvedimento amministrativo
 
 La nozione di atto amministrativo non è definita dalla legge, ma è stata elaborata essenzialmente dalla dottrina e dalla giurisprudenza.
 
@@ -65,21 +51,17 @@ La Costituzione vi fa riferimento nell'art. 113 Cost., secondo cui contro gli at
 - la necessaria sottoposizione degli atti amministrativi al controllo giurisdizionale del giudice amministrativo e del giudice ordinario;
 - la loro **annullabilità** quando sia accertata la loro difformità dalle norme giuridiche.
 
-### 4.2 Atto e provvedimento amministrativo
-
 La dottrina distingue tra atto amministrativo e provvedimento amministrativo.
 
 L'**atto amministrativo** è ogni dichiarazione di volontà, di desiderio, di conoscenza o di giudizio compiuta da un soggetto della p.a. nell'esercizio di una potestà amministrativa [Zanobini].
 
-Il **provvedimento amministrativo** costituisce la sottocategoria più importante degli atti amministrativi. Può essere definito come la manifestazione di volontà espressa dall'amministrazione titolare del potere all'esito di un procedimento, volta alla cura in concreto di un interesse pubblico e diretta a produrre in modo unilaterale effetti giuridici nei rapporti esterni (§ 3.1).
+Il **provvedimento amministrativo** costituisce la sottocategoria più importante degli atti amministrativi. Può essere definito come la manifestazione di volontà espressa dall'amministrazione titolare del potere all'esito di un procedimento, volta alla cura in concreto di un interesse pubblico e diretta a produrre in modo unilaterale effetti giuridici nei rapporti esterni (§ 1.3).
 
-## 5. Il rapporto tra potere amministrativo e interesse legittimo
+## 2. La norma attributiva del potere
 
-### 5.1 La dimensione relazionale del potere
+### 2.1 Situazioni giuridiche soggettive e schemi di produzione degli effetti
 
 La funzione di amministrazione attiva pone la p.a. titolare del potere in una relazione con i soggetti privati destinatari del provvedimento. Il rapporto tra **potere amministrativo** e **interesse legittimo** costituisce un vero e proprio rapporto giuridico, i cui caratteri si chiariscono muovendo dalle categorie generali delle situazioni giuridiche soggettive.
-
-### 5.2 Diritto soggettivo, potestà e diritto potestativo
 
 Secondo la definizione tradizionale, il **diritto soggettivo** è il potere di agire, riconosciuto e garantito dall'ordinamento, per soddisfare un proprio interesse. Esso comprende una serie di **facoltà**, che ne costituiscono l'estrinsecazione. Alla titolarità del diritto corrisponde, a seconda dei casi:
 
@@ -90,13 +72,9 @@ Diversa è la **potestà**, attribuita al soggetto per la soddisfazione di un in
 
 Una particolare categoria di diritti soggettivi è il **diritto potestativo**: il potere attribuito a un soggetto di produrre un effetto giuridico nella sfera giuridica altrui con una propria manifestazione unilaterale di volontà.
 
-### 5.3 I due schemi di produzione degli effetti giuridici
-
 La produzione degli effetti giuridici segue di regola lo schema **norma-fatto-effetto**, tipico delle relazioni costruite in termini di diritto soggettivo e obbligo: al verificarsi del fatto previsto dalla norma, l'effetto si produce automaticamente.
 
 L'ordinamento conosce anche lo schema **norma-fatto-potere-effetto**: il verificarsi di un fatto concreto conforme alla norma attributiva del potere fa sorgere in capo a un soggetto la possibilità di produrre, mediante una dichiarazione di volontà, l'effetto giuridico previsto dalla fattispecie normativa. Tra fatto ed effetto si interpone, quindi, un elemento ulteriore: il potere.
-
-### 5.4 Diritti potestativi stragiudiziali e a necessario esercizio giudiziale
 
 La dottrina distingue due tipologie di diritti potestativi:
 
@@ -107,26 +85,20 @@ Nei diritti potestativi stragiudiziali l'iniziativa processuale spetta a chi sub
 
 Il potere amministrativo segue lo schema del diritto potestativo stragiudiziale: il provvedimento produce i suoi effetti senza un previo accertamento giudiziale, e spetta al privato che li subisce impugnarlo entro il termine di decadenza (sessanta giorni, art. 29 c.p.a.); in mancanza, il provvedimento diviene inoppugnabile e i suoi effetti si consolidano.
 
-## 6. Norme di azione e norme di relazione
+### 2.2 Norme di azione e norme di relazione
 
 Secondo la classificazione tradizionale [Guicciardi], le norme che si riferiscono alla p.a. sono di due tipi:
 
-- le **norme di azione** disciplinano il potere amministrativo nell'interesse esclusivo della p.a.: mirano ad assicurare che gli atti siano emanati in conformità a parametri predeterminati e non hanno funzione di protezione degli interessi dei privati. Seguono lo schema norma-fatto-potere-effetto (§ 5.3) e segnano i **limiti interni** del potere, guidando l'attività dell'amministrazione;
+- le **norme di azione** disciplinano il potere amministrativo nell'interesse esclusivo della p.a.: mirano ad assicurare che gli atti siano emanati in conformità a parametri predeterminati e non hanno funzione di protezione degli interessi dei privati. Seguono lo schema norma-fatto-potere-effetto (§ 2.1) e segnano i **limiti interni** del potere, guidando l'attività dell'amministrazione;
 - le **norme di relazione** regolano i rapporti tra l'amministrazione e i privati, anche a garanzia di questi ultimi: definiscono direttamente l'assetto degli interessi e risolvono i conflitti tra cittadini e p.a. Segnano i **limiti esterni** del potere, tracciando il confine tra la sfera giuridica dei privati e quella dell'amministrazione, e seguono lo schema norma-fatto-effetto.
 
 Nell'impostazione tradizionale, alla violazione delle norme di relazione corrisponde la lesione di diritti soggettivi, alla violazione delle norme di azione quella di interessi legittimi. Oggi, tuttavia, si riconosce che anche le norme che disciplinano l'attività amministrativa hanno valenza relazionale, perché tutelano l'interesse del privato alla conservazione o al conseguimento di un **bene della vita**.
 
-## 7. Gli elementi della norma attributiva del potere
-
-### 7.1 Il soggetto competente
+### 2.3 Gli elementi della norma attributiva
 
 In un sistema amministrativo multilivello, articolato in una molteplicità di apparati, ogni potere deve essere attribuito dalla norma in modo specifico alla titolarità di un solo soggetto. L'atto emanato da un soggetto o da un organo diverso da quello previsto è affetto dal vizio di **incompetenza**.
 
-### 7.2 Il fine pubblico
-
 Il **fine pubblico** è correlato all'**interesse pubblico primario** affidato alla cura dell'apparato titolare del potere. È indicato espressamente dalla norma attributiva o si ricava implicitamente dalla legge che disciplina la materia.
-
-### 7.3 I presupposti e i requisiti: poteri vincolati e discrezionali
 
 La norma individua poi i **presupposti** e i **requisiti sostanziali** in presenza dei quali il potere sorge e può essere esercitato. L'espressione «requisiti e presupposti richiesti dalla legge» è utilizzata dall'art. 19 L. n. 241/1990 con riferimento agli atti di consenso il cui rilascio dipende esclusivamente dal loro accertamento, senza margini di discrezionalità: tali atti sono sostituiti dalla **segnalazione certificata di inizio attività (SCIA)** presentata dall'interessato.
 
@@ -137,8 +109,6 @@ Quanto all'ampiezza del potere, si collocano:
 
 La **discrezionalità** emerge quando la norma autorizza, ma non obbliga, l'amministrazione a emanare un certo provvedimento.
 
-### 7.4 I concetti giuridici indeterminati
-
 Gli spazi di valutazione dei fatti costitutivi del potere sono tanto più ampi quanto più la norma ricorre a **concetti giuridici indeterminati**, cioè definisce presupposti e requisiti con formule linguistiche che non consentono di accertarne in modo univoco il verificarsi in concreto. Essi sono di due tipi:
 
 - i **concetti empirici o descrittivi**, che si riferiscono al modo di essere di una situazione di fatto e implicano giudizi di carattere tecnico-scientifico: coprono l'area delle **valutazioni tecniche**;
@@ -146,25 +116,19 @@ Gli spazi di valutazione dei fatti costitutivi del potere sono tanto più ampi q
 
 La difficoltà sta nel tracciare con precisione questi confini, cioè nello stabilire quando si passa dal giudizio certo a quello problematico e opinabile.
 
-### 7.5 La forma, il procedimento e il tempo
-
 La norma attributiva prescrive anche i requisiti formali degli atti e le modalità di esercizio del potere, indicando la sequenza degli atti e degli adempimenti necessari per l'emanazione del provvedimento finale, che dà vita al **procedimento amministrativo**.
 
 Può disciplinare inoltre l'elemento temporale, fissando un termine per l'avvio del procedimento o un termine massimo per la sua conclusione (art. 2 L. n. 241/1990), nonché i tempi per l'adozione degli atti endoprocedimentali.
-
-### 7.6 Gli effetti e gli interessi protetti
 
 Infine, la norma individua in astratto gli effetti giuridici prodotti dal provvedimento emanato all'esito del procedimento. In generale, i provvedimenti possono costituire, modificare o estinguere situazioni giuridiche di cui sono titolari i destinatari.
 
 Di rado, invece, la norma attributiva menziona tutti gli interessi privati qualificabili come interessi legittimi: ne deriva talora l'incertezza della distinzione tra interessi legittimi e **interessi di fatto**.
 
-## 8. La discrezionalità amministrativa
+## 3. Discrezionalità, valutazioni tecniche e merito
 
-### 8.1 Nozione
+### 3.1 La discrezionalità amministrativa
 
 La **discrezionalità** costituisce la nozione più caratteristica del diritto amministrativo e connota l'essenza stessa dell'amministrare, cioè della cura in concreto degli interessi pubblici. Tale attività presuppone che l'apparato titolare del potere possa scegliere la soluzione migliore nel caso concreto.
-
-### 8.2 Discrezionalità e principio di legalità
 
 Emerge così una tensione quasi insanabile con il principio di legalità in senso sostanziale, che nella sua accezione più estrema porterebbe ad attribuire all'amministrazione soltanto poteri vincolati. Una simile soluzione, tuttavia, sarebbe:
 
@@ -177,19 +141,17 @@ Occorre dunque conciliare due esigenze: attribuire all'amministrazione quel tant
 
 Ad esempio, in materia di contratti pubblici, l'ANAC ha chiarito che la stazione appaltante può fissare requisiti di capacità tecnica e professionale anche molto rigorosi e superiori a quelli previsti dalla legge, purché non siano discriminatori né abnormi rispetto alle regole proprie del settore.
 
-### 8.3 Discrezionalità amministrativa e autonomia privata
-
 Sotto questo profilo emerge la differenza rispetto al diritto privato. L'**autonomia negoziale** è espressione della libertà dei privati di curare i propri interessi: purché si mantengano nei limiti del lecito, le loro scelte non sono sottoposte a regole e principi particolari. Che la scelta sia ragionevole, arbitraria o persino contraria ai veri interessi del privato non inficia di per sé il negozio.
 
 L'amministrazione titolare di un potere, invece, deve scegliere tra una pluralità di soluzioni rispettando non solo i **limiti esterni** posti dalla norma attributiva del potere e dai principi generali dell'azione amministrativa, ma anche un **vincolo interno**: il dovere di perseguire il fine pubblico.
 
-### 8.4 La ponderazione comparativa degli interessi
-
 La scelta discrezionale avviene all'esito di una **valutazione comparativa** degli interessi pubblici e privati rilevanti nella fattispecie, acquisiti nel corso dell'istruttoria procedimentale [Giannini].
 
-Tra essi vi è anzitutto l'**interesse pubblico primario**, corrispondente al fine pubblico individuato dalla norma attributiva e affidato alla cura dell'amministrazione titolare del potere (§ 7.2). Poiché gli interessi non vivono isolati, l'interesse primario deve essere confrontato con gli **interessi secondari** rilevanti, pubblici e privati, e valutato alla loro luce.
+Tra essi vi è anzitutto l'**interesse pubblico primario**, corrispondente al fine pubblico individuato dalla norma attributiva e affidato alla cura dell'amministrazione titolare del potere (§ 2.3). Poiché gli interessi non vivono isolati, l'interesse primario deve essere confrontato con gli **interessi secondari** rilevanti, pubblici e privati, e valutato alla loro luce.
 
-### 8.5 Gli ambiti della discrezionalità
+In dottrina si è discusso se l'esercizio della discrezionalità consista in un'attività meramente intellettiva e di giudizio oppure, al contrario, in un'attività volitiva e creativa.
+
+### 3.2 Gli ambiti della discrezionalità e l'autovincolo
 
 La discrezionalità può riguardare quattro elementi logicamente distinti:
 
@@ -198,47 +160,29 @@ La discrezionalità può riguardare quattro elementi logicamente distinti:
 - il *quomodo*, cioè le modalità da seguire per l'adozione del provvedimento, al di là delle sequenze di atti imposte dalla legge;
 - il *quando*, cioè il momento più opportuno per esercitare un potere d'ufficio avviando il procedimento.
 
-### 8.6 L'autovincolo
-
 L'ambito della discrezionalità può ridursi anche attraverso l'**autovincolo**: di frequente, tra la norma attributiva, che lascia all'amministrazione spazi di discrezionalità, e il provvedimento si interpone la predeterminazione, da parte della stessa amministrazione, di criteri e parametri che vincolano l'esercizio della discrezionalità. Ne è un esempio l'art. 12 L. n. 241/1990, che subordina la concessione di sovvenzioni, contributi e vantaggi economici alla predeterminazione dei criteri e delle modalità cui le amministrazioni devono attenersi; un altro è il bando di gara (cap. 02, § 14.4).
 
 L'autovincolo costituisce, in definitiva, un tentativo di recuperare in parte le esigenze sottese alla legalità sostanziale, sacrificate dalla tecnica del conferimento di poteri discrezionali.
 
-### 8.7 La natura della discrezionalità
+### 3.3 Le valutazioni tecniche
 
-In dottrina si è discusso se l'esercizio della discrezionalità consista in un'attività meramente intellettiva e di giudizio oppure, al contrario, in un'attività volitiva e creativa.
-
-## 9. Le valutazioni tecniche
-
-### 9.1 Nozione
-
-La discrezionalità amministrativa va distinta dalle **valutazioni tecniche**. Queste ricorrono quando la norma attributiva, utilizzando concetti giuridici indeterminati di tipo empirico (§ 7.4), rinvia a nozioni tecniche o scientifiche che, nell'applicazione alla fattispecie concreta, presentano margini di opinabilità.
+La discrezionalità amministrativa va distinta dalle **valutazioni tecniche**. Queste ricorrono quando la norma attributiva, utilizzando concetti giuridici indeterminati di tipo empirico (§ 2.3), rinvia a nozioni tecniche o scientifiche che, nell'applicazione alla fattispecie concreta, presentano margini di opinabilità.
 
 Spesso le valutazioni tecniche sono espresse da organi appositi, chiamati a rendere il proprio giudizio nell'ambito del procedimento (art. 17 L. n. 241/1990). Vi rientrano, ad esempio, i giudizi medici sull'idoneità all'arruolamento nelle forze dell'ordine o sulla dipendenza di una malattia da causa di servizio.
 
-### 9.2 Discrezionalità tecnica e discrezionalità mista
-
-L'espressione **discrezionalità tecnica** è impropria, perché nelle valutazioni tecniche manca l'elemento volitivo che connota la discrezionalità amministrativa, cioè la ponderazione comparativa degli interessi (§ 8.4). È più corretto parlare di valutazioni che richiedono particolari competenze tecniche.
+L'espressione **discrezionalità tecnica** è impropria, perché nelle valutazioni tecniche manca l'elemento volitivo che connota la discrezionalità amministrativa, cioè la ponderazione comparativa degli interessi (§ 3.1). È più corretto parlare di valutazioni che richiedono particolari competenze tecniche.
 
 Si parla talvolta di **discrezionalità mista**: valutazioni tecniche ed esercizio della discrezionalità amministrativa riguardano momenti logici diversi e possono quindi coesistere nella stessa fattispecie.
 
-### 9.3 Attendibilità e condivisibilità
-
 Nel sindacare una valutazione tecnica, l'**attendibilità** non coincide necessariamente con la **condivisibilità**: il giudice può ritenere attendibile una valutazione tecnica, perché fondata su argomentazioni logiche e tecniche ben strutturate, e dunque legittima, pur non condividendola personalmente.
-
-### 9.4 Valutazioni tecniche e accertamenti tecnici
 
 Le valutazioni tecniche vanno distinte dai **meri accertamenti tecnici**, che riguardano fatti la cui esistenza o inesistenza è verificabile in modo univoco, sia pure con l'impiego di strumenti tecnici.
 
-## 10. Il merito amministrativo
-
-### 10.1 Nozione
+### 3.4 Il merito amministrativo
 
 Speculare rispetto alla discrezionalità è il **merito amministrativo**, che ha una dimensione essenzialmente negativa e residuale: si riferisce all'eventuale ambito di valutazione e di scelta spettante all'amministrazione che si colloca al di là dei limiti coperti dall'area della legalità. Se il potere è integralmente vincolato, lo spazio del merito è nullo.
 
-Nell'area del merito l'attività dell'amministrazione è essenzialmente libera: la scelta tra una pluralità di soluzioni, tutte legittime, può essere apprezzata solo in termini di opportunità o inopportunità. Vi rientra di regola, ad esempio, la valutazione espressa da una commissione di concorso su un candidato, nella parte in cui non si risolve in una valutazione tecnica (§ 9).
-
-### 10.2 La rilevanza della distinzione tra legittimità e merito
+Nell'area del merito l'attività dell'amministrazione è essenzialmente libera: la scelta tra una pluralità di soluzioni, tutte legittime, può essere apprezzata solo in termini di opportunità o inopportunità. Vi rientra di regola, ad esempio, la valutazione espressa da una commissione di concorso su un candidato, nella parte in cui non si risolve in una valutazione tecnica (§ 3.3).
 
 La distinzione tra legittimità e merito rileva in più contesti:
 
@@ -246,9 +190,9 @@ La distinzione tra legittimità e merito rileva in più contesti:
 - nel **processo amministrativo**: il codice del processo amministrativo distingue la giurisdizione di legittimità dalla giurisdizione con cognizione estesa al merito, nell'esercizio della quale il giudice amministrativo può sostituirsi all'amministrazione (artt. 7, comma 6, e 134 c.p.a.);
 - nella **responsabilità amministrativa** dei pubblici funzionari per il danno erariale, rimessa alla giurisdizione della Corte dei conti: l'art. 1, comma 1, L. n. 20/1994 fa salva l'insindacabilità nel merito delle scelte discrezionali.
 
-## 11. L'interesse legittimo
+## 4. L'interesse legittimo
 
-### 11.1 Fondamento costituzionale e rilevanza della distinzione dal diritto soggettivo
+### 4.1 Nozione e fondamento costituzionale
 
 L'**interesse legittimo** trova riconoscimento costituzionale nelle disposizioni dedicate alla tutela giurisdizionale: l'art. 24 Cost. (tutti possono agire in giudizio per la tutela dei propri diritti e interessi legittimi), l'art. 103 Cost. (giurisdizione del Consiglio di Stato e degli altri organi di giustizia amministrativa per la tutela degli interessi legittimi e, in particolari materie indicate dalla legge, anche dei diritti soggettivi) e l'art. 113 Cost.
 
@@ -261,7 +205,7 @@ La distinzione tra diritto soggettivo e interesse legittimo ha assunto tradizion
 
 La Corte costituzionale (n. 204/2004) ha ribadito che la giurisdizione amministrativa ha per oggetto gli interessi legittimi e, nelle materie di giurisdizione esclusiva, i diritti soggettivi solo quando sono connessi e intrecciati con interessi legittimi in un rapporto nel quale l'amministrazione agisce in veste di autorità.
 
-### 11.2 Le teorie sull'interesse legittimo
+### 4.2 Le teorie sull'interesse legittimo
 
 Dell'interesse legittimo sono state proposte varie ricostruzioni, oggi superate:
 
@@ -295,13 +239,13 @@ Dalla teoria normativa discendono quattro corollari:
 - l'interesse legittimo ha natura **sostanziale** e non processuale (contro la teoria sub b);
 - l'interesse legittimo non si attualizza con l'emanazione del provvedimento, ma diviene concretamente operante già con l'attivazione del **procedimento**, nel quale il titolare esercita le proprie prerogative partecipative.
 
-Se le tesi tradizionali hanno ritenuto che l'interesse privato non fosse contemplato dalla norma attributiva, ciò dipende dal fatto che la considerazione degli interessi privati avviene per lo più implicitamente: la norma, di regola, non indica quali siano gli interessi privati rilevanti (§ 7.6).
+Se le tesi tradizionali hanno ritenuto che l'interesse privato non fosse contemplato dalla norma attributiva, ciò dipende dal fatto che la considerazione degli interessi privati avviene per lo più implicitamente: la norma, di regola, non indica quali siano gli interessi privati rilevanti (§ 2.3).
 
 La concezione sostanziale dell'interesse legittimo, correlato al bene della vita, è stata accolta anche dall'Adunanza plenaria del Consiglio di Stato nel 2011.
 
-### 11.3 La crisi dell'impostazione tradizionale
+### 4.3 La crisi dell'impostazione tradizionale e la nozione attuale
 
-La dottrina ha criticato le definizioni tradizionali, mettendone in luce la connotazione ideologica: esse riflettono una visione autoritaria dei rapporti tra Stato e cittadino, fondata sul postulato della generale sovraordinazione della p.a., che in quanto preposta alla cura dell'interesse pubblico si colloca al di sopra del cittadino. È stata criticata anche la tesi secondo cui la norma di azione tutela il privato tutt'al più in via indiretta e occasionale (§ 6).
+La dottrina ha criticato le definizioni tradizionali, mettendone in luce la connotazione ideologica: esse riflettono una visione autoritaria dei rapporti tra Stato e cittadino, fondata sul postulato della generale sovraordinazione della p.a., che in quanto preposta alla cura dell'interesse pubblico si colloca al di sopra del cittadino. È stata criticata anche la tesi secondo cui la norma di azione tutela il privato tutt'al più in via indiretta e occasionale (§ 2.2).
 
 L'impostazione tradizionale è entrata in crisi con l'emergere di una nuova sensibilità:
 
@@ -312,8 +256,6 @@ L'impostazione tradizionale è entrata in crisi con l'emergere di una nuova sens
 
 Il baricentro si sposta quindi dal collegamento con l'interesse pubblico a quello con l'**utilità finale** o bene della vita, che il titolare dell'interesse legittimo mira a conservare o ad acquisire. La Corte di cassazione ha sottolineato che l'interesse legittimo va perdendo la sua tradizionale funzione meramente famulativa e ancillare rispetto all'interesse pubblico.
 
-### 11.4 La nozione attuale
-
 Sulla stessa linea, il Consiglio di Stato ha definito l'interesse legittimo come la posizione di vantaggio riservata a un soggetto in relazione a un bene della vita interessato dall'esercizio del potere pubblicistico, che si compendia nell'attribuzione a tale soggetto di poteri idonei a influire sul corretto esercizio del potere, in modo da rendere possibile la realizzazione o la difesa dell'interesse al bene.
 
 In sintesi, l'interesse legittimo è la situazione giuridica soggettiva, correlata al potere della p.a. e tutelata in modo diretto dalla norma attributiva del potere, che attribuisce al titolare una serie di poteri e facoltà volti a influire sull'esercizio del potere allo scopo di conservare o acquisire un bene della vita. Il titolare fa valere nei confronti dell'amministrazione la pretesa a che il potere sia esercitato in modo legittimo e, per quanto possibile, in senso conforme al suo interesse sostanziale.
@@ -323,7 +265,46 @@ L'interesse legittimo presenta quindi:
 - una **dimensione passiva**, di soggezione al potere esercitato;
 - una **dimensione attiva**, di pretesa al corretto esercizio del potere, cui corrispondono poteri e facoltà nei confronti dell'amministrazione da far valere nel procedimento e in sede giurisdizionale.
 
-### 11.5 Interessi legittimi oppositivi e pretensivi
+### 4.4 La distinzione dal diritto soggettivo
+
+Per distinguere il diritto soggettivo dall'interesse legittimo sono stati elaborati tre criteri.
+
+Il **primo criterio** si incentra sulla struttura della norma attributiva del potere e ricorre ancora in giurisprudenza: alla **norma di relazione**, che regola il rapporto tra p.a. e cittadino delimitandone le rispettive sfere giuridiche, corrisponde il diritto soggettivo; alla **norma di azione**, che disciplina l'attività dell'amministrazione ai fini della tutela dell'interesse pubblico, corrisponde l'interesse legittimo (§ 2.2).
+
+Il **secondo criterio** si fonda sulla distinzione tra potere discrezionale e potere vincolato:
+
+- di fronte a un **potere discrezionale**, la situazione del privato è sempre ed esclusivamente di interesse legittimo: il privato non può prevedere con certezza se, all'esito del procedimento, la sua pretesa sarà soddisfatta;
+- di fronte a un **potere vincolato**, il privato, valutando autonomamente la propria situazione concreta, può prevedere con certezza se l'amministrazione, agendo in conformità alle norme, gli riconoscerà o meno il bene della vita: il c.d. **giudizio di spettanza** ha carattere univoco.
+
+Il **terzo criterio**, elaborato dalla Corte di cassazione ai fini del riparto della giurisdizione, guarda alla natura del vizio dedotto dal privato contro l'atto (c.d. *causa petendi*):
+
+- se il privato contesta la **carenza di potere**, cioè l'assenza di una norma che attribuisca all'amministrazione il potere esercitato, l'atto è solo una parvenza di provvedimento, inidonea a produrre l'effetto tipico nella sfera giuridica del destinatario. Il potere non c'è e non può quindi "degradare" il diritto, che resta tale ed è tutelato dal giudice ordinario. Oggi l'ipotesi è riconducibile alla nullità per **difetto assoluto di attribuzione** (art. 21-*septies*, comma 1, L. n. 241/1990);
+- se il privato lamenta il **cattivo esercizio del potere**, senza contestarne l'esistenza, la situazione fatta valere ha la consistenza di interesse legittimo ed è tutelata dal giudice amministrativo.
+
+Nell'ambito di questo criterio la giurisprudenza ha individuato alcuni **diritti soggettivi a tutela costituzionale rafforzata**, come il diritto alla salute, ritenuti non degradabili dall'esercizio del potere: di fronte ad essi l'amministrazione sarebbe priva del potere di incidervi e la tutela spetterebbe sempre al giudice ordinario. Questa impostazione è stata ridimensionata: la Corte costituzionale nel 2007 ha affermato che anche i diritti costituzionalmente tutelati possono essere conosciuti dal giudice amministrativo nelle materie di giurisdizione esclusiva, quando vengono in rilievo in un rapporto in cui la p.a. esercita un potere.
+
+### 4.5 La tutela dell'interesse legittimo
+
+La natura sostanziale dell'interesse legittimo si riflette sulle tecniche di tutela. L'esigenza di una sua piena tutela ha trovato conferma nella legge delega per la riforma del processo amministrativo, che ha imposto di prevedere «le pronunce dichiarative, costitutive e di condanna idonee a soddisfare la pretesa della parte vittoriosa» (art. 44, comma 2, lett. b, n. 4, L. n. 69/2009), principio attuato dal codice del processo amministrativo.
+
+L'interesse legittimo gode ormai delle stesse tutele previste per il diritto soggettivo e si presenta come un concetto metastorico: una categoria generale immanente al potere e alle sue regole, che supera le contingenze e le formule variabili delle leggi.
+
+Il potere amministrativo resta però il *proprium* dell'interesse legittimo, la cui tutela deve necessariamente passare attraverso l'esercizio del potere. Alla stregua dell'art. 103 Cost. e, prima ancora, del principio di separazione dei poteri, il giudice amministrativo non è un'amministrazione deputata a esercitare il potere, ma un organo chiamato a verificare la correttezza del suo esercizio. Il sindacato giurisdizionale non può quindi tradursi nell'attribuzione immediata del bene della vita mediante l'esercizio diretto e sostitutivo del potere amministrativo, ma ha sempre ad oggetto l'esercizio del potere pubblico. Ne sono espressione il divieto per il giudice di pronunciare con riferimento a poteri amministrativi non ancora esercitati (art. 34, comma 2, c.p.a.) e il limite dell'azione di adempimento, ammessa solo quando si tratta di attività vincolata o non residuano ulteriori margini di discrezionalità (art. 31, comma 3, c.p.a.).
+
+In questa prospettiva va letta la giurisprudenza costituzionale, secondo cui la tutela dell'interesse legittimo deve avere la stessa intensità di quella del diritto soggettivo, ma può conoscere modalità diverse, correlate alla sua specificità.
+
+La distinzione tra diritti e interessi resta al centro del riparto della giurisdizione: ai sensi dell'art. 103 Cost., al di fuori delle materie di giurisdizione esclusiva, il criterio generale di riparto si fonda sulla consistenza della situazione soggettiva fatta valere (diritto soggettivo: giudice ordinario; interesse legittimo: giudice amministrativo) (§ 4.1).
+
+Per valutare l'incidenza del diritto europeo sull'interesse legittimo occorre considerare due aspetti:
+
+- la distinzione tra interesse legittimo e diritto soggettivo è estranea all'ordinamento dell'Unione;
+- i principi del **primato** e dell'**effettività** del diritto europeo impongono che le situazioni soggettive create e protette dalle fonti sovranazionali, una volta introdotte nell'ordinamento interno e qualificate secondo le sue categorie, non subiscano vuoti o diminuzioni di tutela al di sotto dello standard di effettività preteso dall'Unione.
+
+Non può tuttavia condividersi la tesi dell'incompatibilità con il diritto europeo dell'interesse legittimo e del criterio di riparto che ne deriva. La Corte di giustizia, in coerenza con il principio di **autonomia procedurale** degli Stati membri, ha escluso che il diritto dell'Unione incida sulle scelte nazionali relative alla qualificazione delle situazioni soggettive e alla conseguente individuazione del giudice competente, purché sia assicurata una tutela effettiva ed equivalente a quella prevista per le situazioni di diritto interno.
+
+## 5. Le figure di interesse legittimo
+
+### 5.1 Interessi oppositivi e pretensivi
 
 Gli interessi legittimi si distinguono in oppositivi e pretensivi:
 
@@ -340,48 +321,9 @@ Le due dinamiche si riflettono sulla struttura del procedimento:
 - nel caso di interessi oppositivi, il procedimento si avvia di solito d'ufficio, e la comunicazione di avvio del procedimento (art. 7 L. n. 241/1990) instaura il rapporto giuridico-amministrativo;
 - nel caso di interessi pretensivi, il procedimento si avvia su istanza di parte, che fa sorgere in capo all'amministrazione l'obbligo di procedere e di provvedere (art. 2, comma 1, L. n. 241/1990).
 
-Si riflettono anche sul processo, perché diverso è il bisogno di tutela: negli interessi oppositivi è legato alla **conservazione** del bene della vita, e l'annullamento del provvedimento lesivo è di regola sufficiente a soddisfarlo; negli interessi pretensivi è legato all'**acquisizione** del bene della vita, che l'annullamento del diniego da solo non assicura, sicché assumono rilievo l'azione avverso il silenzio e l'azione di adempimento (§ 11.3).
+Si riflettono anche sul processo, perché diverso è il bisogno di tutela: negli interessi oppositivi è legato alla **conservazione** del bene della vita, e l'annullamento del provvedimento lesivo è di regola sufficiente a soddisfarlo; negli interessi pretensivi è legato all'**acquisizione** del bene della vita, che l'annullamento del diniego da solo non assicura, sicché assumono rilievo l'azione avverso il silenzio e l'azione di adempimento (§ 4.3).
 
-### 11.6 I criteri di distinzione tra diritti soggettivi e interessi legittimi
-
-Per distinguere il diritto soggettivo dall'interesse legittimo sono stati elaborati tre criteri.
-
-Il **primo criterio** si incentra sulla struttura della norma attributiva del potere e ricorre ancora in giurisprudenza: alla **norma di relazione**, che regola il rapporto tra p.a. e cittadino delimitandone le rispettive sfere giuridiche, corrisponde il diritto soggettivo; alla **norma di azione**, che disciplina l'attività dell'amministrazione ai fini della tutela dell'interesse pubblico, corrisponde l'interesse legittimo (§ 6).
-
-Il **secondo criterio** si fonda sulla distinzione tra potere discrezionale e potere vincolato:
-
-- di fronte a un **potere discrezionale**, la situazione del privato è sempre ed esclusivamente di interesse legittimo: il privato non può prevedere con certezza se, all'esito del procedimento, la sua pretesa sarà soddisfatta;
-- di fronte a un **potere vincolato**, il privato, valutando autonomamente la propria situazione concreta, può prevedere con certezza se l'amministrazione, agendo in conformità alle norme, gli riconoscerà o meno il bene della vita: il c.d. **giudizio di spettanza** ha carattere univoco.
-
-Il **terzo criterio**, elaborato dalla Corte di cassazione ai fini del riparto della giurisdizione, guarda alla natura del vizio dedotto dal privato contro l'atto (c.d. *causa petendi*):
-
-- se il privato contesta la **carenza di potere**, cioè l'assenza di una norma che attribuisca all'amministrazione il potere esercitato, l'atto è solo una parvenza di provvedimento, inidonea a produrre l'effetto tipico nella sfera giuridica del destinatario. Il potere non c'è e non può quindi "degradare" il diritto, che resta tale ed è tutelato dal giudice ordinario. Oggi l'ipotesi è riconducibile alla nullità per **difetto assoluto di attribuzione** (art. 21-*septies*, comma 1, L. n. 241/1990);
-- se il privato lamenta il **cattivo esercizio del potere**, senza contestarne l'esistenza, la situazione fatta valere ha la consistenza di interesse legittimo ed è tutelata dal giudice amministrativo.
-
-Nell'ambito di questo criterio la giurisprudenza ha individuato alcuni **diritti soggettivi a tutela costituzionale rafforzata**, come il diritto alla salute, ritenuti non degradabili dall'esercizio del potere: di fronte ad essi l'amministrazione sarebbe priva del potere di incidervi e la tutela spetterebbe sempre al giudice ordinario. Questa impostazione è stata ridimensionata: la Corte costituzionale nel 2007 ha affermato che anche i diritti costituzionalmente tutelati possono essere conosciuti dal giudice amministrativo nelle materie di giurisdizione esclusiva, quando vengono in rilievo in un rapporto in cui la p.a. esercita un potere.
-
-### 11.7 Interesse legittimo e tecniche di tutela
-
-La natura sostanziale dell'interesse legittimo si riflette sulle tecniche di tutela. L'esigenza di una sua piena tutela ha trovato conferma nella legge delega per la riforma del processo amministrativo, che ha imposto di prevedere «le pronunce dichiarative, costitutive e di condanna idonee a soddisfare la pretesa della parte vittoriosa» (art. 44, comma 2, lett. b, n. 4, L. n. 69/2009), principio attuato dal codice del processo amministrativo.
-
-L'interesse legittimo gode ormai delle stesse tutele previste per il diritto soggettivo e si presenta come un concetto metastorico: una categoria generale immanente al potere e alle sue regole, che supera le contingenze e le formule variabili delle leggi.
-
-Il potere amministrativo resta però il *proprium* dell'interesse legittimo, la cui tutela deve necessariamente passare attraverso l'esercizio del potere. Alla stregua dell'art. 103 Cost. e, prima ancora, del principio di separazione dei poteri, il giudice amministrativo non è un'amministrazione deputata a esercitare il potere, ma un organo chiamato a verificare la correttezza del suo esercizio. Il sindacato giurisdizionale non può quindi tradursi nell'attribuzione immediata del bene della vita mediante l'esercizio diretto e sostitutivo del potere amministrativo, ma ha sempre ad oggetto l'esercizio del potere pubblico. Ne sono espressione il divieto per il giudice di pronunciare con riferimento a poteri amministrativi non ancora esercitati (art. 34, comma 2, c.p.a.) e il limite dell'azione di adempimento, ammessa solo quando si tratta di attività vincolata o non residuano ulteriori margini di discrezionalità (art. 31, comma 3, c.p.a.).
-
-In questa prospettiva va letta la giurisprudenza costituzionale, secondo cui la tutela dell'interesse legittimo deve avere la stessa intensità di quella del diritto soggettivo, ma può conoscere modalità diverse, correlate alla sua specificità.
-
-La distinzione tra diritti e interessi resta al centro del riparto della giurisdizione: ai sensi dell'art. 103 Cost., al di fuori delle materie di giurisdizione esclusiva, il criterio generale di riparto si fonda sulla consistenza della situazione soggettiva fatta valere (diritto soggettivo: giudice ordinario; interesse legittimo: giudice amministrativo) (§ 11.1).
-
-### 11.8 Interesse legittimo e diritto europeo
-
-Per valutare l'incidenza del diritto europeo sull'interesse legittimo occorre considerare due aspetti:
-
-- la distinzione tra interesse legittimo e diritto soggettivo è estranea all'ordinamento dell'Unione;
-- i principi del **primato** e dell'**effettività** del diritto europeo impongono che le situazioni soggettive create e protette dalle fonti sovranazionali, una volta introdotte nell'ordinamento interno e qualificate secondo le sue categorie, non subiscano vuoti o diminuzioni di tutela al di sotto dello standard di effettività preteso dall'Unione.
-
-Non può tuttavia condividersi la tesi dell'incompatibilità con il diritto europeo dell'interesse legittimo e del criterio di riparto che ne deriva. La Corte di giustizia, in coerenza con il principio di **autonomia procedurale** degli Stati membri, ha escluso che il diritto dell'Unione incida sulle scelte nazionali relative alla qualificazione delle situazioni soggettive e alla conseguente individuazione del giudice competente, purché sia assicurata una tutela effettiva ed equivalente a quella prevista per le situazioni di diritto interno.
-
-### 11.9 Le figure intermedie: i diritti condizionati
+### 5.2 I diritti condizionati
 
 Nell'ampia categoria degli interessi legittimi sono state elaborate alcune distinzioni. Secondo un'impostazione tradizionale, tra diritto soggettivo e interesse legittimo si collocherebbe una categoria intermedia di **diritti condizionati**, in realtà interessi legittimi "mascherati" da diritti, distinti in:
 
@@ -390,7 +332,7 @@ Nell'ampia categoria degli interessi legittimi sono state elaborate alcune disti
 
 La categoria dei diritti risolutivamente condizionati trova storicamente fondamento nella giurisprudenza delle Sezioni Unite della Corte di cassazione. Secondo questa impostazione, l'emanazione di un atto espressione del potere autoritativo, ancorché illegittimo, comporta la **degradazione** del diritto soggettivo in interesse legittimo, tutelabile davanti al giudice amministrativo. Una volta annullato il provvedimento di ritiro illegittimo (annullamento, revoca, abrogazione), il diritto si riespande e il privato può agire davanti al giudice ordinario per il risarcimento del danno.
 
-### 11.10 Gli interessi partecipativi e procedimentali
+### 5.3 Gli interessi partecipativi e procedimentali
 
 La natura per certi aspetti ibrida degli interessi partecipativi e procedimentali ha indotto buona parte della dottrina a interrogarsi sul loro inquadramento nella categoria degli interessi legittimi. Occorre anzitutto una premessa terminologica:
 
@@ -399,7 +341,7 @@ La natura per certi aspetti ibrida degli interessi partecipativi e procedimental
 
 Il **mero interesse procedimentale**, cioè l'interesse alla correttezza della complessiva gestione del procedimento secondo le regole che lo governano, è una situazione meramente strumentale alla tutela di un interesse legittimo. Ne deriva che non è risarcibile in sé, ma rifluisce nella più generale considerazione dell'interesse legittimo pretensivo. Così, il danno da ritardo nella conclusione del procedimento (art. 2-*bis*, comma 1, L. n. 241/1990) è risarcibile quando lede il bene della vita cui il privato aspira; per il mero ritardo, nei procedimenti a istanza di parte, la legge prevede invece un **indennizzo** (art. 2-*bis*, comma 1-*bis*, L. n. 241/1990).
 
-Il rapporto tra il soggetto e il bene della vita costituisce il **lato interno** della posizione sostanziale di interesse legittimo; i poteri e le facoltà procedimentali nei confronti dell'amministrazione ne costituiscono il **lato esterno** (§ 11.4).
+Il rapporto tra il soggetto e il bene della vita costituisce il **lato interno** della posizione sostanziale di interesse legittimo; i poteri e le facoltà procedimentali nei confronti dell'amministrazione ne costituiscono il **lato esterno** (§ 4.3).
 
 Sulla natura dell'interesse procedimentale la dottrina ha elaborato quattro ricostruzioni, che lo qualificano come:
 
@@ -410,7 +352,7 @@ Sulla natura dell'interesse procedimentale la dottrina ha elaborato quattro rico
 
 L'adesione all'una o all'altra tesi ha conseguenze rilevanti in tema di riparto della giurisdizione.
 
-### 11.11 Gli interessi diffusi e collettivi
+### 5.4 Gli interessi diffusi e collettivi e le azioni collettive
 
 Un discorso a parte meritano gli **interessi superindividuali**. L'espressione comprende l'ampia gamma di interessi che, senza appuntarsi in capo a soggetti determinati, sono comuni a una collettività complessivamente intesa e hanno per oggetto beni non suscettibili di appropriazione e di godimento esclusivo (si pensi all'ambiente, al paesaggio, alla salute pubblica).
 
@@ -424,8 +366,6 @@ Occorre distinguere:
 - l'**interesse collettivo**, che fa capo a un gruppo organizzato. Esso non coincide con la somma degli interessi individuali degli associati, ma ne è la sintesi, qualitativamente diversa dagli interessi dei singoli. Quando il gruppo si organizza in un **ente esponenziale**, è l'ente a divenire centro di imputazione dell'interesse superindividuale: l'interesse diffuso si "soggettivizza" e diviene collettivo.
 
 La L. n. 241/1990 riconosce rilievo a questi interessi già nel procedimento: l'art. 9 consente l'intervento ai portatori di interessi diffusi costituiti in associazioni o comitati, cui possa derivare un pregiudizio dal provvedimento.
-
-### 11.12 Le azioni collettive
 
 **a) L'azione per l'efficienza delle amministrazioni (c.d. *class action* pubblica).** La L. n. 15/2009 ha delegato il Governo a prevedere mezzi di tutela giurisdizionale degli interessati nei confronti delle amministrazioni e dei concessionari di servizi pubblici che si discostano dagli standard qualitativi ed economici fissati o violano le norme preposte al loro operato (art. 4, comma 2, lett. l). La delega è stata attuata con il d.lgs. n. 198/2009.
 
