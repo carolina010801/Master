@@ -71,4 +71,4 @@ La dottrina distingue tra atto amministrativo e provvedimento amministrativo.
 
 L'**atto amministrativo** è ogni dichiarazione di volontà, di desiderio, di conoscenza o di giudizio compiuta da un soggetto della p.a. nell'esercizio di una potestà amministrativa [Zanobini].
 
-Il **provvedimento amministrativo** costituisce la sottocategoria più importante degli atti amministrativi: è l'atto con cui l'amministrazione esercita il potere amministrativo, producendo unilateralmente effetti nella sfera giuridica dei destinatari (§ 3.1).
+Il **provvedimento amministrativo** costituisce la sottocategoria più importante degli atti amministrativi. Può essere definito come la manifestazione di volontà espressa dall'amministrazione titolare del potere all'esito di un procedimento, volta alla cura in concreto di un interesse pubblico e diretta a produrre in modo unilaterale effetti giuridici nei rapporti esterni (§ 3.1).
