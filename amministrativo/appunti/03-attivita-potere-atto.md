@@ -294,3 +294,22 @@ L'interesse legittimo presenta quindi:
 
 - una **dimensione passiva**, di soggezione al potere esercitato;
 - una **dimensione attiva**, di pretesa al corretto esercizio del potere, cui corrispondono poteri e facoltà nei confronti dell'amministrazione da far valere nel procedimento e in sede giurisdizionale.
+
+### 11.5 Interessi legittimi oppositivi e pretensivi
+
+Gli interessi legittimi si distinguono in oppositivi e pretensivi:
+
+- gli **interessi oppositivi** sono correlati a poteri il cui esercizio produce un effetto giuridico che incide negativamente sulla sfera giuridica del destinatario, restringendola (si pensi al potere di espropriazione). Di regola si riferiscono al potere dell'amministrazione che sottrae o sacrifica beni o altre utilità private;
+- gli **interessi pretensivi** sono correlati a poteri il cui esercizio produce un effetto giuridico che incide positivamente sulla sfera giuridica del destinatario, ampliandola. Di regola si riferiscono all'amministrazione di prestazione, che attribuisce beni o altre utilità ai privati.
+
+Diversa è la dinamica del rapporto giuridico-amministrativo che si sviluppa nel procedimento:
+
+- negli interessi oppositivi la dinamica è di **contrapposizione**: il titolare intraprende tutte le iniziative volte a contrastare l'esercizio del potere che sacrifica il bene della vita. Il suo interesse a evitare la compressione della propria sfera giuridica è soddisfatto se l'amministrazione si astiene dal provvedere o se il provvedimento lesivo viene eliminato;
+- negli interessi pretensivi la dinamica è più **collaborativa**: il titolare pone in essere tutte le attività volte a stimolare l'esercizio del potere e a orientare la scelta dell'amministrazione, così da conseguire il bene della vita.
+
+Le due dinamiche si riflettono sulla struttura del procedimento:
+
+- nel caso di interessi oppositivi, il procedimento si avvia di solito d'ufficio, e la comunicazione di avvio del procedimento (art. 7 L. n. 241/1990) instaura il rapporto giuridico-amministrativo;
+- nel caso di interessi pretensivi, il procedimento si avvia su istanza di parte, che fa sorgere in capo all'amministrazione l'obbligo di procedere e di provvedere (art. 2, comma 1, L. n. 241/1990).
+
+Si riflettono anche sul processo, perché diverso è il bisogno di tutela: negli interessi oppositivi è legato alla **conservazione** del bene della vita, e l'annullamento del provvedimento lesivo è di regola sufficiente a soddisfarlo; negli interessi pretensivi è legato all'**acquisizione** del bene della vita, che l'annullamento del diniego da solo non assicura, sicché assumono rilievo l'azione avverso il silenzio e l'azione di adempimento (§ 11.3).
