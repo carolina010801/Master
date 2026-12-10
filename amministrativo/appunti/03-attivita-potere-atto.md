@@ -374,3 +374,32 @@ Per valutare l'incidenza del diritto europeo sull'interesse legittimo occorre co
 - i principi del **primato** e dell'**effettività** del diritto europeo impongono che le situazioni soggettive create e protette dalle fonti sovranazionali, una volta introdotte nell'ordinamento interno e qualificate secondo le sue categorie, non subiscano vuoti o diminuzioni di tutela al di sotto dello standard di effettività preteso dall'Unione.
 
 Non può tuttavia condividersi la tesi dell'incompatibilità con il diritto europeo dell'interesse legittimo e del criterio di riparto che ne deriva. La Corte di giustizia, in coerenza con il principio di **autonomia procedurale** degli Stati membri, ha escluso che il diritto dell'Unione incida sulle scelte nazionali relative alla qualificazione delle situazioni soggettive e alla conseguente individuazione del giudice competente, purché sia assicurata una tutela effettiva ed equivalente a quella prevista per le situazioni di diritto interno.
+
+### 11.9 Le figure intermedie: i diritti condizionati
+
+Nell'ampia categoria degli interessi legittimi sono state elaborate alcune distinzioni. Secondo un'impostazione tradizionale, tra diritto soggettivo e interesse legittimo si collocherebbe una categoria intermedia di **diritti condizionati**, in realtà interessi legittimi "mascherati" da diritti, distinti in:
+
+- **diritti risolutivamente condizionati**, destinati ad affievolirsi al verificarsi di una condizione risolutiva costituita dall'esercizio di un potere autoritativo a tutela del prioritario interesse pubblico. Vengono a loro volta distinti in originari e derivati;
+- **diritti sospensivamente condizionati**, il cui esercizio è subordinato all'adozione di un provvedimento dell'amministrazione.
+
+La categoria dei diritti risolutivamente condizionati trova storicamente fondamento nella giurisprudenza delle Sezioni Unite della Corte di cassazione. Secondo questa impostazione, l'emanazione di un atto espressione del potere autoritativo, ancorché illegittimo, comporta la **degradazione** del diritto soggettivo in interesse legittimo, tutelabile davanti al giudice amministrativo. Una volta annullato il provvedimento di ritiro illegittimo (annullamento, revoca, abrogazione), il diritto si riespande e il privato può agire davanti al giudice ordinario per il risarcimento del danno.
+
+### 11.10 Gli interessi partecipativi e procedimentali
+
+La natura per certi aspetti ibrida degli interessi partecipativi e procedimentali ha indotto buona parte della dottrina a interrogarsi sul loro inquadramento nella categoria degli interessi legittimi. Occorre anzitutto una premessa terminologica:
+
+- gli **interessi partecipativi** in senso stretto sono il complesso di poteri e facoltà riconosciuti in via generale dalla L. n. 241/1990 per consentire al privato coinvolto nell'azione amministrativa di interloquire con i pubblici poteri, orientandone il corretto esercizio;
+- gli **interessi procedimentali** in senso stretto consistono nella pretesa del soggetto coinvolto alla conclusione del procedimento con un provvedimento espresso, nel rispetto dei termini fissati dalla legge o dall'amministrazione (art. 2 L. n. 241/1990). In senso ampio, l'espressione indica anche il complesso di facoltà preordinate ad assicurare la partecipazione procedimentale.
+
+Il **mero interesse procedimentale**, cioè l'interesse alla correttezza della complessiva gestione del procedimento secondo le regole che lo governano, è una situazione meramente strumentale alla tutela di un interesse legittimo. Ne deriva che non è risarcibile in sé, ma rifluisce nella più generale considerazione dell'interesse legittimo pretensivo. Così, il danno da ritardo nella conclusione del procedimento (art. 2-*bis*, comma 1, L. n. 241/1990) è risarcibile quando lede il bene della vita cui il privato aspira; per il mero ritardo, nei procedimenti a istanza di parte, la legge prevede invece un **indennizzo** (art. 2-*bis*, comma 1-*bis*, L. n. 241/1990).
+
+Il rapporto tra il soggetto e il bene della vita costituisce il **lato interno** della posizione sostanziale di interesse legittimo; i poteri e le facoltà procedimentali nei confronti dell'amministrazione ne costituiscono il **lato esterno** (§ 11.4).
+
+Sulla natura dell'interesse procedimentale la dottrina ha elaborato quattro ricostruzioni, che lo qualificano come:
+
+- facoltà ricompresa nell'interesse legittimo;
+- autonoma tipologia di interesse legittimo;
+- diritto soggettivo;
+- *tertium genus* tra diritto soggettivo e interesse legittimo.
+
+L'adesione all'una o all'altra tesi ha conseguenze rilevanti in tema di riparto della giurisdizione.
