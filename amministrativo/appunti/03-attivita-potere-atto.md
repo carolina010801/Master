@@ -106,3 +106,54 @@ La dottrina distingue due tipologie di diritti potestativi:
 Nei diritti potestativi stragiudiziali l'iniziativa processuale spetta a chi subisce l'effetto nella propria sfera giuridica. Si determina così un'**inversione tra posizione sostanziale e posizione processuale** delle parti: il soggetto passivo diventa parte attiva ed è gravato dell'onere di contestare l'effetto, che altrimenti si consolida. La seconda tipologia tutela maggiormente chi subisce passivamente l'effetto, perché questo si produce solo dopo la verifica del giudice.
 
 Il potere amministrativo segue lo schema del diritto potestativo stragiudiziale: il provvedimento produce i suoi effetti senza un previo accertamento giudiziale, e spetta al privato che li subisce impugnarlo entro il termine di decadenza (sessanta giorni, art. 29 c.p.a.); in mancanza, il provvedimento diviene inoppugnabile e i suoi effetti si consolidano.
+
+## 6. Norme di azione e norme di relazione
+
+Secondo la classificazione tradizionale [Guicciardi], le norme che si riferiscono alla p.a. sono di due tipi:
+
+- le **norme di azione** disciplinano il potere amministrativo nell'interesse esclusivo della p.a.: mirano ad assicurare che gli atti siano emanati in conformità a parametri predeterminati e non hanno funzione di protezione degli interessi dei privati. Seguono lo schema norma-fatto-potere-effetto (§ 5.3) e segnano i **limiti interni** del potere, guidando l'attività dell'amministrazione;
+- le **norme di relazione** regolano i rapporti tra l'amministrazione e i privati, anche a garanzia di questi ultimi: definiscono direttamente l'assetto degli interessi e risolvono i conflitti tra cittadini e p.a. Segnano i **limiti esterni** del potere, tracciando il confine tra la sfera giuridica dei privati e quella dell'amministrazione, e seguono lo schema norma-fatto-effetto.
+
+Nell'impostazione tradizionale, alla violazione delle norme di relazione corrisponde la lesione di diritti soggettivi, alla violazione delle norme di azione quella di interessi legittimi. Oggi, tuttavia, si riconosce che anche le norme che disciplinano l'attività amministrativa hanno valenza relazionale, perché tutelano l'interesse del privato alla conservazione o al conseguimento di un **bene della vita**.
+
+## 7. Gli elementi della norma attributiva del potere
+
+### 7.1 Il soggetto competente
+
+In un sistema amministrativo multilivello, articolato in una molteplicità di apparati, ogni potere deve essere attribuito dalla norma in modo specifico alla titolarità di un solo soggetto. L'atto emanato da un soggetto o da un organo diverso da quello previsto è affetto dal vizio di **incompetenza**.
+
+### 7.2 Il fine pubblico
+
+Il **fine pubblico** è correlato all'**interesse pubblico primario** affidato alla cura dell'apparato titolare del potere. È indicato espressamente dalla norma attributiva o si ricava implicitamente dalla legge che disciplina la materia.
+
+### 7.3 I presupposti e i requisiti: poteri vincolati e discrezionali
+
+La norma individua poi i **presupposti** e i **requisiti sostanziali** in presenza dei quali il potere sorge e può essere esercitato. L'espressione «requisiti e presupposti richiesti dalla legge» è utilizzata dall'art. 19 L. n. 241/1990 con riferimento agli atti di consenso il cui rilascio dipende esclusivamente dal loro accertamento, senza margini di discrezionalità: tali atti sono sostituiti dalla **segnalazione certificata di inizio attività (SCIA)** presentata dall'interessato.
+
+Quanto all'ampiezza del potere, si collocano:
+
+- a un estremo, i **poteri integralmente vincolati**, in relazione ai quali l'amministrazione deve soltanto verificare, in modo quasi meccanico, se nella fattispecie concreta ricorrono tutti gli elementi indicati in modo univoco ed esaustivo dalla norma attributiva;
+- all'estremo opposto, i **poteri sostanzialmente in bianco**, che rimettono al titolare spazi molto ampi di apprezzamento, di valutazione delle fattispecie concrete e di determinazione delle misure necessarie per tutelare l'interesse pubblico.
+
+La **discrezionalità** emerge quando la norma autorizza, ma non obbliga, l'amministrazione a emanare un certo provvedimento.
+
+### 7.4 I concetti giuridici indeterminati
+
+Gli spazi di valutazione dei fatti costitutivi del potere sono tanto più ampi quanto più la norma ricorre a **concetti giuridici indeterminati**, cioè definisce presupposti e requisiti con formule linguistiche che non consentono di accertarne in modo univoco il verificarsi in concreto. Essi sono di due tipi:
+
+- i **concetti empirici o descrittivi**, che si riferiscono al modo di essere di una situazione di fatto e implicano giudizi di carattere tecnico-scientifico: coprono l'area delle **valutazioni tecniche**;
+- i **concetti normativi o di valore**, che contengono un elemento di soggettività e implicano giudizi di valore: coprono l'area della **discrezionalità amministrativa**.
+
+La difficoltà sta nel tracciare con precisione questi confini, cioè nello stabilire quando si passa dal giudizio certo a quello problematico e opinabile.
+
+### 7.5 La forma, il procedimento e il tempo
+
+La norma attributiva prescrive anche i requisiti formali degli atti e le modalità di esercizio del potere, indicando la sequenza degli atti e degli adempimenti necessari per l'emanazione del provvedimento finale, che dà vita al **procedimento amministrativo**.
+
+Può disciplinare inoltre l'elemento temporale, fissando un termine per l'avvio del procedimento o un termine massimo per la sua conclusione (art. 2 L. n. 241/1990), nonché i tempi per l'adozione degli atti endoprocedimentali.
+
+### 7.6 Gli effetti e gli interessi protetti
+
+Infine, la norma individua in astratto gli effetti giuridici prodotti dal provvedimento emanato all'esito del procedimento. In generale, i provvedimenti possono costituire, modificare o estinguere situazioni giuridiche di cui sono titolari i destinatari.
+
+Di rado, invece, la norma attributiva menziona tutti gli interessi privati qualificabili come interessi legittimi: ne deriva talora l'incertezza della distinzione tra interessi legittimi e **interessi di fatto**.
