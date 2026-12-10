@@ -72,3 +72,37 @@ La dottrina distingue tra atto amministrativo e provvedimento amministrativo.
 L'**atto amministrativo** è ogni dichiarazione di volontà, di desiderio, di conoscenza o di giudizio compiuta da un soggetto della p.a. nell'esercizio di una potestà amministrativa [Zanobini].
 
 Il **provvedimento amministrativo** costituisce la sottocategoria più importante degli atti amministrativi. Può essere definito come la manifestazione di volontà espressa dall'amministrazione titolare del potere all'esito di un procedimento, volta alla cura in concreto di un interesse pubblico e diretta a produrre in modo unilaterale effetti giuridici nei rapporti esterni (§ 3.1).
+
+## 5. Il rapporto tra potere amministrativo e interesse legittimo
+
+### 5.1 La dimensione relazionale del potere
+
+La funzione di amministrazione attiva pone la p.a. titolare del potere in una relazione con i soggetti privati destinatari del provvedimento. Il rapporto tra **potere amministrativo** e **interesse legittimo** costituisce un vero e proprio rapporto giuridico, i cui caratteri si chiariscono muovendo dalle categorie generali delle situazioni giuridiche soggettive.
+
+### 5.2 Diritto soggettivo, potestà e diritto potestativo
+
+Secondo la definizione tradizionale, il **diritto soggettivo** è il potere di agire, riconosciuto e garantito dall'ordinamento, per soddisfare un proprio interesse. Esso comprende una serie di **facoltà**, che ne costituiscono l'estrinsecazione. Alla titolarità del diritto corrisponde, a seconda dei casi:
+
+- un **dovere** generico e negativo di astensione, cioè di non interferire nell'esercizio del diritto o di non turbarlo;
+- un **obbligo** giuridico, cioè il dovere positivo di tenere un determinato comportamento o svolgere una determinata attività.
+
+Diversa è la **potestà**, attribuita al soggetto per la soddisfazione di un interesse altrui (ad esempio, la responsabilità genitoriale, art. 316 c.c.). Si tratta di un potere-dovere: il titolare è tenuto a esercitarlo secondo criteri non di pieno, ma di prudente arbitrio.
+
+Una particolare categoria di diritti soggettivi è il **diritto potestativo**: il potere attribuito a un soggetto di produrre un effetto giuridico nella sfera giuridica altrui con una propria manifestazione unilaterale di volontà.
+
+### 5.3 I due schemi di produzione degli effetti giuridici
+
+La produzione degli effetti giuridici segue di regola lo schema **norma-fatto-effetto**, tipico delle relazioni costruite in termini di diritto soggettivo e obbligo: al verificarsi del fatto previsto dalla norma, l'effetto si produce automaticamente.
+
+L'ordinamento conosce anche lo schema **norma-fatto-potere-effetto**: il verificarsi di un fatto concreto conforme alla norma attributiva del potere fa sorgere in capo a un soggetto la possibilità di produrre, mediante una dichiarazione di volontà, l'effetto giuridico previsto dalla fattispecie normativa. Tra fatto ed effetto si interpone, quindi, un elemento ulteriore: il potere.
+
+### 5.4 Diritti potestativi stragiudiziali e a necessario esercizio giudiziale
+
+La dottrina distingue due tipologie di diritti potestativi:
+
+- i **diritti potestativi stragiudiziali**, nei quali l'effetto discende direttamente dalla manifestazione di volontà del titolare: il potere è unilaterale e autosufficiente (ad esempio, il recesso unilaterale dal contratto, art. 1373 c.c.);
+- i **diritti potestativi a necessario esercizio giudiziale**, nei quali il prodursi dell'effetto presuppone, oltre alla dichiarazione di volontà del titolare, un previo accertamento giudiziale della sussistenza, nel caso concreto, degli elementi previsti in astratto dalla fattispecie normativa (ad esempio, l'annullamento del contratto).
+
+Nei diritti potestativi stragiudiziali l'iniziativa processuale spetta a chi subisce l'effetto nella propria sfera giuridica. Si determina così un'**inversione tra posizione sostanziale e posizione processuale** delle parti: il soggetto passivo diventa parte attiva ed è gravato dell'onere di contestare l'effetto, che altrimenti si consolida. La seconda tipologia tutela maggiormente chi subisce passivamente l'effetto, perché questo si produce solo dopo la verifica del giudice.
+
+Il potere amministrativo segue lo schema del diritto potestativo stragiudiziale: il provvedimento produce i suoi effetti senza un previo accertamento giudiziale, e spetta al privato che li subisce impugnarlo entro il termine di decadenza (sessanta giorni, art. 29 c.p.a.); in mancanza, il provvedimento diviene inoppugnabile e i suoi effetti si consolidano.
