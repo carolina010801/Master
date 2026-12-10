@@ -245,3 +245,52 @@ La distinzione tra legittimità e merito rileva in più contesti:
 - nei **controlli amministrativi**: i controlli di legittimità sono finalizzati, eventualmente, all'annullamento degli atti illegittimi; i controlli di merito sono volti a modificare o sostituire l'atto controllato;
 - nel **processo amministrativo**: il codice del processo amministrativo distingue la giurisdizione di legittimità dalla giurisdizione con cognizione estesa al merito, nell'esercizio della quale il giudice amministrativo può sostituirsi all'amministrazione (artt. 7, comma 6, e 134 c.p.a.);
 - nella **responsabilità amministrativa** dei pubblici funzionari per il danno erariale, rimessa alla giurisdizione della Corte dei conti: l'art. 1, comma 1, L. n. 20/1994 fa salva l'insindacabilità nel merito delle scelte discrezionali.
+
+## 11. L'interesse legittimo
+
+### 11.1 Fondamento costituzionale e rilevanza della distinzione dal diritto soggettivo
+
+L'**interesse legittimo** trova riconoscimento costituzionale nelle disposizioni dedicate alla tutela giurisdizionale: l'art. 24 Cost. (tutti possono agire in giudizio per la tutela dei propri diritti e interessi legittimi), l'art. 103 Cost. (giurisdizione del Consiglio di Stato e degli altri organi di giustizia amministrativa per la tutela degli interessi legittimi e, in particolari materie indicate dalla legge, anche dei diritti soggettivi) e l'art. 113 Cost.
+
+La distinzione tra diritto soggettivo e interesse legittimo ha assunto tradizionalmente rilievo sotto due profili:
+
+- è stata assunta a **criterio di riparto della giurisdizione**: al giudice ordinario spetta la giurisdizione sui diritti soggettivi, al giudice amministrativo quella sugli interessi legittimi;
+- è servita a delimitare l'ambito della **responsabilità civile** della p.a., un tempo limitata alla lesione dei diritti soggettivi.
+
+La Corte costituzionale (n. 204/2004) ha ribadito che la giurisdizione amministrativa ha per oggetto gli interessi legittimi e, nelle materie di giurisdizione esclusiva, i diritti soggettivi solo quando sono connessi e intrecciati con interessi legittimi in un rapporto nel quale l'amministrazione agisce in veste di autorità.
+
+### 11.2 Le ricostruzioni tradizionali
+
+Dell'interesse legittimo sono state proposte varie ricostruzioni, oggi superate:
+
+- l'interesse legittimo come diritto soggettivo fatto valere nei confronti della p.a.;
+- l'interesse legittimo come interesse di mero fatto;
+- l'interesse legittimo come **diritto affievolito**, cioè come diritto soggettivo che degrada per effetto dell'esercizio del potere.
+
+Altre ricostruzioni tradizionali sottolineano la posizione subalterna e ancillare dell'interesse privato rispetto a quello pubblico: solo in presenza di un diritto soggettivo l'interesse del privato a un bene della vita riceve una tutela diretta e immediata dall'ordinamento. Su questa impostazione si fonda la fortunata definizione dell'interesse legittimo come **interesse occasionalmente protetto** da una norma volta a tutelare in modo diretto e immediato l'interesse pubblico.
+
+In questa prospettiva l'interesse legittimo si distingue dal diritto soggettivo perché l'acquisizione o la conservazione del bene della vita non è assicurata immediatamente dalla norma, che tutela direttamente solo l'interesse pubblico, ma passa attraverso l'esercizio del potere amministrativo, senza alcuna garanzia del risultato.
+
+### 11.3 La crisi dell'impostazione tradizionale
+
+La dottrina ha criticato le definizioni tradizionali, mettendone in luce la connotazione ideologica: esse riflettono una visione autoritaria dei rapporti tra Stato e cittadino, fondata sul postulato della generale sovraordinazione della p.a., che in quanto preposta alla cura dell'interesse pubblico si colloca al di sopra del cittadino. È stata criticata anche la tesi secondo cui la norma di azione tutela il privato tutt'al più in via indiretta e occasionale (§ 6).
+
+L'impostazione tradizionale è entrata in crisi con l'emergere di una nuova sensibilità:
+
+- la Costituzione attribuisce a diritti soggettivi e interessi legittimi **pari dignità**, e a entrambi l'ordinamento deve assicurare una tutela piena ed effettiva;
+- l'interesse legittimo ha acquisito una valenza sostanziale con l'affermazione della sua **risarcibilità** da parte delle Sezioni Unite della Corte di cassazione (n. 500/1999);
+- la Corte costituzionale (n. 204/2004) ha chiarito che il risarcimento del danno non è una materia autonoma, ma uno strumento di tutela ulteriore con funzione **rimediale**, utilizzabile anche a tutela degli interessi legittimi;
+- il bene della vita correlato all'interesse legittimo trova tutela anche attraverso l'**azione di adempimento**, cioè la condanna dell'amministrazione al rilascio del provvedimento richiesto (artt. 31, comma 3, e 34, comma 1, lett. c, c.p.a.).
+
+Il baricentro si sposta quindi dal collegamento con l'interesse pubblico a quello con l'**utilità finale** o bene della vita, che il titolare dell'interesse legittimo mira a conservare o ad acquisire. La Corte di cassazione ha sottolineato che l'interesse legittimo va perdendo la sua tradizionale funzione meramente famulativa e ancillare rispetto all'interesse pubblico.
+
+### 11.4 La nozione attuale
+
+Sulla stessa linea, il Consiglio di Stato ha definito l'interesse legittimo come la posizione di vantaggio riservata a un soggetto in relazione a un bene della vita interessato dall'esercizio del potere pubblicistico, che si compendia nell'attribuzione a tale soggetto di poteri idonei a influire sul corretto esercizio del potere, in modo da rendere possibile la realizzazione o la difesa dell'interesse al bene.
+
+In sintesi, l'interesse legittimo è la situazione giuridica soggettiva, correlata al potere della p.a. e tutelata in modo diretto dalla norma attributiva del potere, che attribuisce al titolare una serie di poteri e facoltà volti a influire sull'esercizio del potere allo scopo di conservare o acquisire un bene della vita. Il titolare fa valere nei confronti dell'amministrazione la pretesa a che il potere sia esercitato in modo legittimo e, per quanto possibile, in senso conforme al suo interesse sostanziale.
+
+L'interesse legittimo presenta quindi:
+
+- una **dimensione passiva**, di soggezione al potere esercitato;
+- una **dimensione attiva**, di pretesa al corretto esercizio del potere, cui corrispondono poteri e facoltà nei confronti dell'amministrazione da far valere nel procedimento e in sede giurisdizionale.
