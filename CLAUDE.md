@@ -23,3 +23,10 @@ Questo ambiente serve esclusivamente alla redazione dei temi assegnati settimana
 
 - Un file Markdown per tema, in una cartella per materia: `civile/`, `penale/`, `amministrativo/`.
 - Nome file: `AAAA-MM-GG-titolo-breve.md`, con la traccia riportata in testa.
+
+## Manuale di politiche pubbliche
+
+- L'ambiente ospita anche il manuale di studio di politiche pubbliche (Master «Next Generation PA», Roma Tre), in un unico file: `politiche-pubbliche/manuale.md`.
+- La base sono i due manuali tratti dai materiali di lezione; l'utente detta via via le parti tratte dal libro, che vanno integrate nel punto pertinente del manuale (non accodate), segnalando doppioni o incongruenze.
+- Valgono le stesse regole sulle fonti: nessun autore, dato o riferimento inventato; i dubbi si segnalano all'utente invece di correggere d'iniziativa.
+- L'indice e la struttura definitiva si sistemano passo passo, su indicazione dell'utente.
