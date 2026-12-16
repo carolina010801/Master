@@ -141,6 +141,22 @@ Si tratta di un oggetto complesso, che richiede una disciplina pluralistica. Le 
 
 Quanto al tipo di approccio, si distingue tra *policy studies* e *policy analysis*. I primi sono analisi critiche complessive, descrittive e interpretative, che cercano di capire come e perché le politiche nascono e si trasformano. La seconda comprende analisi orientate alla progettazione concreta delle politiche, tendenzialmente prescrittive, che cercano di indicare quale soluzione adottare.
 
+### Approccio positivo e approccio normativo: analisi e valutazione
+
+Nel modo in cui chi studia le politiche pubbliche legge la realtà si distinguono un **approccio positivo** e un **approccio normativo**.
+
+L'**approccio positivo** ha finalità eminentemente **descrittive**, cioè dire come stanno le cose senza prendere posizione sul piano valoriale, ed **esplicative**, cioè provare a spiegare perché stanno così. Quando ci si riferisce all'approccio positivo si parla di **analisi delle politiche**. L'analista è un **osservatore esterno**: coglie la strumentalità della politica rispetto alle strategie dei vari attori e indica le ragioni soggettive che la sostengono.
+
+L'**approccio normativo** mira invece a suggerire **come le politiche dovrebbero essere**: in questo caso si parla di **valutazione delle politiche**. Valutare una politica non significa giudicarla alla stregua dei valori di cui il valutatore può essere portatore come persona, come cittadino, come militante di un partito e così via: quelli sono giudizi di tipo morale o politico. Il valutatore incontra infatti dei **vincoli posti dal policy maker**; altrimenti la sua attività ricadrebbe nel calderone dell'attivismo politico.
+
+L'approccio valutativo si limita perciò a una **normatività condizionale e tecnica**: se il policy maker intende perseguire un certo obiettivo e chiede una valutazione *ex ante*, il valutatore potrà suggerire le opzioni più idonee, spingendosi talvolta a chiedere al politico di precisare meglio i propri obiettivi, o a mostrare che questi sono realizzabili o irrealizzabili.
+
+| | Approccio positivo | Approccio normativo |
+|---|---|---|
+| Finalità | Descrivere e spiegare come stanno le cose | Suggerire come le politiche dovrebbero essere |
+| Attività | Analisi delle politiche | Valutazione delle politiche |
+| Posizione dello studioso | Osservatore esterno, senza prese di posizione valoriali | Normatività condizionale e tecnica, entro i vincoli posti dal policy maker |
+
 ## 3. Tipi di politiche pubbliche
 
 ### Dalle classificazioni alle tipologie
