@@ -45,6 +45,46 @@ Una definizione sintetica, proposta da Gloria Regonini, descrive le politiche pu
 
 Tre definizioni classiche aiutano a coglierne le diverse sfumature. Per Thomas Dye una politica pubblica è qualsiasi cosa un governo scelga di fare o di non fare: anche l’inazione è una scelta di policy. Per William Jenkins è un insieme di decisioni interrelate, prese da uno o più attori politici, sulla selezione di obiettivi e di mezzi, all’interno del loro potere di decidere. Per James Anderson è un corso di azione che un attore o un gruppo di attori segue per gestire un problema di specifico interesse. La prima definizione sottolinea il ruolo del governo e della scelta, la seconda il carattere processuale e la pluralità di decisioni, la terza l’orientamento a un problema.
 
+### Politica pubblica e diritto: un oggetto multidisciplinare
+
+Il concetto di politica pubblica non è facile da enucleare, tanto che in letteratura se ne trovano definizioni molto differenti. Le politiche pubbliche hanno ovviamente un **fondamento giuridico** e si servono anche della statuizione di precetti giuridici, ma non possono essere ridotte a mere previsioni normative. Le norme prevedono certamente le condotte coerenti con la politica, ma **fattibilità, efficacia e impatto** sfuggono all'approccio meramente giuridico. È perciò necessario applicare le **scienze sociali**, con un orientamento empirico. La figura professionale dell'**analista o valutatore delle politiche pubbliche** non coincide infatti con quella del giurista: all'analista è richiesto uno studio necessariamente **multidisciplinare**.
+
+### Le componenti essenziali di una politica pubblica
+
+Le componenti essenziali di una politica pubblica sono, approssimativamente, le seguenti:
+
+1. uno o più **obiettivi generali ufficiali**, dotati di una certa stabilità nel tempo, che si riconnettono anche alla collocazione della policy in un certo ambito o settore di intervento;
+2. la precisazione dei **mezzi** che consentirebbero il raggiungimento degli obiettivi;
+3. una qualche **teoria** circa l'idoneità dei mezzi prescelti rispetto agli obiettivi;
+4. il riferimento a un qualche criterio di **interesse pubblico**;
+5. l'**imputazione a un'autorità pubblica** dotata della possibilità di ricorrere, in ultima istanza, all'uso legittimo della coercizione: la policy deve cioè essere adottata da un'autorità di questo tipo.
+
+#### Gli obiettivi
+
+Partendo dagli obiettivi, esistono svariati **settori di policy**, e in ciascuno di essi le autorità pubbliche svolgono determinate attività. La distinzione tra un settore e l'altro non è sempre nettissima e possono esservi sovrapposizioni. Gli obiettivi sono inscindibili dal settore di appartenenza, anche se non sempre coincidono con esso. Ne segue che, per individuare una policy, non basta la sua collocazione settoriale: sono necessarie anche le sue **specifiche finalità ufficiali**. Se cambiano le finalità, cambia anche la policy.
+
+Le policies ben fatte dovrebbero avere obiettivi **espliciti, chiari, precisi, non contraddittori tra loro, gerarchizzati ed espressi in termini di risultati attesi**. Spesso, però, gli obiettivi sono generici, ambigui, compromissori o contraddittori. Inoltre, accanto agli obiettivi dichiarati, vi sono spesso **obiettivi nascosti o latenti**. È raro, anzi, che manchino: accade solo quando vi è perfetta coincidenza tra l'obiettivo dichiarato e l'intento che anima il *policy maker*, un caso alquanto raro. Per capire e spiegare la realtà delle politiche pubbliche, gli obiettivi latenti sono importanti quanto quelli dichiarati.
+
+#### I mezzi e le politiche simboliche
+
+I mezzi sono **dotazioni finanziarie**, ma possono essere anche **strumenti privi di costo monetario**. Una buona politica pubblica non è necessariamente quella che dispone di abbondanti mezzi finanziari, né è cattiva quella che non ne ha: vi sono policies con molto denaro speso male, e può accadere anche il contrario. I mezzi, dunque, non sono solo ed esclusivamente finanziari: ciò che conta davvero è **modificare la struttura degli incentivi** cui sono sottoposti i soggetti ai quali la policy si rivolge.
+
+È possibile perfino che i mezzi manchino del tutto: si parla allora di **politiche simboliche**. Una politica simbolica è posta in essere da soggetti che annunciano una certa modificazione della realtà, sapendo però che le cose non andranno in quel modo. Il contrario delle politiche simboliche sono le **politiche provviste di mezzi**, cioè di mezzi sufficienti a provocare una reale e apprezzabile modificazione dell'ambito cui si dirige l'intervento. Una politica simbolica in senso stretto resta comunque una politica a tutti gli effetti: può essere promossa, per esempio, con l'intento di rassicurare una certa fascia di soggetti. I mezzi sono quindi una componente importante, ma non necessariamente presente.
+
+#### La teoria sul rapporto tra mezzi e obiettivi
+
+La scelta di mezzi appropriati in sede di progettazione della policy dipende sia dal **possesso di teorie** sul rapporto tra mezzi e obiettivi, sia dalla loro **validità**. Si può avere una teoria sulla situazione e una connessa teoria su come intervenire; ma se queste sono errate, la progettazione non imboccherà comunque la via giusta. Guardando alle policies così come sono in concreto, in certi casi le teorie mancano del tutto, in altri possono essere semplicistiche e infondate.
+
+Non bisogna poi credere che le teorie avanzate dagli specialisti siano sempre e soltanto descrizioni oggettive e tecniche della realtà, dalle quali discendano in modo altrettanto oggettivo e tecnico le ricette sul da farsi. Ne deriva l'accettazione di certi livelli di rischio, che è una **scelta pratica e, in senso lato, politica**.
+
+#### L'interesse pubblico
+
+Tra gli elementi costitutivi di una politica pubblica si potrebbe includere l'**interesse pubblico**, inteso come interesse collettivo e comune. Si tratta però di un concetto non univoco: è auspicabile, ed è frequente, che ricorra, ma **non è una componente necessaria** della politica pubblica.
+
+#### Una definizione di sintesi
+
+Circoscritti gli elementi che la compongono, la policy può essere intesa come **una dichiarazione di intenzione da parte di un'autorità pubblica, munita della possibilità di ricorrere alla coercizione legittima, che afferma di voler intraprendere un qualche tipo di intervento volto a cambiare la situazione esistente, spesso sulla base di un'interpretazione teorica di essa**.
+
 ### Che cosa una politica pubblica non è
 
 Il concetto di politica pubblica va distinto da altri concetti vicini. Una politica non coincide con una singola decisione, perché indica qualcosa di più ampio: una pluralità di decisioni e di azioni collegate nel tempo. Non coincide neppure con i cambiamenti generali della società, perché indica qualcosa di più circoscritto, legato a un problema e a un intervento pubblico. Non coincide con un programma, e soprattutto non coincide con una legge. Pur fondandosi spesso su elementi normativi, la politica pubblica non è un fenomeno oggettivo e tangibile come un testo di legge: è una ricostruzione analitica di un insieme di eventi.
@@ -52,6 +92,28 @@ Il concetto di politica pubblica va distinto da altri concetti vicini. Una polit
 Il rapporto tra politiche e leggi merita attenzione. Esistono politiche senza leggi, perché l’attuazione di una politica è cosa diversa dall’applicazione di una legge e si può attuare una politica senza nuove disposizioni normative. Esistono anche leggi senza politiche: molte leggi non hanno alcuna conseguenza pratica e restano sulla carta, senza tradursi in azione pubblica.
 
 Le politiche pubbliche si possono allora intendere come un modo per collegare tra loro eventi eterogenei, che avvengono in contesti istituzionali diversi, si sviluppano su lunghi periodi di tempo, coinvolgono molti protagonisti e sono unificati da un solo dato: sono tentativi di fronteggiare un problema collettivo, oppure di lasciare le cose come stanno.
+
+### Politica pubblica, piani, programmi, direttive e progetti
+
+Occorre poi precisare ciò che distingue una politica pubblica dagli interventi più circoscritti di gestione dei processi di cambiamento che essa include in sé: **piani, programmi, direttive e progetti**.
+
+**Il piano.** Il termine *pianificazione* indica il processo con cui un'impresa, una collettività o un'autorità statale precisa certi obiettivi da raggiungere, individuando nel contempo i mezzi e le tappe per la loro realizzazione e i metodi per concretizzarli. In questa visione la pianificazione tende a sussumere sotto di sé anche le singole politiche. Esistono i cosiddetti **piani settoriali**, che riguardano in genere un ambito di applicazione o un arco temporale definito, come i piani sanitari. Un piano riguarda un settore di policy, trattato in modo auspicabilmente completo e organico, stabilendo priorità e allocando risorse con riferimento a un arco temporale. Il piano dovrebbe quindi essere una **specificazione degli obiettivi, dei mezzi e dei percorsi attuativi della policy**.
+
+**Il programma.** Programma e piano non sono sinonimi. Il piano può essere inteso come la previsione il più possibile completa delle azioni che l'amministrazione intende compiere nelle sue varie articolazioni, con la relativa dotazione di risorse. Il programma, invece, è formulato da un soggetto governativo o anche da agenzie non governative, e la sua definizione dipende dalle autorità che ne sono responsabili. In base all'estensione si possono distinguere, in senso discendente, programmi che coprono un intero settore, programmi che si concentrano su un solo segmento, programmi che comprendono un pacchetto di progetti e programmi di vaste dimensioni.
+
+**La direttiva.** Un altro modo per specificare gli obiettivi della policy è la direttiva adottata dall'esecutivo. È rivolta all'amministrazione esecutrice, dispone nel dettaglio i comportamenti da tenere e indica gli obiettivi da raggiungere in un arco di tempo determinato e da parte di soggetti determinati. A differenza del piano e del programma, la direttiva **non apporta di per sé poste finanziarie**: indica condotte da tenere, dal cui corretto adempimento può poi discendere l'allocazione di risorse predisposte indipendentemente.
+
+**Il progetto.** I progetti si collocano su un versante più particolare e operativo. Il progetto indica una serie di attività volte a raggiungere **obiettivi chiaramente specificati, in un periodo di tempo definito e con un budget ben definito**. Può essere attuato da un attore pubblico, il che dovrebbe garantire che il raggiungimento dello specifico obiettivo contribuisca al raggiungimento degli obiettivi delle policies nazionali.
+
+**Schema.** La politica pubblica si può immaginare come un diagramma che contiene i vari piani pluriennali; nel piano pluriennale si distinguono i programmi, a loro volta articolati in progetti; accanto al piano pluriennale si collocano le direttive.
+
+```
+Politica pubblica
+├── Piano pluriennale
+│   └── Programmi
+│       └── Progetti
+└── Direttive (accanto al piano)
+```
 
 ### I tratti distintivi delle politiche pubbliche
 
