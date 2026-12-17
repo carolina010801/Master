@@ -284,7 +284,15 @@ Concluso il processo di formazione dell'agenda, con l'ingresso di un problema di
 - quali sono le opzioni disponibili per raggiungere questi obiettivi?
 - quali sono i costi e i benefici di ciascuna opzione?
 
-La **selezione** consiste nel **restringimento delle diverse alternative alle opzioni accettabili per i *policy makers***.
+La **selezione** consiste nel **restringimento delle diverse alternative alle opzioni accettabili per i *policy makers***, fino al punto in cui ne resta una sola, o ne restano solo alcune, tra le quali i *policy makers* effettueranno poi la decisione finale.
+
+Può accadere che, nella fase di individuazione e di analisi delle alternative, **non si arrivi a una decisione formale**. In primo luogo possono crearsi **conflitti o pressioni** di vario genere; inoltre la formulazione **non è necessariamente limitata a un solo insieme di attori**: possono esservi più gruppi che propongono soluzioni contrastanti.
+
+In una visione che integra i due approcci, l'**analisi delle strutture di potere** che accompagnano i processi formulativi deve essere sviluppata con una **prospettiva dinamica**, capace di individuare:
+- gli **elementi strutturali** della distribuzione del potere;
+- gli **elementi contingenti**, legati alla capacità degli attori che, meno dotati di **rendite di posizione**, utilizzano altre risorse per influenzare le attività formulative.
+
+**Il policy design.** Secondo **Ingram e Schneider**, il ***policy design*** comprende il **contenuto e la sostanza** di una politica pubblica, gli **strumenti** e le altre caratteristiche dell'**architettura della policy**. L'obiettivo è analizzare le diverse strutture logiche dei processi decisionali attraverso la **comparazione**, **valutare *ex ante* ciascuna alternativa** e orientare di conseguenza le azioni concrete. La prospettiva del *policy design* è dunque un approccio volto alla **ricerca di soluzioni realisticamente attuabili**, attraverso lo sviluppo di strumenti capaci di comparare i possibili percorsi d'azione e di indirizzare la scelta finale dei *policy makers*.
 
 ### Le reti di policy nella formulazione
 
