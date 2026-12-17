@@ -334,17 +334,45 @@ Accanto ai **decisori in senso formale** vi sono i **decisori in senso sostanzia
 
 Una razionalità **non costituisce di per sé una spiegazione**, ma aiuta a individuare, collocare e coordinare tra loro in forma specifica le ragioni che dovranno a loro volta spiegare la decisione. Ciò che spiega la decisione è infatti la **prevalenza di certe ragioni** nella deliberazione; ma l'adesione a esse da parte dell'attore, e in generale la sua collocazione entro una data razionalità, sono sempre **revocabili**: resta possibile che l'attore modifichi alcune delle condizioni. Se un attore sceglie in modo diverso da quello che ci saremmo aspettati, vuol dire che aderisce a una razionalità diversa da quella ipotizzata. Non significa, quindi, che abbia agito in modo irrazionale, ma che ha agito secondo una razionalità diversa da quella strettamente utilitaristica. Spesso la **complessità del policy process** dipende proprio da questo.
 
-### La decisione
+### La terza fase: la decisione (*decision making*)
+
+**Che cosa si intende per decisione.** Quando si parla di decisione nel campo delle politiche pubbliche non si fa riferimento a una teoria generale della decisione, ma a un **processo che struttura il campo della scelta riducendo le opzioni concretamente disponibili** e che porta all'**adozione formale di una certa policy** o, viceversa, alla **non-decisione**. La fase decisionale individua un momento ben preciso del *policy cycle*, che comporta la **scelta tra un numero ristretto di alternative**. Rispetto alle altre fasi del ciclo, il *decision making* è ristretto a un **numero limitato di attori** (politici, giudici e funzionari di governo) dotati del potere di prendere **decisioni autoritative** nell'area in questione.
 
 La decisione è lo stadio più propriamente politico del ciclo ed è riservata agli attori istituzionali. Consiste nel conferire autorità pubblica a un programma d’azione. Anche qui le cose sono meno semplici di quanto sembri: esistono le non-decisioni, cioè le scelte di non intervenire o di non affrontare un problema; spesso la decisione formale è solo la ratifica di accordi presi informalmente altrove; l’autorità decisionale varia in base all’assetto istituzionale. Per descrivere come si decide si usano tre modelli principali: quello razionale, nelle due versioni sinottica e a razionalità limitata, quello incrementale e quello del bidone dei rifiuti.
 
+Esistono diversi **modelli di *decision making***, che funzionano come **schemi concettuali** per cogliere specifici aspetti del processo decisionale.
+
+#### Il modello razionale sinottico
+
 Il **modello razionale sinottico** presuppone certezza sui mezzi, sulle informazioni e sugli esiti. Il decisore raccoglie le informazioni e fissa priorità e obiettivi, esplora tutte le alternative, valuta costi e benefici di ciascuna e sceglie i mezzi che minimizzano i costi e massimizzano i benefici. Il decisore è unitario, l’analisi è completa e il criterio è l’ottimizzazione.
+
+La decisione è considerata il **risultato finale di un processo di massimizzazione**, che porta all'adozione dei mezzi migliori per raggiungere un dato obiettivo di policy. Il processo si articola in una serie di fasi:
+1. si fissano gli **obiettivi** per risolvere un problema;
+2. si esaminano le **strategie alternative** per raggiungerli;
+3. si valutano le **conseguenze** di ciascuna strategia, considerando la probabilità che ciascuna conseguenza si verifichi;
+4. si **sceglie** la strategia ritenuta più efficace ed efficiente per raggiungere gli obiettivi prefissati.
+
+Il modello razionale considera dunque la decisione come un **calcolo basato sul principio di massimizzazione**, per cui la scelta finale è la ***one best way***. A questo modello si contrappone la **razionalità di tipo sostanziale**, che stimola nelle amministrazioni il passaggio dalla figura del **burocrate**, incline ad attenersi alla conformità formale degli atti giuridici, a quella del **manager** attento agli effetti sociali delle proprie azioni. Il metodo razionale ha maggiori probabilità di essere applicato con successo in presenza di **decisioni di piccola portata** che riguardano **temi poco controversi**.
+
+#### La razionalità limitata di Simon
 
 Il **modello della razionalità limitata**, elaborato da Herbert Simon e poi con James March, parte dalla constatazione che è impossibile raccogliere davvero tutte le informazioni. Il decisore svolge una ricerca ampia ma non esaustiva di dati, alternative e conseguenze, e decide sulla base di quanto ha raccolto; quando emergeranno nuove informazioni o soluzioni potrà tornare sulla politica e riformularla. L’analisi è sequenziale e il criterio non è l’ottimo ma la soddisfazione: si sceglie la prima alternativa che raggiunge il livello di aspirazione.
 
+**Simon** ha criticato il modello razionale, da lui definito **«olimpico»**, sostenendo che il comportamento degli esseri umani si discosta da quello predetto dalla razionalità ottimale classica, e ha messo in evidenza i **limiti della capacità umana di svolgere un calcolo perfettamente razionale**. L'***administrative man*** conosce solo alcune tra le alternative possibili e si accontenta di una **soluzione soddisfacente**, non massimizzante. La razionalità è dunque **limitata**, perché la complessità dell'ambiente è smisuratamente più grande delle capacità computazionali dell'individuo (si veda anche il paragrafo sulla razionalità degli attori).
+
+#### Il modello incrementale di Lindblom
+
 Il **modello incrementale**, proposto da Charles Lindblom, considera poco realistici i modelli razionali. Le decisioni vengono assunte per rispondere a problemi e rimediare a difetti, da più decisori che cercano di «cavarsela al meglio» (*muddling through*). Le politiche sono il frutto di interazione, negoziato e compromesso tra attori diversi e tendono a discostarsi il meno possibile da quelle esistenti: si considerano poche alternative e si sceglie quella che cambia solo marginalmente lo *status quo*. Le politiche sono così il risultato di continue revisioni e aggiustamenti. Il criterio decisionale è l’accordo, raggiunto per mutuo aggiustamento tra decisori «partigiani». Al modello sono state rivolte critiche di conservatorismo e di scarsa capacità analitica, alle quali Lindblom ha successivamente replicato.
 
+Anche **Lindblom** si oppone alla teoria razionale: descrive il processo decisionale delle politiche pubbliche come un **processo politico fatto di negoziazioni e compromessi** tra *decision makers* portatori di interessi diversi, ciascuno dei quali conduce un'**analisi parziale e semplificata** dei problemi. Inoltre, in molte aree di policy i decisori **non sono in grado di scegliere i mezzi in base agli obiettivi** che si sono prefissati.
+
+Secondo il modello incrementale, i *decision makers* aspirano a **ciò che di volta in volta è concretamente realizzabile**, cercando di risolvere i problemi a portata di mano piuttosto che di raggiungere obiettivi ambiziosi. Il processo decisionale procede quindi **per tentativi e in modo parziale**: è un **processo continuo di comparazioni**, e i cambiamenti rispetto allo *status quo* sono **incrementali**. Quanto minore è la distanza tra le nuove decisioni e quelle passate, tanto più facile è il giudizio sulla bontà della soluzione. La razionalità non è garantita *a priori* dal calcolo, ma **scaturisce da un processo interattivo** fatto di **comparazioni limitate e successive**. Questo modello sembra descrivere bene i processi decisionali delle amministrazioni pubbliche.
+
+#### Il modello del bidone della spazzatura (*garbage can*)
+
 Il **modello del bidone dei rifiuti** (*garbage can*), elaborato da Cohen, March e Olsen, descrive processi decisionali molto complessi e privi di razionalità. Le preferenze degli attori non sono stabili, coerenti né date in anticipo; la partecipazione è fluida e l’attenzione incostante. Le occasioni di scelta sono come bidoni in cui gli attori gettano alla rinfusa problemi e soluzioni, che si accoppiano in modo casuale: la decisione dipende dall’incontro fortuito, e soprattutto dalla simultaneità, di un problema e di una soluzione. Il modello è un’estremizzazione, ma chiarisce che anche decisioni importanti possono essere prese in modo caotico, senza una vera comparazione tra soluzioni, che tra problemi e soluzioni può esserci solo un allineamento temporale e che gli obiettivi spesso non sono chiari in partenza, perché le preferenze si formano o cambiano durante il processo.
+
+Anche questo approccio nega la razionalità totale: il processo decisionale è **casuale e imprevedibile**, e non risponde né a una logica incrementale né, tantomeno, a una logica razionale. La decisione finale è l'**esito imprevedibile e contingente dell'incontro, più o meno casuale, tra problemi, soluzioni, partecipanti e occasioni di scelta**.
 
 ### Quale modello? La matrice di Thompson
 
