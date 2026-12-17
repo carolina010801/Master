@@ -442,6 +442,12 @@ Il confronto tra i due modelli mostra la necessità di distinguere, sul piano an
 
 **Un processo politico.** Il processo di implementazione si presenta come un **processo prevalentemente politico**, più che come un'attività tecnica di tipo esecutivo. Lo studio dell'implementazione non può quindi essere disgiunto dal **contesto socio-economico e politico** in cui le politiche trovano attuazione, che ne influenza le modalità attuative.
 
+### La quinta fase: apprendimento e valutazione
+
+**La valutazione ex post.** Una volta che una policy è stata implementata ed è trascorso un tempo sufficiente perché dispieghi i suoi effetti, si potrebbe immaginare come opportuna, e anzi doverosa, una **valutazione *ex post***: un controllo condotto **con dati attendibili e con metodo scientifico** per verificare se e quanto la policy abbia raggiunto i suoi **obiettivi dichiarati**, se e quanto abbia prodotto [effetti…], se e quanto abbia comportato uno **spreco di risorse**, se abbia soddisfatto certi **bisogni**, e così via (sui metodi della valutazione *ex post* si veda il capitolo 8 della Parte seconda).
+
+**Dalla valutazione all'apprendimento.** Questa fase non sempre si verifica, ma ciò non significa che una valutazione manchi del tutto. Si possono avere **valutazioni parziali, unilaterali, interessate**, che possono giungere a risultati perfino opposti rispetto a quelli di una valutazione *ex post* fatta come si deve. Per questo è più opportuno parlare di **apprendimento**: ciascuno, a modo proprio e dal proprio **angolo visuale**, si fa un'idea di come sono andate le cose ed eventualmente dell'opportunità di cambiarle. A seconda delle vicende, un apprendimento di questo tipo può essere **stigmatizzato come di parte** oppure, al contrario, **trovare udienza**. L'apprendimento è quindi, per così dire, un **bilancio positivo o negativo dal proprio punto di vista**. Proprio in virtù della **razionalità parziale** degli attori, non si può parlare in questo caso di valutazione *ex post* in senso proprio.
+
 ## 6. Concetti chiave da ricordare
 
 - **Policy, politics, polity**: esercizio del potere, conquista del potere, identità della comunità politica.
