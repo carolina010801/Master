@@ -380,6 +380,10 @@ Secondo James Thompson non esiste un modello valido sempre: l’approccio approp
 
 ## 5. L’implementazione
 
+### La quarta fase: l'implementazione o messa in opera
+
+L'**implementazione**, o messa in opera, è la fase del ciclo di policy che porta all'**attuazione di una politica pubblica** e comprende **tutte le azioni dirette al raggiungimento degli obiettivi posti da precedenti decisioni di policy**. È dunque un **momento decisivo**, generalmente collocato a metà del processo di policy: riguarda la messa in pratica di una decisione formale adottata dal governo e **determina il successo o il fallimento** di una politica pubblica.
+
 ### La scoperta dell’implementazione
 
 Il tema dell’implementazione si impone con lo studio di Pressman e Wildavsky del 1973. I due autori analizzano un programma dell’agenzia federale americana per lo sviluppo economico avviato nel 1966, che stanziava 23 milioni di dollari per creare tremila nuovi posti di lavoro a Oakland. Dopo tre anni erano stati spesi appena 4 milioni e i posti di lavoro creati erano soltanto 68. Lo studio mostra quanto sia complesso il rapporto tra la formulazione di una politica e la sua attuazione.
@@ -387,6 +391,18 @@ Il tema dell’implementazione si impone con lo studio di Pressman e Wildavsky d
 L’implementazione è la conversione in pratica di una politica già decisa, e l’attore che vi è generalmente preposto è la pubblica amministrazione. Il concetto mette in luce gli aspetti decisionali del processo attuativo: l’attuazione è una serie di atti decisionali successivi a quelli della decisione vera e propria, e tra fissazione degli obiettivi e azioni per realizzarli esiste un continuum, in cui l’azione non è mera esecuzione. Attuare significa interpretare la legge, concretizzare il programma in piani, adottare atti esecutivi, finanziare, organizzare risorse materiali e immateriali ed eseguire di fatto.
 
 Pressman e Wildavsky propongono due visioni dell’implementazione. Nella visione lineare la politica è un’ipotesi: si individuano le condizioni iniziali e si prevedono le conseguenze secondo lo schema «se… allora». Nella visione evolutiva, maturata qualche anno dopo, l’immagine della linearità si attenua e l’attuazione diventa un processo di apprendimento e di retroazione.
+
+**Da fase aproblematica a fase complessa.** Fino agli anni Sessanta l'attuazione delle politiche pubbliche era considerata **aproblematica**; a partire dalla prima metà degli anni Settanta se ne è dimostrata la **complessità intrinseca**. Gli studi condotti, per esempio, negli Stati Uniti avevano a oggetto l'efficacia delle **politiche riformatrici avviate dalle amministrazioni democratiche** e riportavano una serie di esempi negativi. **Pressman e Wildavsky** misero in evidenza la complessità del processo di implementazione, i cui esiti sono fortemente influenzati dal **numero degli attori coinvolti**. Il successo di una politica dipende dal **grado di coordinamento tra decisori e attuatori**, cioè dalla coerente realizzazione della relazione di tipo causale tra le ipotesi iniziali e gli esiti previsti.
+
+**L'implementation research.** Queste evidenze hanno dato impulso allo sviluppo dell'***implementation research***, come **ambito disciplinare autonomo** volto a individuare le **condizioni che facilitano o ostacolano l'effettiva attuazione** delle politiche pubbliche. La fase dell'implementazione viene rappresentata come un **processo interattivo di negoziazione tra attori differenti**, che si sviluppa sul campo e porta a una **continua riformulazione della politica**.
+
+### Le generazioni di studi sull'implementazione
+
+La **prima generazione** di studi dell'*implementation research* ha messo in evidenza la complessità intrinseca del processo di implementazione. Si sono poi delineate **due prospettive**:
+- la prima considera l'attuazione come un **processo gerarchico**, volto a far sì che i funzionari incaricati dell'implementazione svolgano più efficacemente il loro lavoro (approccio ***top-down***);
+- la seconda considera l'implementazione come l'**attuazione di strategie di *problem solving*** (approccio ***bottom-up***).
+
+Tra *top-down* e *bottom-up* si colloca una **terza generazione**, che assume una **prospettiva integrativa** (si veda più avanti, «Verso una visione integrata»).
 
 ### Fattibilità e vincoli
 
@@ -404,15 +420,27 @@ In questo modello la performance, cioè la traduzione operativa degli obiettivi,
 
 Eugene Bardach ha descritto l’implementazione come un «gioco» tra gli attuatori, che hanno proposto la norma e vogliono che sia applicata, e i «contro-attuatori», che per difendere, più o meno consapevolmente, i propri interessi e valori resistono all’innovazione o la deviano. I giochi di contro-implementazione comprendono la deviazione delle risorse, lo slittamento degli obiettivi, i dilemmi dell’amministrazione e la dissipazione delle energie.
 
+**Il punto di partenza: la decisione formale.** L'approccio *top-down* assume come punto di partenza dell'analisi la **decisione formale adottata dal governo**, rispetto alla quale confrontare le modalità attuative realizzate in concreto dai funzionari. Il suo **carattere prescrittivo** si manifesta nell'obiettivo di **specificare le condizioni che assicurano il conseguimento degli obiettivi di policy**. Dal punto di vista dei funzionari di livello inferiore, però, l'implementazione dipende dall'andamento dell'**ambiente di policy** dei diversi attori dell'attuazione. Inoltre l'**assegnazione delle risorse**, spesso insufficienti al raggiungimento degli obiettivi prefissati, può determinare il fallimento di una politica. Per gli approcci *top-down* l'implementazione si concentra **esclusivamente sui soggetti previsti dal programma**, trascurando attori che possono invece svolgere un ruolo importante.
+
 Al modello top-down si rimprovera una visione rigida e meccanica dell’attuazione. Gli obiettivi, inoltre, sono spesso multipli, vaghi o contraddittori, e questo rende possibili la sostituzione o eterogenesi dei fini, la successione dei fini e la loro articolazione in fini diversi da quelli originari.
 
 ### Il modello bottom-up
 
 Il modello *bottom-up* tiene conto della molteplicità di attori coinvolti nell’attuazione. Segue una logica interattiva fondata sulle retroazioni, pone l’accento sui processi di apprendimento e adotta il punto di vista dei destinatari. Considera tutti gli attori pubblici e privati che attuano i programmi, si concentra sull’impatto effettivo, cioè sull’outcome, e mette in evidenza i limiti del modello top-down e l’importanza della burocrazia di strada (*street-level bureaucracy*), cioè dei funzionari a contatto diretto con i cittadini, che con le loro scelte quotidiane contribuiscono a definire la politica realmente attuata. Presta attenzione alle relazioni formali e informali all’interno delle reti di policy coinvolte nell’attuazione. In questa prospettiva la politica viene continuamente riadattata in base ai risultati.
 
+**La prospettiva dal basso.** Sulla base di questi rilievi critici è stato elaborato l'approccio ***bottom-up***, che assume una **prospettiva dal basso verso l'alto**: interpreta il processo di attuazione di una policy a partire dal punto di vista dei **funzionari di livello più basso** e della **popolazione dei destinatari**. Si è costretti, cioè, a partire dal basso, guardando in faccia i cittadini. I ***street-level bureaucrats*** sono le persone che intervengono effettivamente nell'esecuzione di una politica. Nel modello *bottom-up* contano gli attori che **intervengono concretamente** nel processo.
+
+**I limiti del bottom-up.** Anche la prospettiva *bottom-up* presenta alcune **debolezze metodologiche**: gli obiettivi formali adottati in sede di decisione non fungono più, in questo caso, da **parametro di riferimento oggettivo** in base al quale valutare gli esiti di una politica.
+
 ### Verso una visione integrata
 
 Il confronto tra i due modelli mostra la necessità di distinguere, sul piano analitico, il piano del processo e della normazione dal piano della struttura e dell’effettuazione. Occorre analizzare il sistema concreto d’azione considerando sia il ruolo delle istituzioni, delle regole decisionali e delle procedure, secondo la logica top-down, sia il ruolo dei molteplici attori che si muovono all’interno di quelle strutture, secondo la logica bottom-up. Solo la combinazione dei due modelli offre una visione completa del processo attuativo.
+
+**La terza generazione.** La terza generazione di studi, collocata tra *top-down* e *bottom-up*, assume una **prospettiva integrativa** e ha un approccio **più scientifico** rispetto alle due generazioni precedenti, perché pone l'accento sulla **verifica di ipotesi teoriche** attraverso l'**operazionalizzazione dei concetti** e adeguate **osservazioni empiriche**.
+
+**Difficoltà tecnica e molteplicità degli attori.** Le decisioni di policy comportano **livelli diversi di difficoltà tecnica**, che possono incidere sulle modalità attuative: alcune politiche sono di facile interpretazione, altre incontrano difficoltà di attuazione per il **coinvolgimento di più livelli di governo**. L'attuazione consiste di processi complessi, cui partecipa una **molteplicità di attori istituzionali e sociali**, destinatari delle politiche o comunque coinvolti a vario titolo, spesso con **obiettivi divergenti**. La complessità dell'**azione congiunta** tra i diversi apparati coinvolti e la loro **capacità di cooperazione** giocano pertanto un ruolo determinante per la *performance* delle politiche. Nel **gioco dell'implementazione** è inoltre di importanza primaria la **pluralità di ruoli e di strategie**, che gli studiosi hanno caratterizzato in modo diverso.
+
+**Un processo politico.** Il processo di implementazione si presenta come un **processo prevalentemente politico**, più che come un'attività tecnica di tipo esecutivo. Lo studio dell'implementazione non può quindi essere disgiunto dal **contesto socio-economico e politico** in cui le politiche trovano attuazione, che ne influenza le modalità attuative.
 
 ## 6. Concetti chiave da ricordare
 
