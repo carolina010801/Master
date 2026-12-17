@@ -238,8 +238,8 @@ La tipologia di Wilson richiama l’attenzione su altre due sfide: l’indiffere
 **Un processo competitivo.** Il processo di *agenda setting* può essere attivato dalla società, attraverso l'azione di **gruppi di pressione** che premono per ottenere il riconoscimento dei *policy makers*. In ogni caso, i meccanismi attraverso i quali determinati problemi sono riconosciuti come oggetto di intervento pubblico non sono semplici: sono spesso l'esito di un gran numero di variabili che interagiscono tra loro in modo complesso. Per questo il processo di selezione e definizione dei problemi è un **processo competitivo**, la cui posta in gioco è la possibilità di **attirare l'attenzione politica e pubblica**, ed è carico di implicazioni politiche. Secondo alcuni studi, l'*agenda setting* risulta da un filtraggio basato sulle cosiddette **non-decisioni** (sulle quali si veda anche il paragrafo sulla decisione). Gli esiti della fase di formazione dell'agenda determinano inoltre il modo in cui i problemi verranno in ultima analisi affrontati dai *policy makers*. È una **fase cruciale**, perché determina ciò che in un dato momento storico è ritenuto meritevole di essere trattato come problema pubblico.
 
 **Agenda sistemica e agenda istituzionale.** La prima domanda da porsi è: come fa una *issue*, o una richiesta, a diventare oggetto di attenzione e di interesse all'interno di una nazione? Si passa dall'**agenda sistemica** all'**agenda istituzionale**, cioè da un'agenda pubblica a un'agenda formale:
-- l'**agenda sistemica** (pubblica) comprende tutti i problemi ritenuti degni di attenzione pubblica;
-- l'**agenda istituzionale** (formale), detta anche **agenda di intervento**, è ristretta ai soli problemi rispetto ai quali lo Stato riconosce la necessità di intervenire.
+- l'**agenda sistemica** (pubblica) comprende tutti i problemi ritenuti degni di attenzione pubblica; è un'**agenda politica**, che comprende le questioni ritenute prioritarie nell'ambito della discussione politica;
+- l'**agenda istituzionale** (formale), detta anche **agenda di intervento**, è ristretta ai soli problemi rispetto ai quali lo Stato riconosce la necessità di intervenire: raccoglie cioè le questioni sulle quali le autorità pubbliche intendono procedere concretamente.
 
 Non è raro che, nella formazione dell'agenda, vi siano **conflitti tra gruppi per la definizione dei problemi**.
 
@@ -253,7 +253,40 @@ Secondo il modello del **ciclo politico-economico**, dunque, è la politica a in
 
 **I monopoli di policy.** In questa prospettiva acquistano un ruolo di primo piano i cosiddetti **monopoli di policy**, cioè i soggetti che **controllano l'immagine di un determinato problema di policy**. La costruzione di un monopolio di policy è legata alla **disponibilità di risorse**: all'interno di una data società vi sono individui e gruppi che hanno maggiori possibilità di proporre la propria definizione dei problemi, costruendola socialmente grazie a maggiori risorse. È questo l'**uso strategico della copertura mediatica**.
 
-### La formulazione e le reti di policy
+**L'agenda setting mediatica e il framing.** L'informazione politica viene spesso interpretata come il risultato di **processi di negoziazione della notiziabilità**. L'influenza dei media sul *policy making* è generalmente associata a una loro funzione detta anch'essa ***agenda setting***. L'*agenda setting* mediatica indica l'**influenza dei media sulla percezione dei temi sociali e politici da parte del pubblico**, per il semplice fatto di concedere attenzione a certi eventi e di ignorarne altri. Si verifica inoltre il fenomeno del ***framing***, cioè la capacità dei media di **contestualizzare temi e problemi in apposite cornici interpretative**.
+
+**I tre modelli di Cobb, Ross e Ross.** **Cobb, Ross e Ross** individuano come variabile chiave il **tipo di regime politico** e distinguono tre schemi di formazione dell'agenda, associati a regimi politici diversi:
+- l'***outside initiation model***, associato alle **democrazie liberali**: assumono un ruolo di primo piano i **gruppi sociali**, cioè attori non governativi, che espongono un determinato problema e agiscono in modo da espandere il consenso intorno a esso, per favorirne l'inserimento nell'agenda politica e poi in quella istituzionale;
+- il ***mobilization model***, associato ai **regimi totalitari**: una determinata *issue* viene inserita nell'agenda dagli stessi attori politico-amministrativi;
+- l'***inside initiation model***: i **gruppi di interesse che hanno accesso istituzionale ai circuiti decisionali** danno avvio al processo di policy senza promuovere l'espansione del consenso intorno al problema, e anzi ostacolandone la discussione pubblica.
+
+| Modello | Regime | Chi avvia | Consenso e discussione pubblica |
+|---|---|---|---|
+| *Outside initiation* | Democrazie liberali | Gruppi sociali (attori non governativi) | Si cerca di espanderli |
+| *Mobilization* | Regimi totalitari | Attori politico-amministrativi | — |
+| *Inside initiation* | — | Gruppi di interesse con accesso istituzionale | Si evita di espanderli, anzi si ostacola la discussione |
+
+**La finestra di policy di Kingdon.** Il modello della **finestra di policy** (*policy window*), elaborato da **Kingdon**, si basa sul riconoscimento di **tre insiemi di variabili, o flussi**, che interagiscono tra loro:
+1. il **flusso dei problemi**;
+2. il **flusso delle soluzioni**;
+3. il **flusso delle condizioni politiche**.
+
+Perché si decida di procedere concretamente a una decisione su un determinato problema di policy, occorre che si presenti l'**opportunità** per la formulazione di una politica pubblica, cioè che si apra una finestra. In questo quadro hanno un ruolo chiave gli **imprenditori di policy** (*policy entrepreneurs*): attori del processo che mostrano una spiccata **capacità di cogliere le opportunità** che si presentano con l'apertura di una finestra di policy. Gli imprenditori di policy si distinguono in **istituzionali** e **non istituzionali**, a seconda che appartengano al sistema politico-amministrativo o alla società civile.
+
+### La seconda fase: la formulazione delle politiche
+
+Concluso il processo di formazione dell'agenda, con l'ingresso di un problema di policy nell'agenda politica e poi in quella istituzionale, occorre esaminare diverse alternative per affrontare il problema. Si passa così alla seconda fase, la **formulazione delle politiche**: il processo in cui **da problemi, proposte e richieste derivano programmi di azione o regolazioni giuridiche** per l'ambito specifico. Si tratta di **esaminare una serie di alternative** per affrontare un problema e di **restringere l'insieme delle soluzioni**.
+
+**Cochran e Malone** hanno osservato che la formulazione delle politiche pone le seguenti domande:
+- qual è il piano per affrontare il problema?
+- quali sono gli obiettivi?
+- quali sono le priorità?
+- quali sono le opzioni disponibili per raggiungere questi obiettivi?
+- quali sono i costi e i benefici di ciascuna opzione?
+
+La **selezione** consiste nel **restringimento delle diverse alternative alle opzioni accettabili per i *policy makers***.
+
+### Le reti di policy nella formulazione
 
 L’approccio delle reti di policy (*policy networks*) si concentra sugli aspetti empirici del processo e mette in evidenza che il *policy making* è un intreccio di relazioni, competitive o cooperative, tra un gran numero di attori pubblici e privati. La nozione di rete è però generica e comprende forme di interazione molto diverse, che variano per numero di partecipanti, grado di istituzionalizzazione, raggio d’azione, funzioni svolte e distribuzione del potere. Le reti principali sono tre: i triangoli di ferro, gli *issue networks* e le *policy communities*. A esse si aggiungono le coalizioni di sostegno (*advocacy coalitions*), le nicchie di interesse e le comunità epistemiche, cioè reti di esperti che condividono conoscenze e convinzioni su un determinato settore.
 
