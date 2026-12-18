@@ -482,6 +482,43 @@ Il ruolo dei decisori nel processo di policy, e in particolare quello delle asse
 
 [da completare con la dettatura]
 
+### Le condizioni specifiche
+
+Accanto alle condizioni strutturali si pongono le **condizioni specifiche**, legate alla singola decisione, che vanno approfondite caso per caso.
+
+#### 1. Le caratteristiche della domanda
+
+Conta anzitutto la **domanda** espressa dai gruppi che **chiedono o, al contrario, osteggiano un'innovazione legislativa**. Il **costo per il decisore** di accoglierla o di disattenderla è influenzato:
+- dall'**importanza dei titolari** della domanda;
+- dalla **quantità** della domanda;
+- dalla sua **pressione**: quanto più la domanda è pressante, tanto più è costoso per il decisore disattenderla.
+
+Quando vi sono domande contrapposte, è necessaria un'attività di **valutazione comparativa orientata alle conseguenze**: la mera accettazione della domanda di un gruppo costituirebbe infatti un **danno materiale e simbolico** per il gruppo che non l'ha proposta, o che vi si oppone.
+
+#### 2. Le caratteristiche del problema e delle soluzioni proposte
+
+Un altro aspetto sono le caratteristiche del **problema oggetto di intervento** e delle **soluzioni proposte**. Spesso la connessione tra **problema, necessità, opportunità e giustificazione dell'intervento** resta implicita e poco articolata. Si possono distinguere:
+- **problemi poco avvertiti, a bassa visibilità**, ai quali può comunque connettersi un intervento di policy;
+- **problemi ad alta visibilità**, definiti come **gravi, urgenti e complessi**.
+
+Va inoltre verificato, di volta in volta, il ricorrere di **avvenimenti eccezionali percepiti come tali**.
+
+#### 3. I costi di informazione
+
+Sono i costi necessari per conoscere tanto gli **effetti della legislazione sui destinatari** quanto gli **effetti della sua adozione sui pubblici**, le cui reazioni possono influenzare la situazione del decisore.
+
+#### 4. Le ragioni del decisore
+
+Per il decisore elettivo l'obiettivo primario è, ovviamente, il **profitto in termini di consenso**, cioè il guadagno di voti [promemoria: è la logica della teoria economica della democrazia di Downs]. Le cose vanno diversamente se interviene un **criterio di razionalità rispetto al valore**: un provvedimento al quale gli elettori restano indifferenti, e il cui valore in **termini downsiani** è quindi basso, può essere considerato una **conquista** alla luce di un diverso criterio di razionalità. In altre parole, **considerati fissi i costi della decisione, criteri di razionalità diversi portano a valutare diversamente i suoi benefici** (si veda anche il paragrafo sulla razionalità degli attori e le «buone ragioni»).
+
+#### 5. I costi di elaborazione
+
+[da completare con la dettatura]
+
+#### 6. I costi di attuazione
+
+[da completare con la dettatura]
+
 ### La razionalità degli attori: dalla scelta razionale alle «buone ragioni»
 
 **La versione standard: la scelta razionale.** Secondo la **teoria della scelta razionale**, gli individui ordinano le loro preferenze in modo stabile e coerente, cercano informazioni sulle conseguenze delle varie scelte possibili, attribuiscono un'utilità a ciascuna di esse e infine scelgono. La scelta razionale è la ***one best way***, che individua l'alternativa dotata della **massima utilità attesa**: è l'attività propria dell'***homo economicus***, e si parla in tal caso di **versione standard** della razionalità.
