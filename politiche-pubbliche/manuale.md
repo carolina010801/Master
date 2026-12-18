@@ -248,6 +248,69 @@ Le due tipologie sono utili anche ai decisori, perché permettono di prevedere, 
 
 La tipologia di Wilson richiama l’attenzione su altre due sfide: l’indifferenza e il *free riding* nelle politiche a costi e benefici diffusi, e la forte mobilitazione dei soggetti svantaggiati nelle politiche a costi concentrati e benefici diffusi. Rientrano in quest’ultimo caso le grandi opere con forti impatti locali, come inceneritori, impianti energetici, autostrade e ferrovie, e la localizzazione di servizi percepiti come fonte di insicurezza o di deprezzamento degli immobili, come carceri o centri di cura. A fronte di benefici diffusi per la collettività, queste scelte producono costi concentrati sulle comunità locali, generando conflitti aspri e lunghe paralisi decisionali, che si superano solo riducendo i costi per le comunità coinvolte e offrendo loro benefici concentrati.
 
+### Le opzioni di intervento
+
+**Una gamma molto variegata.** Non è possibile trattare in modo completo le opzioni di intervento: basta sapere che esistono opzioni **molto variegate e diversificate**, e che **non ce n'è mai una scontata o prevalente**. Alcuni esempi:
+- le **opzioni erogatorie** attribuiscono a qualcuno, in genere per ragioni di **giustizia sociale**, un **beneficio in denaro o in natura**;
+- le **opzioni monetarie** agiscono tramite il **tasso di sconto** o l'**emissione di moneta**, anche con interventi di **salvataggio** di soggetti in difficoltà;
+- nelle **politiche regolative**, invece, la gran parte dei costi **ricade sui soggetti regolati**.
+
+#### La giustificazione dell'intervento regolativo: i fallimenti del mercato
+
+L'intervento pubblico si giustifica soprattutto in termini di **efficienza allocativa**, quando il mercato da solo non riesce ad allocare le risorse in modo efficiente. I casi principali sono quattro.
+
+1. **Il monopolio.** Un'azienda monopolistica fissa i prezzi a livelli diversi da quello concorrenziale, **distorcendo l'allocazione delle risorse**. Inoltre i monopolisti non hanno incentivi a **minimizzare i costi di produzione**, perché non sentono la pressione dei concorrenti. Vi sono però casi in cui il monopolio è una **soluzione naturale** (**monopolio naturale**): non sarà allora necessario creare mercati concorrenziali, ma si potranno piuttosto **surrogarne le caratteristiche** attraverso la regolazione.
+2. **I difetti di informazione.** Si hanno quando l'informazione è **distribuita in modo asimmetrico** tra le parti.
+3. **Le esternalità negative.** Si hanno quando le azioni di un individuo o di un'impresa **impongono un costo ad altri soggetti**, che non ne vengono compensati.
+4. **I beni pubblici.** Sono beni di cui, una volta prodotti, possono godere tutti, senza che sia possibile escludere chi non paga [promemoria: non escludibilità e non rivalità nel consumo]. Gli imprenditori orientati al profitto non hanno incentivi sufficienti a produrli, e per questo la loro **produzione è affidata allo Stato**.
+
+#### Il grado di intrusività: la scala delle opzioni
+
+Le opzioni si distinguono in base al loro **grado di incisività**, o di intrusività. A un estremo vi sono opzioni **massimamente intrusive**, nelle quali il soggetto pubblico **si sostituisce al privato**; all'altro estremo opzioni **minimamente intrusive**, che lasciano ai privati **grande libertà**. Vi è anche la cosiddetta **opzione zero**, che consiste nell'**evitare un nuovo intervento** nella materia (si veda anche l'«opzione zero» nella valutazione, capitolo 5 della Parte seconda).
+
+La scala, dalla meno alla più intrusiva:
+1. nessuna regolazione;
+2. volontarietà e persuasione;
+3. incentivi premiali;
+4. autoregolazione;
+5. coregolazione;
+6. strumenti contrattuali;
+7. diritti trasferibili;
+8. tassazione;
+9. trasparenza;
+10. antitrust;
+11. regolazione diretta;
+12. mercato regolamentato;
+13. monopolio privato regolamentato;
+14. assunzione in mano pubblica di aziende private;
+15. monopolio pubblico settoriale;
+16. proprietà pubblica dei mezzi di produzione.
+
+#### Le singole opzioni
+
+**Non regolazione e deregolazione.** L'opzione meno intrusiva consiste nell'**assenza di regolazione** oppure nella **soppressione di una regolazione esistente**: nel primo caso si parla di **non regolazione**, nel secondo di **deregolazione**.
+
+**Volontarietà e persuasione.** Le opzioni basate sulla volontarietà mirano a ottenere la modifica di condotta desiderata **senza prevedere alcuna sanzione**. Ne sono esempi le **campagne di sensibilizzazione o di informazione** e la previsione di **codici di comportamento standard**.
+
+**Incentivi.** Le opzioni di incentivo consistono nell'**erogazione di un beneficio monetario o monetizzabile** per indurre il soggetto a modificare la propria condotta.
+
+**Autoregolazione e coregolazione.** Si ha **autoregolazione** quando ai soggetti privati è lasciato il compito di creare e applicare **regole per se stessi**. Si parla di **coregolazione** quando ai privati è lasciato il più possibile questo compito, ma si prevede, in varie forme, un **complemento di controllo pubblico**.
+
+**Strumenti contrattuali.** È un'altra tecnica poco intrusiva: l'impresa privata riceve **risorse pubbliche come corrispettivo** dei suoi prodotti acquistati dalla pubblica amministrazione.
+
+**Diritti trasferibili.** [promemoria: per esempio i permessi di emissione negoziabili, che fissano un tetto complessivo e lasciano al mercato lo scambio delle quote.]
+
+**Tassazione.** La tassazione di certe condotte può essere introdotta per **correggere comportamenti indesiderati**, senza incorrere nei **costi amministrativi** e negli **effetti disincentivanti sull'innovazione** tipici della ***command and control regulation***. Presenta però alcuni rischi:
+- l'introduzione o la modifica di una tassa può essere **sfasata** rispetto ai vantaggi offerti dall'innovazione, disincentivando l'adozione di nuovi sistemi;
+- se il livello di tassazione è **troppo tenue**, il comportamento che si vuole scoraggiare rischia di essere tenuto comunque;
+- se è **troppo elevato**, si corrono altri rischi, tra cui l'**indebolimento dell'attrattività del territorio** per gli investitori.
+
+**Trasparenza.** La regolazione tramite **informazione o trasparenza** si ha quando la condotta dei destinatari viene modificata **indirettamente**, prevedendo soltanto l'**obbligo di rendere pubbliche certe informazioni chiave**.
+
+**Antitrust.** Gli strumenti antitrust mirano a impedire la formazione di **monopoli non naturali, oligopoli, posizioni dominanti** e **fusioni** che potrebbero generare accordi volti a ridurre e distorcere la concorrenza.
+
+**Regolazione diretta.** È l'opzione in cui si individuano alcuni **comportamenti o requisiti** resi oggetto di **obblighi**, e si predispongono **sanzioni** sufficientemente pesanti da dissuadere i potenziali violatori (è la *command and control regulation*).
+
 ## 4. Il ciclo di policy
 
 ### Le fasi
