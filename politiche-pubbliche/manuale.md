@@ -75,7 +75,7 @@ I mezzi sono **dotazioni finanziarie**, ma possono essere anche **strumenti priv
 
 La scelta di mezzi appropriati in sede di progettazione della policy dipende sia dal **possesso di teorie** sul rapporto tra mezzi e obiettivi, sia dalla loro **validità**. Si può avere una teoria sulla situazione e una connessa teoria su come intervenire; ma se queste sono errate, la progettazione non imboccherà comunque la via giusta. Guardando alle policies così come sono in concreto, in certi casi le teorie mancano del tutto, in altri possono essere semplicistiche e infondate.
 
-Non bisogna poi credere che le teorie avanzate dagli specialisti siano sempre e soltanto descrizioni oggettive e tecniche della realtà, dalle quali discendano in modo altrettanto oggettivo e tecnico le ricette sul da farsi. Ne deriva l'accettazione di certi livelli di rischio, che è una **scelta pratica e, in senso lato, politica**.
+Non bisogna poi credere che le teorie avanzate dagli specialisti siano sempre e soltanto descrizioni oggettive e tecniche della realtà, dalle quali discendano in modo altrettanto oggettivo e tecnico le ricette sul da farsi. Ogni teoria lascia margini di incertezza: adottarla e tradurla in scelte implica perciò l'accettazione di certi livelli di rischio, che è una **scelta pratica e, in senso lato, politica**.
 
 #### L'interesse pubblico
 
@@ -147,7 +147,7 @@ Lo studio del *policy making* porta al centro dell’attenzione gli elementi cos
 
 Si tratta di un oggetto complesso, che richiede una disciplina pluralistica. Le politiche possono essere studiate osservando il contesto politico che ne è alla base, cioè regimi, sistemi e natura degli attori; ricostruendo le concatenazioni causali, sia macro, legate ai fattori socio-economici, sia micro; distinguendo i contenuti delle diverse politiche; studiandone l’impatto. Anche i cultori della materia sono numerosi: attori politici sempre più interessati a comprendere la complessità delle politiche, attori non politici che vogliono incidere sui processi, come gruppi e organizzazioni, professionisti che prestano le proprie competenze a chi fa le politiche, accademici e ricercatori, media.
 
-Quanto al tipo di approccio, si distingue tra *policy studies* e *policy analysis*. I primi sono analisi critiche complessive, descrittive e interpretative, che cercano di capire come e perché le politiche nascono e si trasformano. La seconda comprende analisi orientate alla progettazione concreta delle politiche, tendenzialmente prescrittive, che cercano di indicare quale soluzione adottare.
+Quanto al tipo di approccio, si distingue tra *policy studies* e *policy analysis*. I primi sono analisi critiche complessive, descrittive e interpretative, che cercano di capire come e perché le politiche nascono e si trasformano. La seconda comprende analisi orientate alla progettazione concreta delle politiche, tendenzialmente prescrittive, che cercano di indicare quale soluzione adottare. Attenzione alla terminologia, che varia da autore ad autore: nel paragrafo seguente l'espressione «analisi delle politiche» indica invece l'approccio positivo, descrittivo ed esplicativo, mentre il versante prescrittivo è chiamato «valutazione».
 
 ### Approccio positivo e approccio normativo: analisi e valutazione
 
@@ -155,7 +155,7 @@ Nel modo in cui chi studia le politiche pubbliche legge la realtà si distinguon
 
 L'**approccio positivo** ha finalità eminentemente **descrittive**, cioè dire come stanno le cose senza prendere posizione sul piano valoriale, ed **esplicative**, cioè provare a spiegare perché stanno così. Quando ci si riferisce all'approccio positivo si parla di **analisi delle politiche**. L'analista è un **osservatore esterno**: coglie la strumentalità della politica rispetto alle strategie dei vari attori e indica le ragioni soggettive che la sostengono.
 
-L'**approccio normativo** mira invece a suggerire **come le politiche dovrebbero essere**: in questo caso si parla di **valutazione delle politiche**. Valutare una politica non significa giudicarla alla stregua dei valori di cui il valutatore può essere portatore come persona, come cittadino, come militante di un partito e così via: quelli sono giudizi di tipo morale o politico. Il valutatore incontra infatti dei **vincoli posti dal policy maker**; altrimenti la sua attività ricadrebbe nel calderone dell'attivismo politico.
+L'**approccio normativo** mira invece a suggerire **come le politiche dovrebbero essere**: in questo caso si parla di **valutazione delle politiche**. Valutare una politica non significa giudicarla alla stregua dei valori di cui il valutatore può essere portatore come persona, come cittadino, come militante di un partito e così via: quelli sono giudizi di tipo morale o politico. Sono piuttosto gli **obiettivi del policy maker** a porre i **vincoli** entro cui il valutatore lavora: egli li assume come dati, altrimenti la sua attività ricadrebbe nel calderone dell'attivismo politico.
 
 L'approccio valutativo si limita perciò a una **normatività condizionale e tecnica**: se il policy maker intende perseguire un certo obiettivo e chiede una valutazione *ex ante*, il valutatore potrà suggerire le opzioni più idonee, spingendosi talvolta a chiedere al politico di precisare meglio i propri obiettivi, o a mostrare che questi sono realizzabili o irrealizzabili.
 
@@ -175,11 +175,13 @@ L'approccio valutativo si limita perciò a una **normatività condizionale e tec
 - Il **bene pubblico** riguarda fasce vastissime di persone, talvolta l'intero genere umano.
 - Il **bene collettivo** è invece goduto soltanto dagli appartenenti a certi gruppi.
 
-**I gruppi di piccole dimensioni.** La situazione è particolare nei **gruppi di piccole dimensioni**. Qui le cose possono cambiare, perché vi è un **forte controllo sociale** e perché, essendo in pochi, il beneficio che ciascun partecipante ottiene dalla produzione del bene collettivo è per lui **significativo**. **Olson** chiama questi gruppi anche **coalizioni distributive**, e riescono a essere molto incisivi.
+**Il problema dell'azione collettiva nei grandi gruppi.** Secondo **Olson**, nei **gruppi grandi** il contributo del singolo alla produzione del bene collettivo è trascurabile, mentre del bene, una volta prodotto, godono tutti, anche chi non ha contribuito. Per l'individuo razionale conviene allora non contribuire e lasciare l'onere agli altri (***free riding***): il bene collettivo rischia così di non essere prodotto, a meno che intervengano **incentivi selettivi** o forme di coercizione.
+
+**I gruppi di piccole dimensioni.** La situazione è diversa nei **gruppi di piccole dimensioni**. Qui le cose possono cambiare, perché vi è un **forte controllo sociale** e perché, essendo in pochi, il beneficio che ciascun partecipante ottiene dalla produzione del bene collettivo è per lui **significativo**. **Olson** chiama questi gruppi anche **coalizioni distributive**, e riescono a essere molto incisivi.
 
 **Costi e benefici concentrati o diffusi.** I benefici e i costi che riguardano solo piccoli gruppi si dicono **concentrati**; quelli che riguardano categorie vaste e disarticolate si dicono **diffusi**.
 
-**Gruppi olsoniani e non olsoniani.** Si parla quindi di **gruppi olsoniani**, caratterizzati dal **presupposto dell'egoismo razionale**. Vi sono poi i **gruppi non olsoniani** [da completare: il loro rapporto con il presupposto dell'egoismo razionale].
+**Gruppi olsoniani e non olsoniani.** Si parla quindi di **gruppi olsoniani**, caratterizzati dal **presupposto dell'egoismo razionale**. Vi sono poi i **gruppi non olsoniani**, la cui mobilitazione non si spiega soltanto con il presupposto dell'egoismo razionale, ma anche con **motivazioni ideali, identitarie o di solidarietà**.
 
 ### Dalle classificazioni alle tipologie
 
@@ -252,9 +254,9 @@ La tipologia di Wilson richiama l’attenzione su altre due sfide: l’indiffere
 
 **L'idea del policy cycle.** Per semplificare l'analisi del processo di formazione delle politiche pubbliche, gli studiosi utilizzano comunemente l'idea del ***policy cycle***, che scompone il processo di policy in una serie di fasi e sottofasi distinte.
 
-**Lasswell: il modello lineare a sette fasi.** Lo schema è stato introdotto da **Harold Lasswell** intorno agli anni Cinquanta, con un modello articolato in **sette fasi**. Lasswell concepisce il ciclo di policy come una **progressione lineare**: una successione di fasi discrete secondo un ordine cronologico stabilito. La critica che si muove a questo modello è che, così impostato, **non prende in considerazione le variabili esogene**.
+**Lasswell: il modello lineare a sette fasi.** Lo schema è stato introdotto da **Harold Lasswell** intorno agli anni Cinquanta, con un modello articolato in **sette fasi** [promemoria: *intelligence* (informazione), *promotion* (promozione), *prescription* (prescrizione), *invocation* (invocazione), *application* (applicazione), *termination* (conclusione), *appraisal* (valutazione)]. Lasswell concepisce il ciclo di policy come una **progressione lineare**: una successione di fasi discrete secondo un ordine cronologico stabilito. La critica che si muove a questo modello è che, così impostato, **non prende in considerazione le variabili esogene**.
 
-**Le varianti circolari: Brewer.** Per questo motivo, tra gli anni Settanta e Ottanta, sono state proposte diverse varianti, come quella di **Gary Brewer**, che ha interpretato il ciclo di policy secondo uno **schema circolare a sei fasi**. Il merito di questi modelli è di aver introdotto l'interpretazione del processo di policy come un **ciclo continuo**, che trascende i confini di uno schema fisso, definito in termini di nascita e morte. Il processo subisce infatti continue modificazioni, riformulazioni e riadattamenti, dato il contatto continuo con l'esterno; inoltre le policies si sviluppano in un **ambiente denso di politiche già esistenti**. È quindi possibile che un ciclo non si presenti come un unico movimento circolare che si ripete in modo uguale, ma come una **serie di movimenti più piccoli al suo interno**.
+**Le varianti circolari: Brewer.** Per questo motivo, tra gli anni Settanta e Ottanta, sono state proposte diverse varianti, come quella di **Gary Brewer**, che ha interpretato il ciclo di policy secondo uno **schema circolare a sei fasi** [promemoria: *invention/initiation* (ideazione/avvio), *estimation* (stima), *selection* (selezione), *implementation* (attuazione), *evaluation* (valutazione), *termination* (conclusione)]. Il merito di questi modelli è di aver introdotto l'interpretazione del processo di policy come un **ciclo continuo**, che trascende i confini di uno schema fisso, definito in termini di nascita e morte. Il processo subisce infatti continue modificazioni, riformulazioni e riadattamenti, dato il contatto continuo con l'esterno; inoltre le policies si sviluppano in un **ambiente denso di politiche già esistenti**. È quindi possibile che un ciclo non si presenti come un unico movimento circolare che si ripete in modo uguale, ma come una **serie di movimenti più piccoli al suo interno**.
 
 **La versione più accreditata: cinque fasi.** La versione più accreditata scompone il processo in cinque fasi:
 
@@ -278,7 +280,7 @@ La tipologia di Wilson richiama l’attenzione su altre due sfide: l’indiffere
 
 Non è raro che, nella formazione dell'agenda, vi siano **conflitti tra gruppi per la definizione dei problemi**.
 
-**I modelli socio-economici.** I primi modelli di *agenda setting* si sono concentrati su **aspetti economici e sociali** come variabili esplicative: la formazione dell'agenda sarebbe determinata da variabili economiche, facendo così sovrapporre agli obiettivi da raggiungere le politiche di welfare e lo sviluppo tecnologico. Secondo questa tesi, i **Paesi con un alto livello di industrializzazione tendono a convergere verso il medesimo mix di politiche pubbliche**.
+**I modelli socio-economici.** I primi modelli di *agenda setting* si sono concentrati su **aspetti economici e sociali** come variabili esplicative: la formazione dell'agenda sarebbe determinata da variabili economiche: il **livello di sviluppo economico e tecnologico** determinerebbe le politiche di welfare e gli obiettivi da perseguire. Secondo questa tesi, i **Paesi con un alto livello di industrializzazione tendono a convergere verso il medesimo mix di politiche pubbliche**.
 
 **I modelli politico-economici e il ciclo politico-economico.** Vi sono poi **modelli politico-economici**, che tendono a considerare simultaneamente il peso delle variabili politiche ed economiche nella spiegazione della formazione dell'agenda istituzionale. Secondo questi modelli è possibile prevedere:
 - i **tipi di intervento** di policy, sulla base dell'**orientamento ideologico del partito di governo**;
@@ -286,19 +288,19 @@ Non è raro che, nella formazione dell'agenda, vi siano **conflitti tra gruppi p
 
 Secondo il modello del **ciclo politico-economico**, dunque, è la politica a influenzare i risultati macroeconomici, determinando le priorità economiche.
 
-**I monopoli di policy.** In questa prospettiva acquistano un ruolo di primo piano i cosiddetti **monopoli di policy**, cioè i soggetti che **controllano l'immagine di un determinato problema di policy**. La costruzione di un monopolio di policy è legata alla **disponibilità di risorse**: all'interno di una data società vi sono individui e gruppi che hanno maggiori possibilità di proporre la propria definizione dei problemi, costruendola socialmente grazie a maggiori risorse. È questo l'**uso strategico della copertura mediatica**.
+**I monopoli di policy.** Nello studio della formazione dell'agenda acquistano poi un ruolo di primo piano [promemoria: il concetto è di Baumgartner e Jones, teoria dell'equilibrio punteggiato] i cosiddetti **monopoli di policy**, cioè i soggetti che **controllano l'immagine di un determinato problema di policy**. La costruzione di un monopolio di policy è legata alla **disponibilità di risorse**: all'interno di una data società vi sono individui e gruppi che hanno maggiori possibilità di proporre la propria definizione dei problemi, costruendola socialmente grazie a maggiori risorse. È questo l'**uso strategico della copertura mediatica**.
 
 **L'agenda setting mediatica e il framing.** L'informazione politica viene spesso interpretata come il risultato di **processi di negoziazione della notiziabilità**. L'influenza dei media sul *policy making* è generalmente associata a una loro funzione detta anch'essa ***agenda setting***. L'*agenda setting* mediatica indica l'**influenza dei media sulla percezione dei temi sociali e politici da parte del pubblico**, per il semplice fatto di concedere attenzione a certi eventi e di ignorarne altri. Si verifica inoltre il fenomeno del ***framing***, cioè la capacità dei media di **contestualizzare temi e problemi in apposite cornici interpretative**.
 
 **I tre modelli di Cobb, Ross e Ross.** **Cobb, Ross e Ross** individuano come variabile chiave il **tipo di regime politico** e distinguono tre schemi di formazione dell'agenda, associati a regimi politici diversi:
 - l'***outside initiation model***, associato alle **democrazie liberali**: assumono un ruolo di primo piano i **gruppi sociali**, cioè attori non governativi, che espongono un determinato problema e agiscono in modo da espandere il consenso intorno a esso, per favorirne l'inserimento nell'agenda politica e poi in quella istituzionale;
-- il ***mobilization model***, associato ai **regimi totalitari**: una determinata *issue* viene inserita nell'agenda dagli stessi attori politico-amministrativi;
+- il ***mobilization model***, associato ai **regimi totalitari**: sono gli stessi **leader politici** a inserire una determinata *issue* nell'**agenda istituzionale**; poi cercano di estenderla all'agenda pubblica, **mobilitando il sostegno** dei cittadini necessario per l'attuazione;
 - l'***inside initiation model***: i **gruppi di interesse che hanno accesso istituzionale ai circuiti decisionali** danno avvio al processo di policy senza promuovere l'espansione del consenso intorno al problema, e anzi ostacolandone la discussione pubblica.
 
 | Modello | Regime | Chi avvia | Consenso e discussione pubblica |
 |---|---|---|---|
 | *Outside initiation* | Democrazie liberali | Gruppi sociali (attori non governativi) | Si cerca di espanderli |
-| *Mobilization* | Regimi totalitari | Attori politico-amministrativi | — |
+| *Mobilization* | Regimi totalitari | Leader politici (agenda istituzionale) | Si cerca di espanderli dopo, per sostenere l'attuazione |
 | *Inside initiation* | — | Gruppi di interesse con accesso istituzionale | Si evita di espanderli, anzi si ostacola la discussione |
 
 **La finestra di policy di Kingdon.** Il modello della **finestra di policy** (*policy window*), elaborato da **Kingdon**, si basa sul riconoscimento di **tre insiemi di variabili, o flussi**, che interagiscono tra loro:
@@ -323,7 +325,7 @@ La **selezione** consiste nel **restringimento delle diverse alternative alle op
 
 Può accadere che, nella fase di individuazione e di analisi delle alternative, **non si arrivi a una decisione formale**. In primo luogo possono crearsi **conflitti o pressioni** di vario genere; inoltre la formulazione **non è necessariamente limitata a un solo insieme di attori**: possono esservi più gruppi che propongono soluzioni contrastanti.
 
-In una visione che integra i due approcci, l'**analisi delle strutture di potere** che accompagnano i processi formulativi deve essere sviluppata con una **prospettiva dinamica**, capace di individuare:
+In una visione integrata, l'**analisi delle strutture di potere** che accompagnano i processi formulativi deve essere sviluppata con una **prospettiva dinamica**, capace di individuare:
 - gli **elementi strutturali** della distribuzione del potere;
 - gli **elementi contingenti**, legati alla capacità degli attori che, meno dotati di **rendite di posizione**, utilizzano altre risorse per influenzare le attività formulative.
 
@@ -349,7 +351,7 @@ Le **policy communities** descrivono meglio la realtà europea, che presenta ass
 
 **La policy community in senso sociologico.** La *policy community* è una **comunità in senso sociologico**, fondata sulla **condivisione di un medesimo sistema di valori**, che si traduce in una comune percezione dei problemi, ed eventualmente delle soluzioni, da parte dei suoi partecipanti.
 
-**Le advocacy coalitions.** Si può inoltre parlare di ***advocacy coalition*** (coalizione di sostegno). Essa implica la **condivisione di credenze basate sulla medesima percezione del problema** di policy, che tiene unita la coalizione, oltre alla condivisione degli stessi interessi. La capacità di una *advocacy coalition* di far adottare determinate politiche è influenzata da una serie di **fattori interni** alla coalizione e anche **esterni**, legati al contesto sociale. All'interno di un medesimo sistema possono esservi **più *advocacy coalitions***.
+**Le advocacy coalitions.** Si può inoltre parlare di ***advocacy coalition*** (coalizione di sostegno) [promemoria: modello di Sabatier]. Essa implica la **condivisione di credenze basate sulla medesima percezione del problema** di policy, che tiene unita la coalizione, oltre alla condivisione degli stessi interessi. La capacità di una *advocacy coalition* di far adottare determinate politiche è influenzata da una serie di **fattori interni** alla coalizione e anche **esterni**, legati al contesto sociale. All'interno di un medesimo sistema possono esservi **più *advocacy coalitions***.
 
 ### Chi decide: decisori formali e decisori sostanziali
 
@@ -359,7 +361,7 @@ Accanto ai **decisori in senso formale** vi sono i **decisori in senso sostanzia
 
 ### La razionalità degli attori: dalla scelta razionale alle «buone ragioni»
 
-**La versione standard: la scelta razionale.** Il più delle volte gli individui si comportano come previsto dalla **teoria della scelta razionale**: ordinano le loro preferenze in modo stabile e coerente, cercano informazioni sulle conseguenze delle varie scelte possibili, attribuiscono un'utilità a ciascuna di esse e infine scelgono. La scelta razionale è la ***one best way***, che individua l'alternativa dotata della **massima utilità attesa**: è l'attività propria dell'***homo economicus***, e si parla in tal caso di **versione standard** della razionalità.
+**La versione standard: la scelta razionale.** Secondo la **teoria della scelta razionale**, gli individui ordinano le loro preferenze in modo stabile e coerente, cercano informazioni sulle conseguenze delle varie scelte possibili, attribuiscono un'utilità a ciascuna di esse e infine scelgono. La scelta razionale è la ***one best way***, che individua l'alternativa dotata della **massima utilità attesa**: è l'attività propria dell'***homo economicus***, e si parla in tal caso di **versione standard** della razionalità.
 
 **Weber e Pareto.** La versione standard è accostabile alla **razionalità rispetto allo scopo** di cui parla Max Weber e alle **azioni logiche** di cui parla Vilfredo Pareto. Entrambi avvertirono però l'esigenza di considerare anche altre forme di comportamento umano: le **azioni non logiche**, e perciò irrazionali, nel caso di Pareto; l'agire **affettivo**, **tradizionale** e **razionale rispetto al valore** nel caso di Weber. Weber è quindi l'antesignano di una **concezione pluralista della razionalità**.
 
@@ -433,7 +435,7 @@ Pressman e Wildavsky propongono due visioni dell’implementazione. Nella vision
 
 ### Le generazioni di studi sull'implementazione
 
-La **prima generazione** di studi dell'*implementation research* ha messo in evidenza la complessità intrinseca del processo di implementazione. Si sono poi delineate **due prospettive**:
+La **prima generazione** di studi dell'*implementation research* ha messo in evidenza la complessità intrinseca del processo di implementazione. La **seconda generazione** si è divisa tra **due prospettive**:
 - la prima considera l'attuazione come un **processo gerarchico**, volto a far sì che i funzionari incaricati dell'implementazione svolgano più efficacemente il loro lavoro (approccio ***top-down***);
 - la seconda considera l'implementazione come l'**attuazione di strategie di *problem solving*** (approccio ***bottom-up***).
 
@@ -473,13 +475,13 @@ Il confronto tra i due modelli mostra la necessità di distinguere, sul piano an
 
 **La terza generazione.** La terza generazione di studi, collocata tra *top-down* e *bottom-up*, assume una **prospettiva integrativa** e ha un approccio **più scientifico** rispetto alle due generazioni precedenti, perché pone l'accento sulla **verifica di ipotesi teoriche** attraverso l'**operazionalizzazione dei concetti** e adeguate **osservazioni empiriche**.
 
-**Difficoltà tecnica e molteplicità degli attori.** Le decisioni di policy comportano **livelli diversi di difficoltà tecnica**, che possono incidere sulle modalità attuative: alcune politiche sono di facile interpretazione, altre incontrano difficoltà di attuazione per il **coinvolgimento di più livelli di governo**. L'attuazione consiste di processi complessi, cui partecipa una **molteplicità di attori istituzionali e sociali**, destinatari delle politiche o comunque coinvolti a vario titolo, spesso con **obiettivi divergenti**. La complessità dell'**azione congiunta** tra i diversi apparati coinvolti e la loro **capacità di cooperazione** giocano pertanto un ruolo determinante per la *performance* delle politiche. Nel **gioco dell'implementazione** è inoltre di importanza primaria la **pluralità di ruoli e di strategie**, che gli studiosi hanno caratterizzato in modo diverso.
+**Difficoltà tecnica e molteplicità degli attori.** Le decisioni di policy comportano **livelli diversi di difficoltà tecnica**, che possono incidere sulle modalità attuative: alcune politiche sono di facile attuazione, altre incontrano difficoltà di attuazione per il **coinvolgimento di più livelli di governo**. L'attuazione consiste di processi complessi, cui partecipa una **molteplicità di attori istituzionali e sociali**, destinatari delle politiche o comunque coinvolti a vario titolo, spesso con **obiettivi divergenti**. La complessità dell'**azione congiunta** tra i diversi apparati coinvolti e la loro **capacità di cooperazione** giocano pertanto un ruolo determinante per la *performance* delle politiche. Nel **gioco dell'implementazione** è inoltre di importanza primaria la **pluralità di ruoli e di strategie**, che gli studiosi hanno caratterizzato in modo diverso.
 
 **Un processo politico.** Il processo di implementazione si presenta come un **processo prevalentemente politico**, più che come un'attività tecnica di tipo esecutivo. Lo studio dell'implementazione non può quindi essere disgiunto dal **contesto socio-economico e politico** in cui le politiche trovano attuazione, che ne influenza le modalità attuative.
 
 ### La quinta fase: apprendimento e valutazione
 
-**La valutazione ex post.** Una volta che una policy è stata implementata ed è trascorso un tempo sufficiente perché dispieghi i suoi effetti, si potrebbe immaginare come opportuna, e anzi doverosa, una **valutazione *ex post***: un controllo condotto **con dati attendibili e con metodo scientifico** per verificare se e quanto la policy abbia raggiunto i suoi **obiettivi dichiarati**, se e quanto abbia prodotto [effetti…], se e quanto abbia comportato uno **spreco di risorse**, se abbia soddisfatto certi **bisogni**, e così via (sui metodi della valutazione *ex post* si veda il capitolo 8 della Parte seconda).
+**La valutazione ex post.** Una volta che una policy è stata implementata ed è trascorso un tempo sufficiente perché dispieghi i suoi effetti, si potrebbe immaginare come opportuna, e anzi doverosa, una **valutazione *ex post***: un controllo condotto **con dati attendibili e con metodo scientifico** per verificare se e quanto la policy abbia raggiunto i suoi **obiettivi dichiarati**, se e quanto abbia prodotto **effetti inattesi o indesiderati**, se e quanto abbia comportato uno **spreco di risorse**, se abbia soddisfatto certi **bisogni**, e così via (sui metodi della valutazione *ex post* si veda il capitolo 8 della Parte seconda).
 
 **Dalla valutazione all'apprendimento.** Questa fase non sempre si verifica, ma ciò non significa che una valutazione manchi del tutto. Si possono avere **valutazioni parziali, unilaterali, interessate**, che possono giungere a risultati perfino opposti rispetto a quelli di una valutazione *ex post* fatta come si deve. Per questo è più opportuno parlare di **apprendimento**: ciascuno, a modo proprio e dal proprio **angolo visuale**, si fa un'idea di come sono andate le cose ed eventualmente dell'opportunità di cambiarle. A seconda delle vicende, un apprendimento di questo tipo può essere **stigmatizzato come di parte** oppure, al contrario, **trovare udienza**. L'apprendimento è quindi, per così dire, un **bilancio positivo o negativo dal proprio punto di vista**. Proprio in virtù della **razionalità parziale** degli attori, non si può parlare in questo caso di valutazione *ex post* in senso proprio.
 
@@ -543,7 +545,7 @@ La coesione europea si attua attraverso il Fondo europeo di sviluppo regionale (
 
 La coesione nazionale si attua con il Fondo per lo sviluppo e la coesione (FSC), già Fondo per le aree sottoutilizzate, che finanzia progetti strategici infrastrutturali e immateriali per rimuovere gli squilibri economici e sociali, e con il Fondo di rotazione istituito dalla legge n. 183 del 1987, che assicura il cofinanziamento nazionale dei programmi europei e finanzia programmi complementari.
 
-Per il ciclo 2021-2027, in risposta alla pandemia, l’Unione ha affiancato ai fondi strutturali l’iniziativa Next Generation EU, del valore complessivo di 750 miliardi, di cui 577 destinati al Dispositivo per la ripresa e la resilienza. Per l’Italia il PNRR vale 194,4 miliardi, a cui si aggiungono 30,6 miliardi di risorse nazionali del Piano nazionale complementare.
+Per il ciclo 2021-2027, in risposta alla pandemia, l’Unione ha affiancato ai fondi strutturali l’iniziativa Next Generation EU, del valore complessivo di 750 miliardi, di cui 672,5 destinati al Dispositivo per la ripresa e la resilienza (importi a prezzi 2018; a prezzi correnti il Dispositivo vale 723,8 miliardi). Per l’Italia il PNRR vale 194,4 miliardi, a cui si aggiungono 30,6 miliardi di risorse nazionali del Piano nazionale complementare.
 
 ### L’Accordo di partenariato e la programmazione nazionale
 
@@ -699,7 +701,7 @@ Due variabili sono correlate quando variano insieme, nella stessa direzione o in
 
 Si pensi a una regressione che spiega il PIL pro capite con il livello di istruzione, controllando per temperatura, latitudine e appartenenza all’OCSE. Il modello stima una correlazione, non un nesso causale: è l’istruzione a produrre ricchezza, o sono i Paesi ricchi a investire di più in istruzione? E i fattori geografici o l’appartenenza all’OCSE non spiegano già, da soli, una parte della ricchezza? Il problema si affronta con procedure statistiche di controllo e soprattutto con un modello teorico che giustifichi la direzione della causalità e l’irrilevanza delle variabili terze.
 
-La retta di regressione è il miglior stimatore della relazione tra due variabili, perché minimizza la distanza dei punti osservati. La dispersione dei punti attorno alla retta esprime il margine di incertezza: con un intervallo di circa due deviazioni standard attorno alla stima si ha una probabilità del 95% di includere il valore vero. Nella regressione multivariata il coefficiente di una variabile è condizionato alle altre variabili inserite nel modello, e infatti cambia quando se ne aggiungono di nuove; è un’applicazione del concetto di probabilità condizionata, per cui la probabilità di un evento cambia sapendo che se ne è verificato un altro. I risultati si comunicano illustrando i metodi usati e i relativi margini di incertezza.
+La retta di regressione è il miglior stimatore della relazione tra due variabili, perché minimizza la somma dei quadrati delle distanze dei punti osservati dalla retta (metodo dei minimi quadrati). La dispersione dei punti attorno alla retta esprime il margine di incertezza: con un intervallo di circa due errori standard attorno alla stima si ha una probabilità del 95% di includere il valore vero. Nella regressione multivariata il coefficiente di una variabile è condizionato alle altre variabili inserite nel modello, e infatti cambia quando se ne aggiungono di nuove; è un’applicazione del concetto di probabilità condizionata, per cui la probabilità di un evento cambia sapendo che se ne è verificato un altro. I risultati si comunicano illustrando i metodi usati e i relativi margini di incertezza.
 
 ## 7. Strumenti qualitativi di valutazione
 
