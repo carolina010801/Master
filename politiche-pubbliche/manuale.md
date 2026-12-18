@@ -423,6 +423,65 @@ Nelle politiche pubbliche, i soggetti **formalmente responsabili** dell'adozione
 
 Accanto ai **decisori in senso formale** vi sono i **decisori in senso sostanziale**, e soggetti che possono essere entrambe le cose. Moltissimi partecipano al processo di policy decidendo qualcosa: il singolo elettore, oppure lo studioso morto svariati anni prima. Si hanno così **gradi di decisionalità diversi**, cioè partecipanti più o meno influenti a seconda delle circostanze. La **costellazione dei decisori** muta a seconda del sistema di governo, della materia trattata e del momento storico, e anche il peso dei singoli decisori varia da situazione a situazione.
 
+### Le condizioni strutturali del policy making
+
+Il ruolo dei decisori nel processo di policy, e in particolare quello delle assemblee legislative e degli esecutivi, dipende da talune **condizioni strutturali**:
+1. Presidenzialismo e parlamentarismo;
+2. La competenza legislativa;
+3. Le regole formali e informali;
+4. La composizione dell'assemblea;
+5. Il carico di lavoro;
+6. Leadership e disciplina dell'assemblea;
+7. La maggioranza legislativa;
+8. La posizione dell'esecutivo e dei suoi membri;
+9. Le burocrazie ministeriali;
+10. Le *policy communities*;
+11. I *policy styles*.
+
+#### Presidenzialismo e parlamentarismo
+
+[da completare con la dettatura]
+
+#### La competenza legislativa
+
+[da completare con la dettatura]
+
+#### Le regole formali e informali
+
+[da completare con la dettatura]
+
+#### La composizione dell'assemblea
+
+[da completare con la dettatura]
+
+#### Il carico di lavoro
+
+[da completare con la dettatura]
+
+#### Leadership e disciplina dell'assemblea
+
+[da completare con la dettatura]
+
+#### La maggioranza legislativa
+
+[da completare con la dettatura]
+
+#### La posizione dell'esecutivo e dei suoi membri
+
+[da completare con la dettatura]
+
+#### Le burocrazie ministeriali
+
+[da completare con la dettatura]
+
+#### Le *policy communities*
+
+[da completare con la dettatura] (sulle *policy communities* come reti di policy si veda anche il paragrafo «Le reti di policy nella formulazione»).
+
+#### I *policy styles*
+
+[da completare con la dettatura]
+
 ### La razionalità degli attori: dalla scelta razionale alle «buone ragioni»
 
 **La versione standard: la scelta razionale.** Secondo la **teoria della scelta razionale**, gli individui ordinano le loro preferenze in modo stabile e coerente, cercano informazioni sulle conseguenze delle varie scelte possibili, attribuiscono un'utilità a ciascuna di esse e infine scelgono. La scelta razionale è la ***one best way***, che individua l'alternativa dotata della **massima utilità attesa**: è l'attività propria dell'***homo economicus***, e si parla in tal caso di **versione standard** della razionalità.
