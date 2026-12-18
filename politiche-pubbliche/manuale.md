@@ -167,6 +167,20 @@ L'approccio valutativo si limita perciò a una **normatività condizionale e tec
 
 ## 3. Tipi di politiche pubbliche
 
+### Benefici e costi: beni pubblici, beni collettivi e gruppi olsoniani
+
+**Ogni politica tocca qualcuno.** Ciascuna politica pubblica incide sulla posizione di certe categorie di soggetti. Anche quando non vi sia alcuna spendita di mezzi pubblici, le varie categorie sociali possono comunque essere attente al modo in cui una certa policy dà forma a una certa idea di interesse pubblico, sia in termini di **benefici, materiali e simbolici**, sia in termini di **costi**.
+
+**Bene pubblico e bene collettivo.**
+- Il **bene pubblico** riguarda fasce vastissime di persone, talvolta l'intero genere umano.
+- Il **bene collettivo** è invece goduto soltanto dagli appartenenti a certi gruppi.
+
+**I gruppi di piccole dimensioni.** La situazione è particolare nei **gruppi di piccole dimensioni**. Qui le cose possono cambiare, perché vi è un **forte controllo sociale** e perché, essendo in pochi, il beneficio che ciascun partecipante ottiene dalla produzione del bene collettivo è per lui **significativo**. **Olson** chiama questi gruppi anche **coalizioni distributive**, e riescono a essere molto incisivi.
+
+**Costi e benefici concentrati o diffusi.** I benefici e i costi che riguardano solo piccoli gruppi si dicono **concentrati**; quelli che riguardano categorie vaste e disarticolate si dicono **diffusi**.
+
+**Gruppi olsoniani e non olsoniani.** Si parla quindi di **gruppi olsoniani**, caratterizzati dal **presupposto dell'egoismo razionale**. Vi sono poi i **gruppi non olsoniani** [da completare: il loro rapporto con il presupposto dell'egoismo razionale].
+
 ### Dalle classificazioni alle tipologie
 
 Le politiche pubbliche sono numerosissime e, su un piano descrittivo, possono essere classificate secondo criteri molto diversi: la materia, la natura, la portata, il livello di governo, il contenuto ideologico, il carattere nel tempo e il grado di interdipendenza. Il modo più consueto è far riferimento al contenuto, cioè all’ambito su cui intervengono: si parla così di politiche ambientali, economiche, industriali, previdenziali, del lavoro, della salute, dell’immigrazione, della sicurezza, dell’istruzione. Queste distinzioni corrispondono grosso modo alla ripartizione dei ministeri, degli assessorati regionali o delle direzioni generali dell’Unione europea. Un’altra classificazione diffusa è quella per livello di governo: alcune politiche sono gestite esclusivamente a livello europeo, come la politica monetaria nei Paesi dell’euro; altre prevalentemente a livello nazionale, come le pensioni e la sanità; molte sono multilivello, come quelle ambientali o urbanistiche, alle quali contribuiscono tutti i livelli di governo, da quello europeo a quello comunale.
@@ -189,6 +203,14 @@ Le **politiche costitutive**, infine, definiscono le regole di fondo del sistema
 
 La tipologia di Lowi mostra che i governi hanno davanti quattro grandi alternative: distribuire, regolare, redistribuire o costituire le regole del gioco. È stata criticata perché i quattro tipi non sono sempre nettamente distinti: le politiche reali sono spesso composite. Le politiche energetiche, per esempio, mescolano misure distributive, come incentivi e sussidi finanziati dalla fiscalità generale o caricati sulle bollette, e misure regolative, come le regole sulla localizzazione degli impianti, e il mix può cambiare nel tempo. La tipologia resta però un quadro semplice e potente, utile anche a leggere l’evoluzione dello Stato: lo Stato liberale ottocentesco si basava soprattutto su politiche regolative; lo Stato sociale novecentesco ha privilegiato politiche redistributive, con sanità, scuola e servizi sociali, e distributive; lo Stato neoliberale contemporaneo tende a tornare alle politiche regolative per contenere la spesa pubblica.
 
+**L'ordine dei tipi secondo la distanza dalla coercizione manifesta.** Dal lato dell'offerta, **Lowi** ha distinto quattro tipi di policy in ragione della loro **maggiore o minore distanza dalla coercizione manifesta**. In ordine decrescente di coercizione:
+1. **politiche redistributive**: vi è una chiara contrapposizione tra **vasti gruppi di vincenti e di perdenti**; la vicinanza alla coercizione è **massima**;
+2. **politiche regolative**: è spesso presente un **elevato grado di coercitività**; i provvedimenti impongono restrizioni o oneri di altro tipo su certe attività e si rivolgono a **vaste categorie di destinatari**, il che produce uno svantaggio per chi svolge le attività regolate;
+3. **politiche costitutive**: sono **più lontane dalla coercitività esplicita** e riguardano l'**organizzazione dei poteri pubblici**, la ripartizione delle competenze e in particolare l'**istituzione di nuovi organismi**;
+4. **politiche distributive**: il grado di coercizione è **minimo**; consistono nell'**erogazione di benefici diretti, particolaristici e disaggregabili** a gruppi di soggetti ben individuati, talvolta di dimensioni molto piccole.
+
+**I limiti della tipologia.** L'intuizione di Lowi ha dato una **marcata svolta** allo studio delle politiche pubbliche, ma non è esente da difetti: lo **stesso provvedimento può ricadere contemporaneamente in più tipi** di politiche, e la tipologia viola quindi la **clausola della mutua esclusività**.
+
 ### La tipologia di Wilson
 
 James Q. Wilson parte dal presupposto che ogni politica crei vantaggi e svantaggi, cioè benefici e costi, e che entrambi possano essere concentrati o diffusi. I benefici sono concentrati quando vanno a categorie ben individuabili, come i contributi agli agricoltori o alle imprese, e diffusi quando riguardano tutta la collettività, come il miglioramento della qualità dell’aria. I costi sono concentrati quando ricadono su gruppi precisi, come l’obbligo per le imprese di ridurre le emissioni, e diffusi quando sono a carico di tutti, per esempio attraverso le imposte.
@@ -197,9 +219,22 @@ La distinzione conta perché incide sull’intensità delle preferenze. Chi sopp
 
 Dall’incrocio nascono quattro situazioni. Con **costi e benefici concentrati** si hanno politiche corrispondenti alle redistributive di Lowi: si tolgono risorse a gruppi ben individuati per darle ad altri, e il conflitto è acceso, con mobilitazione intensa di entrambe le parti. Con **costi e benefici diffusi** nessuno ha un forte incentivo a mobilitarsi, né a favore né contro: occorre superare l’indifferenza dei cittadini e fare i conti con i comportamenti opportunistici in fase di attuazione. L’esempio è la raccolta differenziata: i benefici ambientali sono di tutti, ma la politica funziona solo se ciascuno sopporta il piccolo costo di separare i rifiuti, e la tentazione di sottrarsi, il cosiddetto *free riding*, se diffusa, fa fallire la politica. Con **costi diffusi e benefici concentrati** si hanno le politiche distributive di Lowi, le più facili da approvare: i beneficiari le chiedono con forza e nessuno si oppone, perché i costi si disperdono su tutti i contribuenti. Con **costi concentrati e benefici diffusi**, infine, pochi pagano per il vantaggio di tutti: è il caso dell’obbligo per le industrie di installare filtri per le emissioni, che produce un bene pubblico, l’aria più pulita, a fronte di costi privati. I gruppi colpiti si oppongono con forza, mentre i beneficiari, che percepiscono poco il vantaggio, si mobilitano scarsamente.
 
+**La tassonomia di Wilson secondo il libro.** **Wilson** ha formulato successivamente una tassonomia che si presta meno a obiezioni di questo genere. La sua classificazione si basa sul **grado di concentrazione o diffusione dei benefici e dei costi** generati dai vari provvedimenti:
+- **costi concentrati e benefici concentrati**: il grado di **conflittualità tra gruppi di interesse è massimo**; è una politica **rischiosa**, perché la gratitudine di un gruppo è controbilanciata dall'inimicizia dell'altro;
+- **costi concentrati e benefici diffusi**: il gruppo che subisce i costi tenderà a **opporsi** al provvedimento, mentre il gruppo dei potenziali beneficiari sarà **vasto, disarticolato e poco incline a nutrire gratitudine**;
+- **costi diffusi e benefici diffusi**: di norma queste politiche **non vengono richieste in modo pressante**, data la disarticolazione dei potenziali beneficiari; d'altro canto non garantiscono benefici nettamente tangibili a fasce determinate dell'elettorato, il che le rende **poco paganti in termini di consenso**;
+- **costi diffusi e benefici concentrati**: è il tipo di politica che appare **più conveniente per un decisore elettivo**.
+
+| | Benefici concentrati | Benefici diffusi |
+|---|---|---|
+| **Costi concentrati** | Conflitto massimo tra gruppi; politica rischiosa | Forte opposizione di chi paga, beneficiari disarticolati e poco grati |
+| **Costi diffusi** | Politica più conveniente per il decisore elettivo | Poca domanda pressante, poco pagante in termini di consenso |
+
 ### Le politiche determinano la politica
 
 Il punto chiave di Lowi e Wilson è che a ogni tipo di politica corrisponde una diversa struttura delle relazioni tra gli attori. In questo modo rovesciano la visione tradizionale, secondo cui le politiche sono il prodotto della sfera politica. Lowi afferma in modo provocatorio che «le politiche determinano la politica»: gli attori che si attivano e le relazioni che si stabiliscono tra loro dipendono dalla natura dell’oggetto del contendere.
+
+Secondo Lowi, dunque, **non è sempre vero che la *politics* determini la *policy***: è possibile anche che sia la ***policy* a determinare la *politics***.
 
 Questa tesi si inseriva nel dibattito americano tra elitisti, per i quali le decisioni dipendono da pochi soggetti influenti, e pluralisti, per i quali derivano dall’interazione di moltissimi gruppi. Lowi mostrò che entrambe le interpretazioni potevano essere corrette: non esiste un’unica arena del potere, ma arene diverse a seconda del tipo di politica. Le politiche redistributive tendono a essere trattate in arene elitarie, ristrette e coese; quelle regolative e distributive in arene pluraliste, più ampie e aperte.
 
