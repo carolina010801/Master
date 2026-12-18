@@ -28,5 +28,5 @@ Questo ambiente serve esclusivamente alla redazione dei temi assegnati settimana
 
 - L'ambiente ospita anche il manuale di studio di politiche pubbliche (Master «Next Generation PA», Roma Tre), in un unico file: `politiche-pubbliche/manuale.md`.
 - La base sono i due manuali tratti dai materiali di lezione; l'utente detta via via le parti tratte dal libro, che vanno integrate nel punto pertinente del manuale (non accodate), segnalando doppioni o incongruenze.
-- Valgono le stesse regole sulle fonti: nessun autore, dato o riferimento inventato; i dubbi si segnalano all'utente invece di correggere d'iniziativa.
+- Valgono le stesse regole sulle fonti: nessun autore, dato o riferimento inventato. Le frasi dettate poco chiare o errate si sistemano direttamente, servendosi dei PDF o di fonti verificate in rete, e si riepilogano all'utente le modifiche fatte; si chiede all'utente solo quando non si riesce a ricostruire il senso con sicurezza.
 - L'indice e la struttura definitiva si sistemano passo passo, su indicazione dell'utente.
