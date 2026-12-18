@@ -13,7 +13,8 @@ Base: i due manuali di studio tratti dai materiali di lezione («Analisi delle p
 - 3\. Tipi di politiche pubbliche
 - 4\. Il ciclo di policy
 - 5\. L’implementazione
-- 6\. Concetti chiave da ricordare
+- 6\. La dimensione sovranazionale ed europea delle politiche pubbliche
+- 7\. Concetti chiave da ricordare
 
 **Parte seconda – Tecniche e strumenti per le politiche pubbliche**
 
@@ -548,7 +549,32 @@ Il confronto tra i due modelli mostra la necessità di distinguere, sul piano an
 
 **Dalla valutazione all'apprendimento.** Questa fase non sempre si verifica, ma ciò non significa che una valutazione manchi del tutto. Si possono avere **valutazioni parziali, unilaterali, interessate**, che possono giungere a risultati perfino opposti rispetto a quelli di una valutazione *ex post* fatta come si deve. Per questo è più opportuno parlare di **apprendimento**: ciascuno, a modo proprio e dal proprio **angolo visuale**, si fa un'idea di come sono andate le cose ed eventualmente dell'opportunità di cambiarle. A seconda delle vicende, un apprendimento di questo tipo può essere **stigmatizzato come di parte** oppure, al contrario, **trovare udienza**. L'apprendimento è quindi, per così dire, un **bilancio positivo o negativo dal proprio punto di vista**. Proprio in virtù della **razionalità parziale** degli attori, non si può parlare in questo caso di valutazione *ex post* in senso proprio.
 
-## 6. Concetti chiave da ricordare
+## 6. La dimensione sovranazionale ed europea delle politiche pubbliche
+
+### Politiche oltre lo Stato-nazione
+
+Sono sempre più importanti gli ambiti di policy in cui le decisioni tengono conto della **dimensione sovranazionale**, talvolta mondiale. Lo **Stato-nazione perde formalmente quote di sovranità** a vantaggio di livelli sovranazionali. Si moltiplicano così i ***policy networks* transnazionali**, composti da **tecnocrati** che parlano lo stesso linguaggio economico e condividono le stesse priorità. Vi sono anche istituzioni che **«legano le mani» alle politiche nazionali**: è il caso dell'**Organizzazione mondiale del commercio (OMC)**, le cui decisioni vincolano gli Stati negli scambi commerciali.
+
+### L'Unione europea come sistema politico
+
+L'Unione europea è analizzata come un **sistema politico**, e le sue peculiarità hanno importanti ripercussioni sul tipo di politiche che produce.
+- **L'integrazione economica come macro-obiettivo.** L'essersi prefissata come macro-obiettivo l'**integrazione economica** ha come prima conseguenza che gli Stati membri devono **astenersi da interventi che la ostacolino**, distorcendo il funzionamento del mercato comune.
+- **La Commissione.** È stata creata come organo **volutamente privo di mandato elettivo**, per garantire l'**applicazione dei trattati** e operare per la realizzazione del **mercato comune**. In origine le proposte di politiche comunitarie provenivano da questo soggetto, che non rispondeva in sede elettorale, mentre il **potere di approvazione spettava al Consiglio**, composto dagli esponenti degli esecutivi nazionali.
+- **Un bilancio limitato.** L'Unione **non ha il potere di imporre tasse proprie**: ha perciò introiti relativamente contenuti e una **limitata capacità di spesa**. Le due più importanti **politiche erogatorie** sono state la **politica agricola comune (PAC)** e la **politica di coesione**, volta a favorire lo sviluppo dei territori più svantaggiati dell'Unione (sulla coesione si veda il capitolo 2 della Parte seconda).
+- **Lo Stato regolatore.** Proprio per questo l'Unione si atteggia a **Stato regolatore** [promemoria: Majone]: la regolazione costa poco al bilancio europeo, perché i costi ricadono sui soggetti regolati (si vedano le opzioni di intervento nel capitolo 3). In questa veste la Commissione ha individuato aree di intervento sempre nuove, facendo leva anche sulla **teoria dei poteri impliciti**.
+
+### L'europeizzazione
+
+L'influenza dell'Unione europea è oggi uno dei **fattori esplicativi più importanti** nell'analisi delle politiche degli Stati membri, e si parla molto di **europeizzazione**. Oggi il fenomeno consiste soprattutto nel sollecitare gli Stati membri a elaborare soluzioni coerenti con gli indirizzi europei.
+
+Il ***policy making* europeo** nasce da processi di **negoziazione, imitazione e diffusione**, nei quali i **governi nazionali** e i **gruppi di interesse nazionali** svolgono un ruolo importante insieme alle istituzioni europee. Vi è quindi una **relazione di reciproca influenza**: se si guarda alla formazione delle politiche pubbliche, più che di europeizzazione in senso unidirezionale è più opportuno parlare di **relazioni reciproche tra il livello europeo e il *policy making* nazionale**.
+
+Si distinguono diverse **modalità di risposta** degli Stati:
+- **inerzia**: mancanza di cambiamento;
+- **adattamento**: il cambiamento si traduce in un semplice adeguamento, **senza modifiche sostanziali**;
+- **trasformazione**: a cambiare è l'**assetto stesso in cui si svolge il comportamento politico**.
+
+## 7. Concetti chiave da ricordare
 
 - **Policy, politics, polity**: esercizio del potere, conquista del potere, identità della comunità politica.
 - **Politica pubblica**: risposta a un problema collettivo e insieme decisione vincolante, frutto di una pluralità di decisioni e attori; non coincide con una legge né con una singola decisione.
