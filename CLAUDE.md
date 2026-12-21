@@ -37,6 +37,7 @@ Questo ambiente si usa anche per esercitarsi con l'inglese. Tutto il materiale s
 - Alle risposte dell'utente si mandano le **correzioni** con breve spiegazione (in italiano) di ogni errore, il punteggio, e si aggiorna `inglese/progressi.md`.
 - Nel quiz successivo si **ripropongono le domande sbagliate** (riformulate o identiche) nella sezione "Ripasso", per verificare i miglioramenti. Un errore si toglie dalla lista "Da ripassare" solo dopo una risposta corretta al ripasso.
 - **Livello**: si parte da B1 e si aumenta gradualmente (B1 → B1+ → B2 → B2+ → C1) quando i punteggi sono stabilmente sopra l'80%; se scendono sotto il 60% si consolida il livello attuale.
+- **Formato (dal quiz 04, scelto dall'utente)**: quiz brevi (circa 30 domande), con **un solo argomento di grammatica** per quiz, preceduto da una breve spiegazione; esercizi graduati (prima scelta multipla, poi completamento, infine correzione di frasi); ripasso di 6–8 domande sui punti più importanti; testo breve (A2+/B1). Si aggiunge complessità un argomento alla volta quando i punteggi superano il 70–80%.
 - I testi possono essere scritti ex novo o ispirati a materiale trovato online; non copiare testi protetti per intero.
 
 ## File

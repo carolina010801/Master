@@ -1,6 +1,6 @@
 # Progressi — Inglese
 
-**Livello attuale:** B1 (consolidare: 65% al quiz 01, 59% al quiz 02)
+**Livello attuale:** B1, formato semplificato dal quiz 04 (un argomento di grammatica per quiz, esercizi guidati)
 
 ## Storico
 
@@ -8,7 +8,8 @@
 |---|---|---|---|---|
 | 01 | 2026-12-03 | B1 | 20/31 (65%) | Comprensione ottima (9/10); deboli lessico (2/6) e tempi verbali |
 | 02 | 2026-12-04 | B1 | 27/46 (59%) | R 10/15 · A 8/10 · B 4/10 · C 3/6 · D 2/5. Lessico del ripasso tutto corretto; punto debole: scelta dei tempi verbali |
-| 03 | 2026-12-21 | B1 | R 7/17 (parziale) | Focus sui tempi al passato |
+| 03 | 2026-12-21 | B1 | R 7/17 (41%), poi interrotto | Troppo lungo e difficile: si passa al formato semplificato |
+| 04 | 2026-12-21 | B1 sempl. | in attesa | Past simple vs present perfect |
 
 ## Da ripassare
 
