@@ -862,6 +862,32 @@ La ricerca sociale si svolge in quattro fasi: il disegno del progetto e la selez
 
 Per valutare una politica servono indicatori su tre livelli. Si pensi a incentivi e sussidi per corsi di recupero di matematica nelle scuole. Gli output sono il risultato immediatamente osservabile e misurano l’efficienza: quante scuole sono coinvolte, quanti corsi attivati, quanti studenti partecipano. Gli outcome sono gli effetti sulle persone e misurano l’efficacia: gli studenti che hanno seguito il corso sono migliorati, anche rispetto a quelli che non l’hanno seguito? L’impatto riguarda gli effetti di lungo periodo: quanti di loro lavoreranno poi nell’ingegneria o nell’informatica?
 
+### L'apparato attuativo: efficienza, efficacia e qualità
+
+**Il vertice strategico e gli input.** In un'organizzazione pubblica vi è un **vertice strategico** [promemoria: Mintzberg]: qui è il *policy maker* a indicare gli **obiettivi** ai quali l'apparato deve dare seguito, specificandoli e rendendoli operativi. Gli **input** tipici di un apparato attuativo sono i vari tipi di **domanda** provenienti dal suo ambiente e i vari tipi di **risorse**.
+
+**Sovraccarico e sovradimensionamento.** Ogni apparato ha una **soglia**, superata la quale ha difficoltà a gestire tutte le domande. Il **sovraccarico** va evitato, e per questo esistono **filtri** di vario tipo: talune domande vengono respinte. Può accadere anche il contrario, cioè che un apparato sia **sovradimensionato** rispetto al suo effettivo carico di domande: in quel caso si ha uno **spreco di risorse**.
+
+**Efficienza produttiva ed efficienza allocativa.** Occorre poi distinguere i diversi tipi di **output**, tenendo conto:
+- dell'**efficienza produttiva**, data dal **rapporto tra output e input**;
+- dell'**efficienza allocativa**, che riguarda il modo in cui in una data società si **distribuiscono o redistribuiscono le utilità**.
+
+**Output e outcome.** Le attività e i loro prodotti (**output**) vanno tenuti distinti dai **risultati** (**outcome**). La buona qualità degli output non produce necessariamente un certo outcome: dovrebbe produrlo, salvo l'intervento di **fattori di disturbo**. L'output ha cioè un'**idoneità potenziale** a generare l'outcome.
+
+**Efficacia e qualità.** Si chiama **efficacia** la capacità di un apparato di **generare outcome servendosi dei propri output**. La **qualità** è una **scala valutativa dell'efficacia**: è l'attitudine di un output a generare, *ceteris paribus*, i risultati desiderati.
+
+**L'efficienza corretta per la qualità.** L'efficienza, correttamente intesa, deve tenere conto della qualità degli output. L'output va perciò moltiplicato per un **coefficiente K di aggiustamento qualitativo**:
+
+> efficienza = (output × K) / input
+
+**I tipi di qualità.** Il coefficiente K tiene conto di diverse dimensioni della qualità:
+- **qualità effettiva**: la reale capacità di una prestazione di generare il risultato;
+- **qualità percepita**: il giudizio soggettivo di chi riceve la prestazione;
+- **qualità attesa**: le aspettative che il soggetto aveva prima di rivolgersi all'apparato;
+- **qualità fisico-strumentale**: locali, comfort, pulizia, accessibilità, segnaletica, illuminazione;
+- **qualità relazionale**: il rapporto tra operatori e utenti;
+- **qualità tecnica**: la correttezza professionale della prestazione.
+
 ### Analisi costi-benefici, costi-efficacia e rendimento sociale
 
 L’analisi costi-benefici valuta i progetti su orizzonti temporali lunghi attraverso il valore attuale netto: si confrontano benefici e costi con il progetto e senza il progetto, anno per anno, e si riportano i valori futuri al presente con un tasso di sconto sociale, che esprime quanto vale oggi una somma che si riceverà in futuro. Il progetto è conveniente se il valore attuale dei benefici netti supera quello dei costi netti. L’analisi richiede di monetizzare tutti i costi e i benefici; quando alcuni non sono facilmente monetizzabili, come il tempo libero, la vita umana o l’inquinamento, si usa l’analisi costi-efficacia, che considera date le variabili non monetizzabili e confronta le alternative solo sui costi.
@@ -961,6 +987,20 @@ La valutazione accompagna tutto il ciclo: ex ante confronta le alternative e sti
 
 Monitorare non è valutare. Se una Regione finanzia corsi di formazione per 1.000 disoccupati e sei mesi dopo il 60% lavora, quel dato descrive un livello, non l’effetto del corso: per conoscerlo bisognerebbe sapere quanti avrebbero trovato lavoro comunque, magari perché il mercato del lavoro locale stava migliorando.
 
+### Efficacia, impatto, bisogni ed effetto netto
+
+**Efficacia-osservanza ed efficacia-risultato.** Nel linguaggio della valutazione delle politiche si parla di **efficacia** quando la policy **raggiunge i propri obiettivi ufficiali**. Si distinguono l'**efficacia-osservanza**, cioè il fatto che i destinatari si conformino alle regole, e l'**efficacia-risultato**, cioè il fatto che l'obiettivo sia raggiunto: le due possono coincidere, ma non necessariamente.
+
+**L'impatto.** Il ragionamento causale impone di includere nell'analisi non solo le conseguenze **previste e desiderate**, ma anche **tutti gli effetti collaterali** prodotti da una nuova regolazione. La nozione di **impatto** abbraccia infatti **tutti gli effetti causalmente riconducibili a una data policy**, positivi ma anche indesiderati (si vedano anche gli effetti inattesi nel capitolo 5). Per questo, già in sede di **valutazione *ex ante***, si dovrebbero analizzare gli eventuali effetti ulteriori, rispetto a quelli voluti, delle opzioni considerate.
+
+**I bisogni.** I bisogni umani sono potenzialmente **infiniti**: sono i *policy makers* a selezionarne alcuni come **meritevoli di soddisfazione**. In questo senso l'individuazione dei bisogni si ricollega agli **obiettivi di cui è depositario il vertice strategico**, una volta che un certo bisogno sia stato ritenuto meritevole.
+
+**L'utilità sociale di una politica.** La bontà, o meglio l'**utilità sociale**, di una politica si misura sia sulla **produzione dei risultati** definiti nella fase di formulazione, sia sulla **completa e corretta attuazione** del processo che doveva produrli. **Valutare gli effetti** significa esprimere un giudizio sulla capacità di quella specifica policy di **modificare l'oggetto sociale di riferimento**.
+
+**L'effetto netto.** Identificare l'**effetto netto**, cioè l'effetto **unicamente attribuibile alla politica**, è in concreto **alquanto difficile** (è il problema del controfattuale, trattato nel paragrafo seguente). La necessità di stimare l'impatto spinge però il valutatore:
+- da un lato, a dotarsi di strumenti per **osservare ciò che è stato effettivamente realizzato** e collegarlo all'azione pubblica valutata;
+- dall'altro, a ipotizzare **schemi logici, criteri di giudizio e modelli analitici** che colleghino interventi e contesti destinatari a benefici, obiettivi, risultati, realizzazioni e conseguenze.
+
 ### Il controfattuale
 
 Conviene leggere la politica come una terapia somministrata a certi destinatari per curare o prevenire un problema: bisogna identificare chi la riceve, che cosa riceve e quale condizione dovrebbe migliorare. Prima di scegliere un metodo occorre rispondere a due domande. Effetto su che cosa? Serve una variabile di risultato osservabile, misurabile e ragionevolmente influenzabile dall’intervento. Effetto di che cosa? Bisogna sapere chi è stato esposto alla politica, da quando e con quale intensità. Se un Comune incentiva i tassisti a sostituire l’auto con una vettura ecologica, valutarne l’effetto sulla qualità dell’aria sarebbe azzardato, perché i taxi sono una piccola parte del traffico; è molto più sensato misurare l’aumento della quota di taxi ecologici.
@@ -1008,6 +1048,19 @@ Nel caso Urban le stime vanno da un aumento di 8,9 atti con il confronto con-sen
 Prima ancora del metodo occorre chiedersi se la politica sia valutabile. Spesso chi chiede di valutare l’efficacia vuole in realtà sapere se il servizio è di qualità o se gli impegni sono stati rispettati; quando una politica ha obiettivi vaghi o un trattamento indefinito, la risposta onesta può essere che non è valutabile. Molte valutazioni falliscono perché i dati non sono stati raccolti in tempo. Rendere valutabile una politica significa conservare graduatorie e punteggi di tutti i richiedenti, registrare date di accesso e uscita, misurare l’esito anche prima dell’intervento, considerare un sorteggio o un avvio graduale quando i posti sono limitati e rendere collegabili gli archivi amministrativi.
 
 Le conclusioni sono tre: un effetto è sempre un confronto con ciò che sarebbe successo senza la politica, mai un numero da solo; il metodo lo suggerisce la politica, cioè come si decide chi la riceve e quali dati esistono; ogni stima è un’argomentazione e non una verità, e dichiarare assunzioni e limiti fa parte del lavoro.
+
+### Il performance budgeting
+
+**Che cos'è.** Il ***performance-based budgeting***, o *performance budgeting*, si fonda sul principio che il **bilancio pubblico** possa essere costruito sulla base della **performance delle policies**, cioè sugli obiettivi e sui risultati, in termini di **output e outcome**, da esse in qualche modo causati. La scelta di sostenere le policies con risorse finanziarie adeguate ed equilibrate, evidenziate nel bilancio pubblico, diventa così **consapevole ed empiricamente fondata**. Il *performance budgeting* consiste anche nello stilare un **ranking delle politiche di spesa**, mettendo in evidenza le policies a **basso impatto o scarso successo** e, al contrario, quelle legate a **risultati positivi** nel tempo.
+
+**Gli indicatori di performance.** Il bilancio di performance presuppone che le politiche di spesa siano in qualche modo **misurabili**, oltre che quantificabili in termini monetari. L'obiettivo è associare alle singole policies **indicatori di performance** capaci di fotografare e, al tempo stesso, di osservare in modo dinamico il rapporto tra politiche di spesa e ambiti da esse condizionati. Questi indicatori possono segnalare la **scarsa efficacia** delle politiche o, al contrario, il loro buon funzionamento.
+
+**I tre caveat.**
+1. **La struttura del bilancio.** Il bilancio pubblico deve essere ricondotto con precisione a **grandi missioni e programmi**, con sufficiente coerenza al loro interno, sia per il contenuto delle policies sia per la gestione amministrativa. Questa prima condizione dipende dal **modo in cui è strutturato il bilancio per missioni e programmi**.
+2. **La qualità dell'informazione.** Conta la **qualità dell'informazione** che gli indicatori di performance sono in grado di veicolare: con quale frequenza, quanti indicatori, a quali costi. Questa seconda condizione dipende dal **rapporto tra indicatori, performance e policies**. Si deve inoltre tenere conto del sistema di **indicatori adottato dal Consiglio europeo con la Strategia di Lisbona** (2000).
+3. **Non è una valutazione.** È il caveat più importante: il *performance budgeting* **non va assimilato a una vera e propria pratica valutativa**. La **valutazione d'impatto** richiede strumenti tecnici ben più ampi e impegnativi, e si presta a metodi di verifica più adatti a **policies molto circoscritte** nel contenuto e negli obiettivi.
+
+**In Italia.** Il *performance-based budgeting* **non ha formalmente attecchito** nell'esperienza istituzionale italiana.
 
 ### Primo caso applicato: gli incentivi alle assunzioni del 2017
 
