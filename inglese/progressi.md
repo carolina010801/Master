@@ -8,7 +8,7 @@
 |---|---|---|---|---|
 | 01 | 2026-12-03 | B1 | 20/31 (65%) | Comprensione ottima (9/10); deboli lessico (2/6) e tempi verbali |
 | 02 | 2026-12-04 | B1 | 27/46 (59%) | R 10/15 · A 8/10 · B 4/10 · C 3/6 · D 2/5. Lessico del ripasso tutto corretto; punto debole: scelta dei tempi verbali |
-| 03 | 2026-12-21 | B1 | in attesa | Focus sui tempi al passato |
+| 03 | 2026-12-21 | B1 | R 4/10 (parziale) | Focus sui tempi al passato |
 
 ## Da ripassare
 
@@ -16,16 +16,13 @@ Da riproporre nella sezione "Ripasso" del prossimo quiz (anche riformulate). La 
 
 | Da quiz | Punto | Esempio corretto | Errori | Ultimo tentativo |
 |---|---|---|---|---|
-| 01 | Present perfect con *for/since* (verbi di stato: *know, be, have*) | We **have known** each other for ten years. | 2 | Q02 R2: *for → since* |
-| 01 | *good **at*** (preposizioni dopo aggettivi) | I'm not very good **at** maths. | 2 | Q02 R3: *in* |
-| 01 | Past perfect = *had* + **participio** | the film **had already started** | 2 | Q02 R4: *had already start* |
-| 01 | Soggetto obbligatorio *it* | **It** is very important to sleep well. | 2 | Q02 R12: *sleeping* |
-| 01 | Futuro nel passato: *will → would* | I thought the exam **would** be easy. | 2 | Q02 R15: *has been very hard* |
-| 02 | Past simple con tempo concluso (*in 2021, yesterday, last week, ago*): niente present perfect né past perfect | The library **opened** in 2021. They **met** many years ago. | 2 | Q02 B1 *has opened*, B5 *had meet* |
+| 01 | *good **at*** (preposizioni dopo aggettivi) | I'm not very good **at** maths. | 3 | Q03 R2: *in* |
+| 01 | Past perfect = *had* + **participio** (azione prima di un'altra passata) | the thief **had escaped** | 3 | Q03 R3: *escaped* |
+| 01 | Futuro nel passato: *will → would* | She promised she **would** call me. | 3 | Q03 R5: *she had promise* |
+| 02 | Past simple con tempo concluso (*in 2021, yesterday, last week, ago*): niente present perfect né past perfect | The library **opened** in 2021. They **met** many years ago. | 3 | Q03 R7: *have met* (ten years ago) |
 | 02 | Verbi irregolari: *meet – met – met* | They **met** at university. | 1 | Q02 B5: *meet* |
-| 02 | *be used to* + -ing (= essere abituato a) | I'm not used to **repairing** things. | 1 | Q02 B6: *repair* |
-| 02 | Pronomi relativi *who* (persone) / *which* (cose) / *that* | the woman **who** started the library | 1 | Q02 B8: *only* |
-| 02 | Past continuous (*was/were* + -ing) interrotto dal past simple | While I **was fixing** my bike, my phone rang. | 1 | Q02 B9: *am fixing* |
+| 02 | Past continuous (*was/were* + -ing) interrotto dal past simple | What **were** you **doing** at 8 last night? | 2 | Q03 R10: *did you do* |
+| 03 | *die* (verbo: died) vs *dead* (aggettivo: morto) | Shakespeare **died** in 1616. | 1 | Q03 R6: *dead* |
 | 02 | *How long **have you been**…?* (non "how long time are you") | How long have you been a member? | 1 | Q02 B10: *time are* |
 | 01 | Sostantivo vs participio nelle definizioni (*given…* → participio) | promoted (non *promotion*), **donated** (non *donation*) | 2 | Q02 C3: *donation* |
 | 02 | Lessico: *waste* (rifiuti, spreco) | producing less **waste** | 1 | Q02 C4: *drill* |
@@ -39,6 +36,10 @@ Da riproporre nella sezione "Ripasso" del prossimo quiz (anche riformulate). La 
 
 | Punto | Errore in | Corretto in |
 |---|---|---|
+| Present perfect con *for/since* e verbi di stato (*have known*) | Q01 B1/D1, Q02 R2 | Q03 R1 |
+| Soggetto obbligatorio *it* | Q01 writing, Q02 R12 | Q03 R4 |
+| *be used to* + -ing | Q02 B6 | Q03 R8 |
+| Pronomi relativi *which/that* | Q02 B8 | Q03 R9 |
 | Present perfect + *since* (verbi d'azione: *has worked*) | Q01 B1 | Q02 R1 |
 | *leave – left – left* | Q01 B10 | Q02 R5 |
 | *did* + forma base | Q01 D5 | Q02 R6 |
