@@ -975,6 +975,66 @@ Il focus group riunisce un piccolo gruppo di sei-dieci persone che discutono un 
 
 I metodi qualitativi permettono un’analisi approfondita dei meccanismi di funzionamento della politica, coinvolgono gli stakeholder, colgono la percezione psicologica e sociale degli interventi, aiutano a formulare ipotesi sui tempi degli effetti e fanno emergere aspetti da approfondire. I loro limiti sono l’elevata discrezionalità del ricercatore, la mancata quantificazione degli effetti, l’influenza di fattori psicologici e sociali sulle risposte e la difficoltà di garantire la rappresentatività tipologica con campioni piccoli.
 
+### La consultazione
+
+**La consultazione in tutte le fasi della valutazione.** La consultazione riguarda **tutte le fasi** della valutazione:
+- ***ex ante*** serve a rilevare **esigenze, aspettative, informazioni e reazioni** alle opzioni considerate;
+- ***in itinere*** fornisce le indispensabili **percezioni dei soggetti coinvolti**, interni ed esterni all'amministrazione;
+- ***ex post*** è indispensabile per individuare lo **scostamento tra risultati attesi ed effettivi** e la presenza di eventuali **effetti perversi**.
+
+**Che cosa significa consultare.** Consultare significa sia **strutturare l'ascolto degli stakeholder**, ponendo domande volte ad acquisire le informazioni che servono, sia **includere il punto di vista di categorie sociali** che, per disorganizzazione, debolezza o altri limiti, spesso non vengono prese in considerazione. La consultazione si può definire come una **richiesta rivolta a specifiche categorie di soggetti sociali ed economici**, destinatari del provvedimento o comunque interessati a esso. È un vero e proprio **metodo di indagine**: una forma di **comunicazione bidirezionale e inclusiva**, che sollecita un **feedback costante** da parte dei destinatari e favorisce la circolazione delle informazioni. Una consultazione ben fatta è quindi **indispensabile alla valutazione**.
+
+**Come impostarla.** Prima di procedere occorre chiedersi **a chi rivolgere la consultazione** e **come**, cioè con quali tecniche. Tra le tecniche più utilizzate:
+- la **pubblicazione di un documento di consultazione** con richiesta di risposte scritte (*notice and comment*);
+- le **inchieste campionarie** su campioni rappresentativi;
+- i **panel**;
+- le **interviste**;
+- i **focus group**.
+
+**Nessuna modalità è valida in assoluto**: ciascuna va adattata alle caratteristiche del problema, in base alle quali si sceglie l'approccio. Occorre anzitutto fare **previsioni realistiche di fattibilità**, cercando di soddisfare i requisiti metodologici di **attendibilità e pertinenza**. Può essere proficuo l'**uso combinato di più metodi**.
+
+**Consultazione e decisione.** Quando è volta a rilevare preferenze e interessi, la consultazione **non richiede necessariamente che questi abbiano poi un peso** nel processo deliberativo: vengono presi in considerazione, ma **non sono vincolanti**.
+
+**Consultazione e sondaggio.** Diverso dalla consultazione è il **sondaggio**: una **rilevazione effettuata su un campione** che dovrebbe essere statisticamente rappresentativo, spesso usata nella **comunicazione politica**. Il decisore in carica può servirsi dei sondaggi sulle policies da adottare, per esempio per decidere se impegnarsi o no a favore di una certa policy.
+
+#### Il notice and comment
+
+Il ***notice and comment*** è una modalità di rilevazione delle esigenze che ha conosciuto **ampia diffusione nelle esperienze internazionali**: l'amministrazione pubblica un documento e raccoglie le osservazioni scritte degli interessati.
+- **Pregi**: è una tecnica, a prima vista, **poco costosa e di rapida realizzazione**, e consente di raccogliere informazioni e punti di vista espressi in modo **approfondito e dettagliato**, anche su argomenti complessi.
+- **Selezione dei partecipanti**: la logica di selezione non è casuale in senso probabilistico, ma **accidentale**. L'accesso è **volontario e inclusivo**: è aperto a tutti i potenziali interessati all'argomento del documento, senza limitazioni formali.
+- **Limiti**: proprio per questo rischia di innescare un **errore sistematico** che distorce la composizione dei partecipanti: **non tutte le categorie saranno rappresentate** (per esempio chi non conosce la lingua o chi non usa internet). Non è quindi del tutto adatto a rilevare la **distribuzione complessiva delle preferenze**. La tecnologia può comunque essere utile come **strumento accessorio**.
+
+#### L'inchiesta campionaria
+
+Le inchieste campionarie si basano su **interviste strutturate** rivolte a soggetti appartenenti a **campioni statisticamente rappresentativi** della popolazione (o delle popolazioni) oggetto di analisi, attraverso **questionari a domande chiuse**, anche autocompilati, per esempio pubblicati su un sito con invito alla compilazione.
+- La **libertà dell'intervistato** è limitata alla scelta tra **alternative di risposta precostituite**, e quella dell'intervistatore è ancora più ridotta.
+- La **modalità di rilevazione** incide sulla struttura del questionario, che può essere più o meno strutturato. Il grado di strutturazione dipende dal **numero di soggetti da consultare**: oltre il migliaio si impongono **solo domande chiuse**.
+- Le **mancate risposte** distorcono il campione effettivamente realizzato, rendendolo diverso da quello selezionato all'inizio. Gli effetti delle non risposte dipendono dalla **percentuale di chi non risponde** e dalle sue **caratteristiche**.
+- Analoghi limiti presentano le inchieste **postali**, **faccia a faccia** o **telefoniche**, nelle quali il problema è la **reperibilità** degli intervistati.
+
+L'inchiesta campionaria è adatta soprattutto quando si vogliono rilevare **non giudizi di fatto, ma preferenze e opinioni**.
+
+#### I panel
+
+Un **panel** è un gruppo di soggetti la cui **disponibilità a rispondere è stata verificata in anticipo**; in momenti diversi vengono loro sottoposti questionari a domande chiuse o semistrutturati. I panel possono essere composti da specialisti oppure no.
+- I **piccoli panel** sono di dimensioni ridotte e comprendono, in tutto o in parte, **soggetti ben informati** sull'argomento. Possono **costare poco**, essere mirati su singoli temi e risultare **altamente informativi**.
+- I **grandi panel** sono composti da un campione che aspira a essere **statisticamente rappresentativo** della popolazione di riferimento, e includono quindi molti soggetti **disinformati o non interessati** all'argomento. Il grande panel comporta un **risparmio di risorse** quando è **multiscopo**, cioè quando le domande riguardano più argomenti; ma il grande panel multiscopo presenta, in definitiva, **debolezze di attendibilità, esaustività e utilità dei risultati**, pur avendo un costo non molto elevato.
+
+#### Le interviste semistrutturate e i questionari a domande aperte
+
+Nell'**intervista semistrutturata** un intervistatore appositamente addestrato dispone di una **traccia** più o meno dettagliata, nella quale, a seconda dei casi, sono semplicemente elencati gli argomenti da affrontare oppure sono formulate alcune domande di carattere generale. La dinamica dell'intervista lascia un **margine di libertà piuttosto ampio** sia all'intervistato sia all'intervistatore, garantendo al tempo stesso che siano discussi i temi rilevanti. Di solito l'intervista **va registrata** (sull'intervista si veda anche il paragrafo «Osservazione, intervista e testimoni qualificati»).
+
+#### Il focus group nella consultazione
+
+Il **focus group** è un **piccolo gruppo convocato per l'occasione**, composto da soggetti scelti secondo il criterio della **rappresentatività tipologica**, in base alla salienza del punto di vista di cui sono portatori, interessati a una policy già in vigore o in gestazione. La **composizione del gruppo è cruciale**: i partecipanti vanno selezionati con cura, in modo che, nella stessa seduta o in più sedute diverse, siano presenti **tutti i punti di vista rilevanti** sul tema. Conviene prevedere **almeno due focus group**.
+- Un **moderatore** rivolge ai partecipanti alcuni **stimoli**, focalizzati sull'argomento da indagare in profondità; ne nasce un'**interazione** tra i partecipanti che il moderatore guida **intervenendo il meno possibile**.
+- Il focus group va **preparato, guidato, assistito e registrato** da personale addestrato *ad hoc*.
+- Dura **circa un'ora e mezza** e prevede **da 6 a 12 partecipanti**.
+- Ciascun partecipante non può esporre il proprio punto di vista in modo articolato come in un'intervista; in compenso l'interazione fa emergere **più rapidamente preferenze e atteggiamenti**.
+- **Vantaggi**: **costo non elevato**, **velocità di realizzazione** e un certo **approfondimento** dei temi.
+
+(Sul focus group si veda anche il paragrafo «Osservazione, intervista e testimoni qualificati», che indica una composizione di sei-dieci persone.)
+
 ## 8. Valutare gli effetti delle politiche: i metodi ex post
 
 ### Che cosa significa valutare
