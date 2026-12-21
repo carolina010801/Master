@@ -9,7 +9,7 @@
 | 01 | 2026-12-03 | B1 | 20/31 (65%) | Comprensione ottima (9/10); deboli lessico (2/6) e tempi verbali |
 | 02 | 2026-12-04 | B1 | 27/46 (59%) | R 10/15 · A 8/10 · B 4/10 · C 3/6 · D 2/5. Lessico del ripasso tutto corretto; punto debole: scelta dei tempi verbali |
 | 03 | 2026-12-21 | B1 | R 7/17 (41%), poi interrotto | Troppo lungo e difficile: si passa al formato semplificato |
-| 04 | 2026-12-21 | B1 sempl. | R 6/8 (parziale) | Past simple vs present perfect |
+| 04 | 2026-12-21 | B1 sempl. | R 6/8 · A 7/8 · B 10/11 (parziale) | Past simple vs present perfect |
 
 ## Da ripassare
 
@@ -19,10 +19,9 @@ Da riproporre nella sezione "Ripasso" del prossimo quiz (anche riformulate). I p
 |---|---|---|---|---|
 | 01 | Past perfect = *had* + **participio** (azione prima di un'altra passata) | When I arrived, the film **had already started**. | 4 | Q04 R2: *has already started* |
 | 02 | Verbi irregolari: *meet – met – met* | They **met** at university. | 1 | Q02 B5: *meet* |
-| 03 | *die* (verbo: died) vs *dead* (aggettivo: morto) | Shakespeare **died** in 1616. | 1 | Q03 R6: *dead* |
 | 02 | *How long **have you been**…?* (non "how long time are you") | How long **have you lived** here? | 3 | Q04 R6: *time are you living* |
+| 04 | Present perfect con *yet* nelle domande: *Have you … yet?* (non *Did you … yet?*) | **Have** you **finished** your homework yet? | 1 | Q04 B7: *did you finish* |
 | 02 | Lessico: *drill* (trapano) | a **drill** makes holes | 2 | Q03 R14: *thing* |
-| 01 | True / False / **Not Given** (False = il testo dice il contrario; NG = il testo non ne parla) | Q02 A10: *Tom and Priya used to work as engineers* → NG | 2 | Q02 A10: *F* |
 
 ## Punti consolidati
 
@@ -41,6 +40,8 @@ Da riproporre nella sezione "Ripasso" del prossimo quiz (anche riformulate). I p
 | Past continuous | Q02 B9, Q03 R10 | Q04 R5 (scelta multipla) |
 | *fewer* / *less* | Q02 D2, Q03 R15 | Q04 R7 (scelta multipla) |
 | *suggest* + -ing | Q02 D5, Q03 R17 | Q04 R8 (scelta multipla) |
+| *die – died* (non *dead*) | Q03 R6 | Q04 B8 (forma aperta) |
+| True / False / **Not Given** | Q01 A9, Q02 A10 | Q03 —, Q04 A8 |
 | Present perfect + *since* (verbi d'azione: *has worked*) | Q01 B1 | Q02 R1 |
 | *leave – left – left* | Q01 B10 | Q02 R5 |
 | *did* + forma base | Q01 D5 | Q02 R6 |
