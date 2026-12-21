@@ -834,6 +834,40 @@ Gli effetti inattesi, o eterogenesi dei fini, possono assumere quattro forme: la
 
 Gli strumenti di analisi si dividono in tre famiglie: strumenti di project management, strumenti qualitativi e partecipativi, strumenti quantitativi di stima degli effetti.
 
+### La valutazione ex ante (VEA)
+
+**Il ruolo della valutazione.** Le attività di valutazione sono un momento qualificante sia del **disegno delle policies** sia del **riscontro dei risultati effettivi**. La **valutazione preventiva d'impatto** può essere di grande rilievo per migliorare la qualità di uno specifico intervento pubblico e può contribuire a costruire una **memoria delle politiche pubbliche**: in linea di principio, da essa dovrebbero scaturire indicazioni preziose per miglioramenti e innovazioni nella successiva fase di **ridisegno delle policies**.
+
+**Che cos'è la VEA.** La **valutazione *ex ante* (VEA)** consiste in un'**analisi sistematica delle conseguenze attese di una politica pubblica**, che comprende un'attenta e calibrata **definizione degli obiettivi** da raggiungere. È uno strumento di potenziale **miglioramento della qualità dell'intervento pubblico**: mette a disposizione del *policy maker* **evidenze empiriche**, **alternative possibili** e **obiettivi più chiari, trasparenti e verificabili**. Le sue possibilità di utilizzo sono molto ampie e abbracciano i settori più disparati dell'intervento pubblico. (Nella produzione normativa del Governo, la valutazione *ex ante* della regolazione è l'AIR: si veda il capitolo 4.)
+
+**Perché investire nella VEA.** Le ragioni per investire tempo e risorse nella VEA ruotano attorno al concetto di **qualità delle decisioni pubbliche** e al suo miglioramento. La VEA consente di:
+- **raccogliere ed elaborare dati e informazioni** per selezionare le modalità di intervento;
+- **confrontare ipotesi diverse** di intervento e costruire un **ranking delle soluzioni** in base ai risultati associabili a ciascuna;
+- esplicitare con maggiore chiarezza i **potenziali risultati** e le eventuali **debolezze o rischi** della policy selezionata;
+- analizzare con più accuratezza i **potenziali risvolti negativi** di un provvedimento ed eventualmente correggerli;
+- **programmare con più cura i presupposti amministrativi e organizzativi**, senza i quali l'implementazione rischia di rivelarsi disordinata e inefficiente, soprattutto in un contesto in cui le strutture pubbliche devono rispettare il **principio di trasparenza**.
+
+I vantaggi della VEA, e della valutazione in generale, devono comunque essere **superiori ai costi finanziari e temporali** che essa comporta.
+
+**Gli elementi su cui si concentra la VEA.**
+
+**A. La definizione del problema.** La VEA si concentra anzitutto sulla definizione del **problema** e della **criticità** da affrontare e risolvere. Può essere un ausilio rilevante nel **definire i contorni del problema** e nell'**individuare l'effettiva criticità**, attraverso un'analisi più circostanziata.
+
+**B. L'esplicitazione e la quantificazione degli obiettivi.** Gli obiettivi vanno esplicitati e, per quanto possibile, **quantificati**, senza però arrivare all'eccesso per cui **tutto ciò che non è misurabile non sarebbe né programmabile né valutabile**. La fissazione quantitativa di un **target** di policy ha un'ulteriore ricaduta positiva sul funzionamento dell'amministrazione e sulla qualità delle policies: **obbliga l'amministrazione a costruire gradualmente un sistema di misurazione** delle proprie attività e del proprio prodotto.
+
+**C. L'analisi delle possibili alternative di policy per la risoluzione del problema.** Al raggiungimento di un obiettivo possono corrispondere **più soluzioni alternative**, anche nettamente diverse tra loro.
+
+**D. La graduazione delle opzioni e l'opzione di non intervento.** Tra gli elementi su cui si concentra la VEA rientrano la **graduazione delle opzioni** e l'**opzione di non intervento**, la cosiddetta **opzione zero** (si vedano anche le opzioni di intervento, capitolo 3 della Parte prima). L'opzione zero fa parte dell'universo decisionale del *policy maker* per **tre motivi**:
+1. un cambio delle regole, cioè un'**innovazione normativa**, potrebbe costituire un **costo estremamente elevato per i destinatari**;
+2. l'intervento può essere **del tutto inadeguato** in un particolare settore;
+3. talvolta in una specifica policy è preferibile un **atteggiamento parsimonioso**.
+
+**E. Le conseguenze sui destinatari, sugli stakeholder e sui settori.** La VEA consente di evidenziare le **conseguenze attese**, in generale o su **particolari categorie di destinatari** del provvedimento.
+
+**F. Il rapporto con le risorse pubbliche.** Il legame tra VEA e risorse pubbliche è **duplice**:
+- da un lato, l'esercizio *ex ante* deve **quantificare con rigore l'impatto finanziario** del provvedimento sul bilancio pubblico. Ciò è relativamente agevole per alcuni interventi, mentre in altri casi i risvolti finanziari delle policies sono meno scontati;
+- dall'altro, un costante **riscontro preventivo sulle grandezze finanziarie** delle politiche può offrire elementi preziosi per una **programmazione di bilancio** non più ancorata solo alle **dinamiche inerziali della spesa**, ma capace di individuare **specifiche priorità di policy** (si veda anche il *performance budgeting*, capitolo 8).
+
 ### Dall’analisi del problema alla programmazione
 
 Gli strumenti di project management accompagnano quattro passaggi: l’individuazione delle esigenze, che nasce da un’iniziativa politica o sociale; l’analisi dei problemi; l’analisi del contesto; la programmazione.
