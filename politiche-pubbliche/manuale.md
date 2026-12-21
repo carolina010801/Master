@@ -868,6 +868,62 @@ I vantaggi della VEA, e della valutazione in generale, devono comunque essere **
 - da un lato, l'esercizio *ex ante* deve **quantificare con rigore l'impatto finanziario** del provvedimento sul bilancio pubblico. Ciò è relativamente agevole per alcuni interventi, mentre in altri casi i risvolti finanziari delle policies sono meno scontati;
 - dall'altro, un costante **riscontro preventivo sulle grandezze finanziarie** delle politiche può offrire elementi preziosi per una **programmazione di bilancio** non più ancorata solo alle **dinamiche inerziali della spesa**, ma capace di individuare **specifiche priorità di policy** (si veda anche il *performance budgeting*, capitolo 8).
 
+#### I passaggi della VEA
+
+I passaggi di una VEA dovrebbero essere i seguenti:
+1. **ricognizione della situazione normativa**;
+2. **analisi delle esigenze economiche e sociali**;
+3. **individuazione degli obiettivi**, generali e specifici;
+4. **delimitazione dell'ambito di intervento**;
+5. **selezione delle opzioni rilevanti e attuabili**;
+6. **valutazione degli effetti attesi**.
+
+**Le esigenze e il problema.** Il problema oggetto di intervento va espresso nel modo **più preciso possibile**, sul piano **quantitativo** oltre che qualitativo. Se un soggetto che rappresenta categorie di potenziali destinatari **non fornisce dati controllabili** a sostegno delle proprie affermazioni, ciò va sottolineato nella VEA. Tra le varie esigenze prospettate vanno indicate quelle che appaiono **prevalenti** e che fungono da **giustificazione per avviare la progettazione** dell'intervento.
+
+**Gli obiettivi.** L'obiettivo va formulato in modo preciso, indicando i **tempi** entro cui se ne richiede il raggiungimento e prevedendo una **misurazione del grado di conseguimento**. È opportuno distinguere tra:
+- **obiettivi generali**, che riguardano il soddisfacimento delle esigenze e delle aspettative rilevate;
+- **obiettivi specifici**, che sono **strumentali** rispetto a un obiettivo generale, o ne riguardano un segmento;
+
+e, per entrambi, tra obiettivi di **breve, medio e lungo periodo**. Gli obiettivi possono riferirsi sia a un **risultato immediato** sia a un **risultato finale** auspicato. Gli obiettivi delle singole policies vanno resi **coerenti con gli obiettivi strategici** più ampi, legati alle grandi missioni dell'agenda delle politiche pubbliche, e vanno raccordati con **target più specifici**, il cui carattere operativo aumenta progressivamente e che è più facile associare sia alle **strutture amministrative** sia ai **singoli dirigenti pubblici**.
+
+**L'ambito di intervento: destinatari diretti e indiretti.**
+- I **destinatari diretti** possono essere attori sociali, operatori economici, figure di responsabili, dipendenti e collaboratori inseriti a vario titolo nel processo produttivo.
+- I **destinatari indiretti** sono le categorie di attori sociali o di partecipanti al processo produttivo **non fatti oggetto di previsioni regolative**, sui quali la normativa potrà comunque avere un effetto.
+
+**Le opzioni.** Tra i vari strumenti di policy vanno considerate alcune plausibili ipotesi di intervento, **a partire da quelle meno impegnative** per l'amministrazione e per i destinatari, compresa l'**opzione zero**. Per gli **interventi non regolativi** l'alternativa fondamentale è tra **opzione zero** e **opzione positiva**; in alcuni casi l'opzione positiva può consistere nella **soppressione, riduzione o ristrutturazione** di interventi già esistenti. Esaminate le opzioni astrattamente applicabili, si individuano quelle **a prima vista rilevanti** rispetto agli obiettivi.
+
+**La fattibilità.** Per ciascuna opzione rilevante vanno valutate le **condizioni necessarie per realizzarla**:
+- i **presupposti organizzativi e finanziari**, che sono **interni** perché riguardano le amministrazioni;
+- le **condizioni economiche e sociali**, che ricadono invece all'**esterno**.
+
+Se queste condizioni mancano, un'opzione può risultare inopportuna: la VEA serve a mettere in luce **se e quanto questa inopportunità sussista**. L'analisi di fattibilità riguarda quindi sia le condizioni interne alle amministrazioni, sia gli **effetti che si producono all'esterno**, sulle attività produttive e sulle condizioni della vita sociale.
+
+#### La stima dei costi per i destinatari
+
+Poiché la VEA ha essa stessa un costo, può essere opportuno limitarsi a una **valutazione dei soli costi** dell'opzione prescelta per i destinatari diretti e indiretti, per giudicare se sono **lievi, medi o elevati**:
+- **costi lievi**: oneri non significativi per entità e **distribuiti uniformemente** sui destinatari;
+- **costi medi**: oneri più significativi per il singolo, oppure che colpiscono un **numero più elevato di soggetti**; in questo caso può essere prevista una richiesta di approfondimento dell'analisi;
+- **costi elevati**: oneri che si diffondono su **grandi platee** di destinatari oppure di **notevole entità**, anche se concentrati su gruppi meno vasti.
+
+Quando un provvedimento mira a **evitare un rischio**, occorre includere una **stima probabilistica** di quel rischio a carico dei destinatari, che si traduce in un costo.
+
+#### Quali effetti includere nell'analisi
+
+Occorre chiedersi in anticipo **quali costi e quali benefici includere** nell'analisi. Se la risposta fosse «tutti quelli concepibili», l'analisi diventerebbe **impossibile**: in modo indiretto, differito nel tempo e imprevedibile *ex ante*, possono darsi infiniti tipi di costi e benefici. Serve dunque un **criterio di selezione** delle porzioni di impatto da includere.
+- Uno dei criteri è quello dei **destinatari diretti**, cioè i soggetti espressamente menzionati dal testo normativo: i costi e i benefici che ricadono su di essi vanno **sempre computati**.
+- Si possono poi distinguere gli effetti **diretti e indiretti**, **immediati e differiti**, **principali e collaterali**, **previsti e non previsti**, **una tantum** (che si verificano una sola volta) e **ricorrenti** (che si ripresentano continuamente).
+
+#### La valutazione economica delle opzioni
+
+Nella fase di selezione delle opzioni servono **analisi socio-economiche il più accurate possibile**, a supporto del *policy maker* nella decisione e quindi nella programmazione. La valutazione economica ha tre obiettivi:
+- l'**efficienza**, intesa come **ottimizzazione delle risorse in regime di scarsità**;
+- l'**efficacia**, intesa come **adeguatezza tra obiettivi e risultati**, tenuto conto dei vincoli;
+- l'**equità**, intesa come **distribuzione equilibrata di vantaggi e svantaggi** derivanti dall'applicazione di una politica.
+
+L'**analisi costi-benefici** ha una grande tradizione nella stima dell'incertezza legata alla programmazione dei **grandi investimenti**, soprattutto pubblici. Valuta la convenienza di un'opzione confrontando **tutti i vantaggi e gli svantaggi, monetari o monetizzabili**, a essa connessi, nella prospettiva della **massimizzazione del valore netto**. L'obiettivo generale è il **benessere collettivo**, legato all'uso efficiente delle risorse pubbliche. L'approccio può essere declinato anche come **analisi costi-efficacia**, che tiene conto della **non monetizzabilità** di tutti i possibili benefici: in questo caso si traducono in termini monetari tutti i **costi**, intesi in senso strettamente contabile. (Su entrambe le analisi si veda anche il capitolo 6, «Analisi costi-benefici, costi-efficacia e rendimento sociale».)
+
+**In conclusione**, la VEA è un momento di **potenziale massima utilità** nel ciclo delle politiche pubbliche.
+
 ### Dall’analisi del problema alla programmazione
 
 Gli strumenti di project management accompagnano quattro passaggi: l’individuazione delle esigenze, che nasce da un’iniziativa politica o sociale; l’analisi dei problemi; l’analisi del contesto; la programmazione.
