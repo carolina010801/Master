@@ -886,6 +886,31 @@ La differenza nelle differenze è illustrata dal celebre studio di Card e Kruege
 
 La regressione sulla discontinuità sfrutta una soglia: se un sussidio è concesso a chi sta sotto una certa soglia ISEE, chi si trova appena sotto e appena sopra la soglia è molto simile, e i primi possono essere considerati il gruppo di trattamento e i secondi il gruppo di controllo.
 
+### La causazione: variabili, covariazione e direzione causale
+
+**Causazione e variabili.** Anche nelle scienze sociali è possibile progettare **esperimenti** per osservare la variazione degli elementi in gioco. La **causazione** è il processo attraverso cui una causa produce uno o più effetti. Si distinguono:
+- le **variabili indipendenti**, le cui modalità **non sono determinate** dalle modalità assunte da altre variabili;
+- le **variabili dipendenti**, le cui modalità dipendono da quelle assunte da altre variabili.
+
+L'individuazione della variabile indipendente è una **scelta del ricercatore o del valutatore** e ha validità entro i confini del processo di valutazione.
+
+**Le cause sono complesse.** Pensare che il cambiamento di *y* possa dipendere solo ed esclusivamente da *x* è fuorviante, perché non si può ragionare in termini assoluti, soprattutto nelle scienze sociali. Le **cause sono sempre complesse**: più fattori concorrono a produrre gli effetti osservati, e raramente il processo di causazione è innescato da una sola variabile. Gli effetti delle politiche pubbliche, nei loro diversi ambiti di applicazione, vanno quindi studiati **nella loro complessità**.
+
+**Le condizioni per corroborare un'ipotesi causale.** Per corroborare un'ipotesi servono informazioni sufficienti a stabilire:
+1. che vi sia una **variazione apprezzabile** sia nella variabile indipendente sia in quella dipendente;
+2. che la variazione della variabile dipendente **segua** uno specifico stato della variabile indipendente;
+3. che si stia attribuendo il **giusto peso alle altre variabili** potenzialmente influenti sulla variabile dipendente.
+
+**La covariazione.** Si ha **covariazione** quando due variabili, una indipendente e l'altra dipendente, **assumono diversi stati congiuntamente**. L'analisi muove dall'osservazione e dall'ipotesi che la variabile indipendente produca effetti sulla dipendente: man mano che *x* cambia, muta anche *y*. Ma la covariazione può dipendere anche da altro:
+- nella **relazione spuria** le due variabili dipendono entrambe da una **terza variabile** che agisce su ciascuna di esse: *x* e *y* variano insieme, ma tra loro **non c'è un nesso causale** (z → x e z → y);
+- nella **relazione indiretta** *x* agisce su *y* solo **attraverso una terza variabile** (variabile interveniente), senza la quale il legame non sussisterebbe (x → z → y).
+
+**La direzione della causalità.** Osservata la covariazione di *x* e *y*, il ricercatore deve stabilire se esista un rapporto causale e, in caso affermativo, quale ne sia la **direzione**: cioè se la variazione di *x* **preceda** quella di *y*. Un modo per capirlo è osservare lo **scarto cronologico** tra le due variazioni; talvolta, però, gli effetti si presentano **simultaneamente**. Non basta dunque osservare la covariazione: bisogna individuare quale delle due variabili influenza le modalità assunte dall'altra.
+
+La direzione può anche essere **reciproca**. Si pensi al rapporto tra **produzione e lavoro**: l'incremento della produzione crea un aumento della domanda di nuovi posti di lavoro; la crescita dell'occupazione, a sua volta, in assenza di particolari fattori intervenienti, genera un incremento della liquidità, che dà luogo a una maggiore domanda di beni e servizi, e quindi di nuovo a più produzione.
+
+**L'intensità del nesso.** Non sempre individuare la direzione basta a stabilire il nesso di causalità: talvolta occorre misurare anche l'**intensità del nesso**, cioè di quanto cambia *y* al variare di *x* (è ciò che stima il coefficiente di regressione, di cui al paragrafo seguente).
+
 ### Correlazione e causalità
 
 Due variabili sono correlate quando variano insieme, nella stessa direzione o in direzioni opposte, senza che sia definita la direzione della relazione. C’è causalità quando la variazione di una variabile determina quella dell’altra. Il passaggio dalla correlazione alla causalità non può basarsi solo su metodi statistici, ma richiede un modello teorico di riferimento.
