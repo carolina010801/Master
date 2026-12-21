@@ -8,7 +8,7 @@
 |---|---|---|---|---|
 | 01 | 2026-12-03 | B1 | 20/31 (65%) | Comprensione ottima (9/10); deboli lessico (2/6) e tempi verbali |
 | 02 | 2026-12-04 | B1 | 27/46 (59%) | R 10/15 · A 8/10 · B 4/10 · C 3/6 · D 2/5. Lessico del ripasso tutto corretto; punto debole: scelta dei tempi verbali |
-| 03 | 2026-12-21 | B1 | R 4/10 (parziale) | Focus sui tempi al passato |
+| 03 | 2026-12-21 | B1 | R 7/17 (parziale) | Focus sui tempi al passato |
 
 ## Da ripassare
 
@@ -23,13 +23,10 @@ Da riproporre nella sezione "Ripasso" del prossimo quiz (anche riformulate). La 
 | 02 | Verbi irregolari: *meet – met – met* | They **met** at university. | 1 | Q02 B5: *meet* |
 | 02 | Past continuous (*was/were* + -ing) interrotto dal past simple | What **were** you **doing** at 8 last night? | 2 | Q03 R10: *did you do* |
 | 03 | *die* (verbo: died) vs *dead* (aggettivo: morto) | Shakespeare **died** in 1616. | 1 | Q03 R6: *dead* |
-| 02 | *How long **have you been**…?* (non "how long time are you") | How long have you been a member? | 1 | Q02 B10: *time are* |
-| 01 | Sostantivo vs participio nelle definizioni (*given…* → participio) | promoted (non *promotion*), **donated** (non *donation*) | 2 | Q02 C3: *donation* |
-| 02 | Lessico: *waste* (rifiuti, spreco) | producing less **waste** | 1 | Q02 C4: *drill* |
-| 02 | Lessico: *drill* (trapano) | a **drill** makes holes | 1 | Q02 C6: *sewing machines* |
-| 02 | *fewer* (numerabili) vs *less* (non numerabili); *people* è plurale | There are **fewer** people. | 1 | Q02 D2: *there is* |
-| 02 | Comparativo: *-er* **oppure** *more*, mai entrambi; agg. corti → *-er* | My brother is **taller** than me. | 1 | Q02 D3: *more tall* |
-| 02 | *suggest* + -ing / *suggest that* + soggetto (mai *suggest somebody to do*) | She suggested **joining** / suggested **that I join** the library. | 1 | Q02 D5: *to join to* |
+| 02 | *How long **have you been**…?* (non "how long time are you") | How long have you been studying English? | 2 | Q03 R11: vuota |
+| 02 | Lessico: *drill* (trapano) | a **drill** makes holes | 2 | Q03 R14: *thing* |
+| 02 | *fewer* (numerabili) vs *less* (non numerabili); *people* è plurale | There were **fewer** tourists. | 2 | Q03 R15: *less* |
+| 02 | *suggest* + -ing / *suggest that* + soggetto (mai *suggest somebody to do*) | My doctor suggested **doing** / suggested **that I do** more exercise. | 2 | Q03 R17: *to me* |
 | 01 | True / False / **Not Given** (False = il testo dice il contrario; NG = il testo non ne parla) | Q02 A10: *Tom and Priya used to work as engineers* → NG | 2 | Q02 A10: *F* |
 
 ## Punti consolidati
@@ -40,6 +37,9 @@ Da riproporre nella sezione "Ripasso" del prossimo quiz (anche riformulate). La 
 | Soggetto obbligatorio *it* | Q01 writing, Q02 R12 | Q03 R4 |
 | *be used to* + -ing | Q02 B6 | Q03 R8 |
 | Pronomi relativi *which/that* | Q02 B8 | Q03 R9 |
+| Sostantivo vs participio (*donated*) | Q01 C3, Q02 C3 | Q03 R12 |
+| *waste* | Q02 C4 | Q03 R13 |
+| Comparativo: *-er* oppure *more* | Q02 D3 | Q03 R16 |
 | Present perfect + *since* (verbi d'azione: *has worked*) | Q01 B1 | Q02 R1 |
 | *leave – left – left* | Q01 B10 | Q02 R5 |
 | *did* + forma base | Q01 D5 | Q02 R6 |
