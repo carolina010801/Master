@@ -942,6 +942,51 @@ L'**analisi costi-benefici** ha una grande tradizione nella stima dell'incertezz
 - **Delle procedure di implementazione**: costruire percorsi attuativi che portino rapidamente alla completa attuazione dipende da molti fattori, dalla **capacità dei dirigenti** alla precisa **quantificazione di utenti e stakeholder** da raggiungere.
 - **Dei risultati di prodotto**: lo **stato di avanzamento dei lavori** rispetto ai tempi programmati (per esempio il completamento di un'infrastruttura) e le **risorse finanziarie erogate** rispetto agli stanziamenti.
 
+**I passi del monitoraggio.**
+1. Verificare la **piena attuazione normativa** della policy in corso di attuazione.
+2. **Scegliere le variabili da monitorare** per raccogliere i primi riscontri su prodotti e impatti. La selezione deve tener conto che il monitoraggio ha senso solo se fornisce **informazioni affidabili** sui prodotti, sugli impatti e sulle **dimensioni finanziarie** delle policies.
+
+#### Dal monitoraggio alla correzione della policy
+
+**Il patrimonio informativo del monitoraggio.** L'insieme di informazioni prodotte dal monitoraggio è di per sé un **prezioso patrimonio di conoscenze** sull'attuazione degli interventi pubblici. Dati e indicatori offrono al decisore l'occasione di **migliorare la qualità dei suoi interventi**. Il miglioramento dipende dalla capacità della valutazione *in itinere* di **analizzare ed elaborare rapidamente** queste informazioni e di trarne osservazioni sull'implementazione.
+
+**La missione della valutazione in itinere.** È fornire una **diagnosi corretta e ben documentata** delle eventuali **difficoltà e ritardi** nell'attuazione di una policy. Le informazioni possono segnalare anche una **buona implementazione**, o perfino primi risultati **al di là delle aspettative**. In questa fase si possono **correggere e integrare** gli aspetti attuativi della policy; l'esito dipende dalla combinazione tra **informazioni disponibili** e **capacità analitica** del valutatore.
+
+**I tre tipi di intervento correttivo.**
+1. **Correzione dei ritardi**, che il monitoraggio evidenzia facilmente: il *policy maker* o il coordinatore richiama l'amministrazione inadempiente al **rispetto dei tempi e delle procedure** previsti dalla norma.
+2. **Problemi organizzativi** individuati dalla diagnosi del valutatore: carenze dell'organizzazione e delle **competenze del personale**, delle **capacità manageriali** dei dirigenti responsabili, del disegno delle **attività di comunicazione**.
+3. **Aspetti finanziari** dell'intervento, da sollecitare e correggere nella fase attuativa.
+
+**Perché investire nella valutazione in itinere.** Rendere **più stabile e rapida l'implementazione** è il principale vantaggio per il *policy maker*. Disporre di un patrimonio informativo da cui ricavare indicazioni concrete giustifica la scelta di costruire e finanziare, all'interno delle amministrazioni, **strutture specializzate** che affianchino regolarmente il decisore pubblico.
+
+#### Il benchmarking
+
+**Che cos'è.** *Benchmarking* significa **individuare punti di riferimento**. È un processo che permette a un'organizzazione di **migliorare le proprie prestazioni** definendo **buone prassi** a partire dal **confronto con quanto realizzato da altre organizzazioni**. Va svolto in modo **continuo e sistematico**, per capire su quali aree agire per aumentare la qualità e per **imparare da ciò che fanno gli altri**.
+
+**Monitoraggio e benchmarking.** Sono procedure diverse:
+- il **monitoraggio** riguarda il **controllo sull'attuazione** della politica e fornisce al *policy maker* informazioni su come procede;
+- il **benchmarking** definisce le **modalità operative** a partire dalla **comparazione**, interna ed esterna, e individua le **pratiche di implementazione ottimali** rispetto a specifici parametri di riferimento. Nella pubblica amministrazione consente, per esempio, di confrontare **uffici di territori diversi** nello stesso Stato, o **uffici di Stati diversi**.
+
+**Il lavoro degli analisti.** Individuate le organizzazioni con cui confrontarsi, gli analisti devono costruire un **modello** che spieghi con chiarezza sia le **prestazioni** messe a confronto sia le **ragioni della distanza** tra esse. Ne vanno ricavate **linee guida** per un processo di **miglioramento continuo**, tradotte in **azioni specifiche** con risultati facilmente verificabili.
+
+**Le fasi del benchmarking.** Marchitto lo articola in cinque fasi [promemoria: è lo schema classico di Camp]:
+1. **Pianificazione**: si decide di effettuare il benchmarking; si determina l'**oggetto** da esaminare; si individuano le **organizzazioni** con cui confrontarsi; si compiono le **scelte metodologiche** sulla raccolta delle informazioni; si costituisce il **gruppo di esperti**.
+2. **Analisi**: si raccolgono e organizzano i dati, si individua il **divario (gap) di prestazioni** e si definiscono i **livelli di performance** da raggiungere.
+3. **Integrazione**: con la **comunicazione interna** si condividono le informazioni a vari livelli, sollecitando la partecipazione di tutti i soggetti coinvolti.
+4. **Azione**: quanto emerso viene **messo in pratica**.
+5. **Maturità**: il benchmarking diventa un fattore stabile dell'organizzazione, che ne fa **uso continuo e sistematico**.
+
+Nel settore pubblico è stata proposta una **fase aggiuntiva a monte** della pianificazione: l'**autodiagnosi**, cioè l'individuazione delle **aree da migliorare** per le quali avviare il benchmarking.
+
+**Dal privato al pubblico.** In ambito aziendale il benchmarking ha permesso di individuare le cosiddette ***best practices*** e di studiare come raggiungere il livello delle imprese migliori. Nelle politiche pubbliche, il suo corretto utilizzo consente di **beneficiare dei risultati raggiunti dai soggetti privati**, ai quali le amministrazioni dovrebbero guardare per migliorare la propria performance.
+
+**Gli obiettivi.** Il benchmarking permette di perseguire almeno cinque obiettivi:
+1. il **cambiamento**;
+2. il **monitoraggio continuo**;
+3. uno **stimolo costante**;
+4. il **costante miglioramento di efficacia ed efficienza**;
+5. agire **senza perdere di vista i risultati** che ci si propone di raggiungere.
+
 ### Dall’analisi del problema alla programmazione
 
 Gli strumenti di project management accompagnano quattro passaggi: l’individuazione delle esigenze, che nasce da un’iniziativa politica o sociale; l’analisi dei problemi; l’analisi del contesto; la programmazione.
