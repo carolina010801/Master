@@ -924,6 +924,24 @@ L'**analisi costi-benefici** ha una grande tradizione nella stima dell'incertezz
 
 **In conclusione**, la VEA è un momento di **potenziale massima utilità** nel ciclo delle politiche pubbliche.
 
+### La valutazione in itinere e il monitoraggio
+
+**Che cos'è.** La valutazione *in itinere* osserva l'intervento pubblico **mentre è in corso**, quando il *policy maker* può ancora **modificare l'assetto organizzativo** dell'amministrazione per calibrare meglio l'intervento e garantirne un impatto più robusto ed efficace. Si applica forse **più facilmente della valutazione *ex ante***. Caratteristiche e durata di questa fase variano molto a seconda del tipo di intervento. Non dispone ancora delle conoscenze che emergono solo quando il programma funziona **a regime**, e **non ha l'obiettivo di analizzare gli effetti** del programma sui destinatari o sul sistema economico.
+
+**Valutazione in itinere e monitoraggio.** I due termini sono spesso usati come sinonimi, ma vanno distinti. Il **monitoraggio** è l'insieme delle attività di **controllo sull'attuazione** di un intervento pubblico: una **raccolta ordinata, regolare e metodologicamente rigorosa di dati** che offre un primo riscontro, immediato e trasparente, sull'implementazione e sui risultati, utile al *policy maker* e al valutatore. Nella valutazione *in itinere* il monitoraggio si concentra sulle **modalità dell'implementazione** (sul monitoraggio del PNRR si veda il capitolo 3).
+
+**Tre tipi di intervento.**
+1. Policies che richiedono un **impegno amministrativo e organizzativo limitato**: il monitoraggio dell'attuazione normativa conta poco, e si ottengono in tempi rapidi dati di prodotto e perfino di impatto.
+2. Iniziative per le quali alla regola introdotta **non devono seguire ulteriori atti normativi**.
+3. Decisioni di **maggiore complessità** sul piano dell'attuazione normativa e implementativa.
+
+**Gli ambiti del monitoraggio.**
+- **Parlamentare**: il dibattito e le decisioni delle assemblee possono cambiare i parametri e i risultati della VEA; vanno perciò coinvolti gli uffici dei ministeri e degli assessorati e soprattutto le **strutture tecniche del Parlamento**, che rendicontano regolarmente lo stato di avanzamento.
+- **Normativo**: verifica che il nuovo intervento abbia **completato la sua definizione normativa**. Sempre più spesso la legge è solo una **cornice** priva di dettagli importanti, e la «vera» disciplina è quella fissata dagli **atti normativi successivi**.
+- **Organizzativo**: valuta l'**adeguatezza del personale e delle strutture**, cioè quante persone sono destinate alla policy e con quale qualificazione.
+- **Delle procedure di implementazione**: costruire percorsi attuativi che portino rapidamente alla completa attuazione dipende da molti fattori, dalla **capacità dei dirigenti** alla precisa **quantificazione di utenti e stakeholder** da raggiungere.
+- **Dei risultati di prodotto**: lo **stato di avanzamento dei lavori** rispetto ai tempi programmati (per esempio il completamento di un'infrastruttura) e le **risorse finanziarie erogate** rispetto agli stanziamenti.
+
 ### Dall’analisi del problema alla programmazione
 
 Gli strumenti di project management accompagnano quattro passaggi: l’individuazione delle esigenze, che nasce da un’iniziativa politica o sociale; l’analisi dei problemi; l’analisi del contesto; la programmazione.
